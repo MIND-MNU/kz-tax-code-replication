@@ -4,7 +4,7 @@
 
 [Russian guide](README.md) · [Certificate index](CERTIFICATES.md) · [Machine-readable index](certificates.csv) · [Certificate volume, Russian](2_Том_В_сертификаты/Prilozhenie_V_sertifikaty.pdf) · [English manuscript](4_Модель_и_проверки/publikaciya1/red5/en/statya_red5_en.md)
 
-Search the index for a finding. The identifiers use Cyrillic Н, corresponding to N in the English paper. Follow the page link to the certificate volume, then compare the cited legal text, Lean file and any listed audit record. There are 534 entries and 513 distinct proof files. Some findings share a proof. The mathematical claim and its legal interpretation require separate review.
+Download the repository and open [index.html](index.html#en) in a browser to search by ID or keyword. The language switch changes the Appendix A text and displays the matching page in the respective MIND report layout. The identifiers use Cyrillic Н, corresponding to N in the English paper. Follow the page link to the certificate volume, then compare the cited legal text, Lean file and any listed audit record. There are 534 entries and 513 distinct proof files. Some findings share a proof. The mathematical claim and its legal interpretation require separate review.
 
 ## Working with the data
 
