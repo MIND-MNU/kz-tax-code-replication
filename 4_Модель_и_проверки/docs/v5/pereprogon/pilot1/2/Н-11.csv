@@ -1,0 +1,25 @@
+# находка: Н-11
+# реестр: docs/nahodki.md:56
+# сертификат: lean/Certificates/nahodki/N_11.lean
+# прочитано: sources/nk/st_0099.txt:13-15 (п. 4: вводная часть, пп. 1) оборот, пп. 2) порог)
+# прочитано: sources/nk/st_0099.txt:20-21 (последняя часть статьи)
+# прочитано: sources/nk/st_0101.txt:2 (п. 1: обязательная постановка при превышении порога)
+# прочитано: sources/nk/st_0101.txt:12-13 (последняя часть статьи)
+# прочитано: sources/nk/st_0503.txt:2 (п. 1: ставка 16%)
+# прочитано: sources/nk/st_0449.txt:2-5 (п. 1: обороты пп. 1) и 2), необлагаемый оборот ст. 450 исключён)
+# итог: держится
+# примечание:
+вид,что,вызов,по записи,по сертификату,по отчёту,источник,цитата,примечание
+число,"предельный порог оборота, 10 000 МРП","yavno(nk.admin.registration.turnover_threshold, 4325.0)",43250000,43250000,,,,
+число,"НДС при обороте ровно 43 250 000 (постановки нет)","yavno(nk.nds.core.vat_period, 43_250_000 * yavno(nk.admin.registration.vat_registration_required, 'legal_entity', 43_250_000, 0.0, 4325.0), 0.0, 0.0, 0.0, 0.0, 2026, turnover_press=0.0, zero_confirmed=True, nonresident_purchase=0.0, credit_method='proportional', credit_taxable_use=0.0, credit_exempt_use=0.0, separate_taxable_turnover=0.0, separate_exempt_turnover=0.0, additional_credit_490=False, excess_carried_490=0.0, doubtful_reduction=0.0, doubtful_reduction_rate=0.16, prior_turnover_std=None).payable",0,0,,,,
+число,"наименьший оборот из 43 249 999, 43 250 000, 43 250 001, при котором постановка обязательна","min(x for x in (43_249_999, 43_250_000, 43_250_001) if yavno(nk.admin.registration.vat_registration_required, 'legal_entity', x, 0.0, 4325.0))",43250001,,,,,
+число,"ставка НДС, процентов","yavno(nk.nds.core.vat_rate, 'std', 2026, gobmp=False, seller_licensed=True, medical_service=False, is_import=False, reading_474_28='A', domestic_press=True, zero_confirmed=True) * 100",16,16,,,,
+число,"НДС на оборот 10 000 000 сверх порога","yavno(nk.nds.core.vat_period, 10_000_000, 0.0, 0.0, 0.0, 0.0, 2026, turnover_press=0.0, zero_confirmed=True, nonresident_purchase=0.0, credit_method='proportional', credit_taxable_use=0.0, credit_exempt_use=0.0, separate_taxable_turnover=0.0, separate_exempt_turnover=0.0, additional_credit_490=False, excess_carried_490=0.0, doubtful_reduction=0.0, doubtful_reduction_rate=0.16, prior_turnover_std=None).payable",1600000,1600000,,,,
+число,"доля выручки, теряемая при цене с НДС, процентов (16/116)","round(yavno(nk.nds.core.vat_rate, 'std', 2026, gobmp=False, seller_licensed=True, medical_service=False, is_import=False, reading_474_28='A', domestic_press=True, zero_confirmed=True) / (1 + yavno(nk.nds.core.vat_rate, 'std', 2026, gobmp=False, seller_licensed=True, medical_service=False, is_import=False, reading_474_28='A', domestic_press=True, zero_confirmed=True)) * 100, 1)",13.8,,,,,
+число,"сумма оборотов двух лиц по 43 000 000, каждое из которых не обязано вставать на учёт","sum(x for x in (43_000_000, 43_000_000) if not yavno(nk.admin.registration.vat_registration_required, 'legal_entity', x, 0.0, 4325.0))",86000000,86000000,,,,
+цитата,ст. 99 п. 4 пп. 2): порог,,,,,sources/nk/st_0099.txt:15,"предельный порог оборота – оборот, равный 10 000-кратному размеру месячного расчетного показателя, действующего на 1 января соответствующего финансового года",
+цитата,ст. 101 п. 1: превышение порога,,,,,sources/nk/st_0101.txt:2,"Обязательной постановке на регистрационный учет плательщика налога подлежат налогоплательщики, оборот которых превышает предельный порог оборота в течение календарного года",
+цитата,ст. 503 п. 1: ставка,,,,,sources/nk/st_0503.txt:2,ставка налога на добавленную стоимость составляет 16 процентов,
+прочитано,ст. 99 п. 4 пп. 1): оборот для порога,,,,,sources/nk/st_0099.txt:14,,"оборот = пп. 1) и 2) п. 1 ст. 449 нарастающим итогом; правила сложения оборотов взаимосвязанных лиц нет"
+прочитано,ст. 449 п. 1,,,,,sources/nk/st_0449.txt:2-5,,"пп. 1) исключает необлагаемый оборот ст. 450: подтверждает заметку записи; на числа не влияет"
+прочитано,ст. 99 пп. 3 и 8,,,,,sources/nk/st_0099.txt:7-12,,"круг лиц, не подлежащих постановке (ИП на спецрежиме, частная практика и др.): продавец услуг в примере не из них по записи; условия для чисел нет"

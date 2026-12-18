@@ -1,0 +1,18 @@
+# находка: Н-32
+# реестр: docs/nahodki.md:197
+# сертификат: lean/Certificates/nahodki/N_32.lean
+# прочитано: sources/nk/st_0252.txt:6-9 (п. 2: вводная часть, пп. 1)-3))
+# прочитано: sources/nk/st_0252.txt:2-5 (п. 1: недолговые бумаги, пп. 3) реорганизация)
+# прочитано: sources/nk/st_0252.txt:10-12 (п. 3: общая сумма результатов, убыток по ст. 338, 341, 344)
+# прочитано: sources/nk/st_0252.txt:16-27 (п. 5: первоначальная стоимость, последняя часть статьи)
+# итог: держится
+# примечание: числа записи воспроизводятся; «по заголовку» и «по пп. 3)» в записи совпадают с вариантами Б и А развилки Р-16 (reading='B', 'A'); убыток по акциям 100 000 от развилки не зависит
+вид,что,вызов,по записи,по сертификату,по отчёту,источник,цитата,примечание
+число,"облигация 1 000 000, по разделительному балансу 900 000: убыток по заголовку п. 2 (Р-16 вариант Б)","-yavno(nk.kpn.gains.disposal_result, 'debt_security', 900_000, 1_000_000, debt_reorganization=True, reading='B', paid_for_value=None, paid_for_cost=None, share_fraction=1.0, revaluation_in_cost=0.0, excluded_costs_in_cost=0.0, depreciation_in_cost=0.0, coupon_in_value=0.0, discount_premium_amortization=0.0, fifo_lots=None, units_sold=0.0, astana_hub_ip=False, year=2026)",100000,100000,,,,
+число,"то же по пп. 3) (Р-16 вариант А): убытка нет","yavno(nk.kpn.gains.disposal_result, 'debt_security', 900_000, 1_000_000, debt_reorganization=True, reading='A', paid_for_value=None, paid_for_cost=None, share_fraction=1.0, revaluation_in_cost=0.0, excluded_costs_in_cost=0.0, depreciation_in_cost=0.0, coupon_in_value=0.0, discount_premium_amortization=0.0, fifo_lots=None, units_sold=0.0, astana_hub_ip=False, year=2026)",,0,,,,"в записи словами «убытка нет», числа нет; вызов 0"
+число,"акция 1 000 000, по разделительному балансу 900 000: убыток учитывается (вариант А)","-yavno(nk.kpn.gains.disposal_result, 'share', 900_000, 1_000_000, debt_reorganization=True, reading='A', paid_for_value=None, paid_for_cost=None, share_fraction=1.0, revaluation_in_cost=0.0, excluded_costs_in_cost=0.0, depreciation_in_cost=0.0, coupon_in_value=0.0, discount_premium_amortization=0.0, fifo_lots=None, units_sold=0.0, astana_hub_ip=False, year=2026)",100000,100000,,,,
+число,"акция, вариант Б","-yavno(nk.kpn.gains.disposal_result, 'share', 900_000, 1_000_000, debt_reorganization=True, reading='B', paid_for_value=None, paid_for_cost=None, share_fraction=1.0, revaluation_in_cost=0.0, excluded_costs_in_cost=0.0, depreciation_in_cost=0.0, coupon_in_value=0.0, discount_premium_amortization=0.0, fifo_lots=None, units_sold=0.0, astana_hub_ip=False, year=2026)",100000,100000,,,,
+цитата,п. 2: заголовок,,,,,sources/nk/st_0252.txt:6,Результат от выбытия долговых ценных бумаг может иметь положительное или отрицательное значение,
+цитата,п. 2 пп. 3): реорганизация,,,,,sources/nk/st_0252.txt:9,положительная разница без учета купона между стоимостью долговой ценной бумаги,
+цитата,п. 1 пп. 3): акции при реорганизации,,,,,sources/nk/st_0252.txt:5,"разница между стоимостью ценной бумаги, отраженной в передаточном акте или разделительном балансе, и ее первоначальной стоимостью",
+прочитано,п. 3: учёт убытка,,,,,sources/nk/st_0252.txt:10-12,,"убыток от выбытия учитывается по ст. 338, 341, 344; на результат одной операции не влияет"

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1312" width="1800" height="1312" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1800" height="1312" fill="#0d1117"/>
+<text x="40" y="46" font-size="26" fill="#c9d1d9" font-weight="bold">Атлас обрывов Налогового кодекса РК 2025: где +1 тг даёт больше +1 тг налога</text>
+<text x="40" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">56</text>
+<text x="40" y="128" font-size="14" fill="#8b949e">находок-обрывов</text>
+<text x="384" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">13</text>
+<text x="384" y="128" font-size="14" fill="#8b949e">видов налога</text>
+<text x="728" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">39</text>
+<text x="728" y="128" font-size="14" fill="#8b949e">с носителями в модели</text>
+<text x="1072" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">17</text>
+<text x="1072" y="128" font-size="14" fill="#8b949e">вне видов популяции</text>
+<text x="1416" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">5 201</text>
+<text x="1416" y="128" font-size="14" fill="#8b949e">носителей у порогов (сумма по порогам)</text>
+<circle cx="46" cy="164" r="6" fill="#ff6b81"/>
+<text x="58" y="168" font-size="13" fill="#8b949e">у порога (52)</text>
+<circle cx="236" cy="164" r="6" fill="#d29922"/>
+<text x="248" y="168" font-size="13" fill="#8b949e">иной обрыв (3)</text>
+<circle cx="426" cy="164" r="6" fill="#58a6ff"/>
+<text x="438" y="168" font-size="13" fill="#8b949e">в тексте (1)</text>
+<circle cx="616" cy="164" r="6" fill="none" stroke="#c9d1d9" stroke-width="1.5"/>
+<text x="628" y="168" font-size="13" fill="#8b949e">пустая: вне популяции (17)</text>
+<circle cx="866" cy="164" r="8" fill="none" stroke="#c9d1d9" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="880" y="168" font-size="13" fill="#8b949e">тип снят (2)</text>
+<rect x="30" y="194" width="1740" height="74" fill="#161b22"/>
+<text x="40" y="232" font-size="15" fill="#c9d1d9" font-weight="bold">Спецрежимы</text>
+<text x="40" y="250" font-size="12" fill="#8b949e">10 обрыв(ов), без носителей: 1</text>
+<circle cx="410.0" cy="228" r="8.2" fill="#ff6b81" fill-opacity="0.85"><title>Н-17: носителей 51</title></circle>
+<text x="410.0" y="252" font-size="9" fill="#8b949e" text-anchor="middle">Н-17</text>
+<circle cx="482.0" cy="228" r="8.7" fill="#ff6b81" fill-opacity="0.85"><title>Н-12: носителей 66</title></circle>
+<text x="482.0" y="262" font-size="9" fill="#8b949e" text-anchor="middle">Н-12</text>
+<circle cx="554.0" cy="228" r="8.7" fill="#ff6b81" fill-opacity="0.85"><title>Н3.2-5: носителей 66</title></circle>
+<text x="554.0" y="252" font-size="9" fill="#8b949e" text-anchor="middle">Н3.2-5</text>
+<circle cx="626.0" cy="228" r="8.7" fill="#ff6b81" fill-opacity="0.85"><title>Н3.4-9: носителей 66</title></circle>
+<text x="626.0" y="262" font-size="9" fill="#8b949e" text-anchor="middle">Н3.4-9</text>
+<circle cx="698.0" cy="228" r="5.0" fill="#58a6ff" fill-opacity="0.85"><title>Н3.5-10: носителей 0</title></circle>
+<text x="698.0" y="252" font-size="9" fill="#8b949e" text-anchor="middle">Н3.5-10</text>
+<circle cx="770.0" cy="228" r="8.2" fill="#ff6b81" fill-opacity="0.85"><title>Н3.2-7: носителей 51</title></circle>
+<text x="770.0" y="262" font-size="9" fill="#8b949e" text-anchor="middle">Н3.2-7</text>
+<circle cx="842.0" cy="228" r="8.2" fill="#ff6b81" fill-opacity="0.85"><title>Н3.4-7: носителей 51</title></circle>
+<text x="842.0" y="252" font-size="9" fill="#8b949e" text-anchor="middle">Н3.4-7</text>
+<circle cx="914.0" cy="228" r="9.4" fill="#ff6b81" fill-opacity="0.85"><title>Н-14: носителей 96</title></circle>
+<text x="914.0" y="262" font-size="9" fill="#8b949e" text-anchor="middle">Н-14</text>
+<circle cx="986.0" cy="228" r="9.4" fill="#ff6b81" fill-opacity="0.85"><title>Н3.2-12: носителей 96</title></circle>
+<text x="986.0" y="252" font-size="9" fill="#8b949e" text-anchor="middle">Н3.2-12</text>
+<circle cx="1058.0" cy="228" r="15.3" fill="#ff6b81" fill-opacity="0.85"><title>Н3.7-47: носителей 523</title></circle>
+<text x="1058.0" y="262" font-size="9" fill="#8b949e" text-anchor="middle">Н3.7-47</text>
+<text x="40" y="306" font-size="15" fill="#c9d1d9" font-weight="bold">Сборы, платы, пошлина</text>
+<text x="40" y="324" font-size="12" fill="#8b949e">9 обрыв(ов), без носителей: 9</text>
+<circle cx="410.0" cy="302" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2-15: носителей 0</title></circle>
+<text x="410.0" y="326" font-size="9" fill="#8b949e" text-anchor="middle">Н2-15</text>
+<circle cx="482.0" cy="302" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.5-56: носителей 0</title></circle>
+<text x="482.0" y="336" font-size="9" fill="#8b949e" text-anchor="middle">Н3.5-56</text>
+<circle cx="554.0" cy="302" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-16</title></circle>
+<text x="554.0" y="326" font-size="9" fill="#8b949e" text-anchor="middle">Н2-16</text>
+<circle cx="626.0" cy="302" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-2-2</title></circle>
+<text x="626.0" y="336" font-size="9" fill="#8b949e" text-anchor="middle">Н2-2-2</text>
+<circle cx="698.0" cy="302" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-2-12</title></circle>
+<text x="698.0" y="326" font-size="9" fill="#8b949e" text-anchor="middle">Н2-2-12</text>
+<circle cx="770.0" cy="302" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-2-15</title></circle>
+<text x="770.0" y="336" font-size="9" fill="#8b949e" text-anchor="middle">Н2-2-15</text>
+<circle cx="842.0" cy="302" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2.3-29</title></circle>
+<text x="842.0" y="326" font-size="9" fill="#8b949e" text-anchor="middle">Н2.3-29</text>
+<circle cx="914.0" cy="302" r="5.0" fill="#d29922" fill-opacity="0.85"><title>Н2.3-31: носителей 0</title></circle>
+<text x="914.0" y="336" font-size="9" fill="#8b949e" text-anchor="middle">Н2.3-31</text>
+<circle cx="986.0" cy="302" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2-4-49: носителей 0</title></circle>
+<text x="986.0" y="326" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-49</text>
+<rect x="30" y="342" width="1740" height="74" fill="#161b22"/>
+<text x="40" y="380" font-size="15" fill="#c9d1d9" font-weight="bold">Преференции и недропользование</text>
+<text x="40" y="398" font-size="12" fill="#8b949e">7 обрыв(ов), без носителей: 7</text>
+<circle cx="410.0" cy="376" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-7</title></circle>
+<text x="410.0" y="400" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-7</text>
+<circle cx="482.0" cy="376" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-14</title></circle>
+<text x="482.0" y="410" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-14</text>
+<circle cx="554.0" cy="376" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-13</title></circle>
+<text x="554.0" y="400" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-13</text>
+<circle cx="626.0" cy="376" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-16</title></circle>
+<text x="626.0" y="410" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-16</text>
+<circle cx="698.0" cy="376" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-18</title></circle>
+<text x="698.0" y="400" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-18</text>
+<circle cx="770.0" cy="376" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н3.7-24</title></circle>
+<text x="770.0" y="410" font-size="9" fill="#8b949e" text-anchor="middle">Н3.7-24</text>
+<circle cx="842.0" cy="376" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-29</title></circle>
+<text x="842.0" y="400" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-29</text>
+<text x="40" y="454" font-size="15" fill="#c9d1d9" font-weight="bold">НДС</text>
+<text x="40" y="472" font-size="12" fill="#8b949e">5 обрыв(ов), без носителей: 4</text>
+<circle cx="410.0" cy="450" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.5-53: носителей 0</title></circle>
+<text x="410.0" y="474" font-size="9" fill="#8b949e" text-anchor="middle">Н3.5-53</text>
+<circle cx="482.0" cy="450" r="9.2" fill="#ff6b81" fill-opacity="0.85"><title>Н-11: носителей 89</title></circle>
+<text x="482.0" y="484" font-size="9" fill="#8b949e" text-anchor="middle">Н-11</text>
+<circle cx="554.0" cy="450" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.5-2: носителей 0</title></circle>
+<text x="554.0" y="474" font-size="9" fill="#8b949e" text-anchor="middle">Н3.5-2</text>
+<circle cx="626.0" cy="450" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-20</title></circle>
+<text x="626.0" y="484" font-size="9" fill="#8b949e" text-anchor="middle">Н2-20</text>
+<circle cx="698.0" cy="450" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-46</title></circle>
+<text x="698.0" y="474" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-46</text>
+<rect x="30" y="490" width="1740" height="74" fill="#161b22"/>
+<text x="40" y="528" font-size="15" fill="#c9d1d9" font-weight="bold">Налог на имущество</text>
+<text x="40" y="546" font-size="12" fill="#8b949e">5 обрыв(ов), без носителей: 3</text>
+<circle cx="410.0" cy="524" r="7.5" fill="#ff6b81" fill-opacity="0.85"><title>Н2-8: носителей 31</title></circle>
+<text x="410.0" y="548" font-size="9" fill="#8b949e" text-anchor="middle">Н2-8</text>
+<circle cx="482.0" cy="524" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.6-10: носителей 0</title></circle>
+<text x="482.0" y="558" font-size="9" fill="#8b949e" text-anchor="middle">Н3.6-10</text>
+<circle cx="554.0" cy="524" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2-10: носителей 0</title></circle>
+<text x="554.0" y="548" font-size="9" fill="#8b949e" text-anchor="middle">Н2-10</text>
+<circle cx="626.0" cy="524" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2-9: носителей 0</title></circle>
+<text x="626.0" y="558" font-size="9" fill="#8b949e" text-anchor="middle">Н2-9</text>
+<circle cx="698.0" cy="524" r="17.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.6-4: носителей 1225</title></circle>
+<text x="698.0" y="548" font-size="9" fill="#8b949e" text-anchor="middle">Н3.6-4</text>
+<text x="40" y="602" font-size="15" fill="#c9d1d9" font-weight="bold">Общая часть и администрирование</text>
+<text x="40" y="620" font-size="12" fill="#8b949e">4 обрыв(ов), без носителей: 3</text>
+<circle cx="410.0" cy="598" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.5-16: носителей 0</title></circle>
+<circle cx="410.0" cy="598" r="8.5" fill="none" stroke="#c9d1d9" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="410.0" y="622" font-size="9" fill="#8b949e" text-anchor="middle">Н3.5-16</text>
+<circle cx="482.0" cy="598" r="9.2" fill="#ff6b81" fill-opacity="0.85"><title>Н3.2-6: носителей 89</title></circle>
+<text x="482.0" y="632" font-size="9" fill="#8b949e" text-anchor="middle">Н3.2-6</text>
+<circle cx="554.0" cy="598" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2.1-4: носителей 0</title></circle>
+<text x="554.0" y="622" font-size="9" fill="#8b949e" text-anchor="middle">Н2.1-4</text>
+<circle cx="626.0" cy="598" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-44</title></circle>
+<text x="626.0" y="632" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-44</text>
+<rect x="30" y="638" width="1740" height="74" fill="#161b22"/>
+<text x="40" y="676" font-size="15" fill="#c9d1d9" font-weight="bold">ИПН</text>
+<text x="40" y="694" font-size="12" fill="#8b949e">4 обрыв(ов), без носителей: 1</text>
+<circle cx="410.0" cy="672" r="5.9" fill="#ff6b81" fill-opacity="0.85"><title>Н3.4-8: носителей 4</title></circle>
+<text x="410.0" y="696" font-size="9" fill="#8b949e" text-anchor="middle">Н3.4-8</text>
+<circle cx="482.0" cy="672" r="8.7" fill="#ff6b81" fill-opacity="0.85"><title>Н-6: носителей 66</title></circle>
+<text x="482.0" y="706" font-size="9" fill="#8b949e" text-anchor="middle">Н-6</text>
+<circle cx="554.0" cy="672" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.5-14: носителей 0</title></circle>
+<circle cx="554.0" cy="672" r="8.5" fill="none" stroke="#c9d1d9" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="554.0" y="696" font-size="9" fill="#8b949e" text-anchor="middle">Н3.5-14</text>
+<circle cx="626.0" cy="672" r="16.1" fill="#ff6b81" fill-opacity="0.85"><title>Н3.6-25: носителей 613</title></circle>
+<text x="626.0" y="706" font-size="9" fill="#8b949e" text-anchor="middle">Н3.6-25</text>
+<text x="40" y="750" font-size="15" fill="#c9d1d9" font-weight="bold">КПН</text>
+<text x="40" y="768" font-size="12" fill="#8b949e">3 обрыв(ов), без носителей: 2</text>
+<circle cx="410.0" cy="746" r="7.5" fill="#ff6b81" fill-opacity="0.85"><title>Н-27: носителей 31</title></circle>
+<text x="410.0" y="770" font-size="9" fill="#8b949e" text-anchor="middle">Н-27</text>
+<circle cx="482.0" cy="746" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-4-42</title></circle>
+<text x="482.0" y="780" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-42</text>
+<circle cx="554.0" cy="746" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.2-29: носителей 0</title></circle>
+<text x="554.0" y="770" font-size="9" fill="#8b949e" text-anchor="middle">Н3.2-29</text>
+<rect x="30" y="786" width="1740" height="74" fill="#161b22"/>
+<text x="40" y="824" font-size="15" fill="#c9d1d9" font-weight="bold">Транспортный налог</text>
+<text x="40" y="842" font-size="12" fill="#8b949e">3 обрыв(ов), без носителей: 1</text>
+<circle cx="410.0" cy="820" r="17.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2-1: носителей 930</title></circle>
+<text x="410.0" y="844" font-size="9" fill="#8b949e" text-anchor="middle">Н2-1</text>
+<circle cx="482.0" cy="820" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2-2: носителей 0</title></circle>
+<text x="482.0" y="854" font-size="9" fill="#8b949e" text-anchor="middle">Н2-2</text>
+<circle cx="554.0" cy="820" r="17.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.7-18: носителей 930</title></circle>
+<text x="554.0" y="844" font-size="9" fill="#8b949e" text-anchor="middle">Н3.7-18</text>
+<text x="40" y="898" font-size="15" fill="#c9d1d9" font-weight="bold">Акцизы</text>
+<text x="40" y="916" font-size="12" fill="#8b949e">2 обрыв(ов), без носителей: 2</text>
+<circle cx="410.0" cy="894" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н2-17: носителей 0</title></circle>
+<text x="410.0" y="918" font-size="9" fill="#8b949e" text-anchor="middle">Н2-17</text>
+<circle cx="482.0" cy="894" r="5.0" fill="#ff6b81" fill-opacity="0.85"><title>Н3.5-57: носителей 0</title></circle>
+<text x="482.0" y="928" font-size="9" fill="#8b949e" text-anchor="middle">Н3.5-57</text>
+<rect x="30" y="934" width="1740" height="74" fill="#161b22"/>
+<text x="40" y="972" font-size="15" fill="#c9d1d9" font-weight="bold">Переходные положения</text>
+<text x="40" y="990" font-size="12" fill="#8b949e">2 обрыв(ов), без носителей: 1</text>
+<circle cx="410.0" cy="968" r="7.3" fill="#ff6b81" fill-opacity="0.85"><title>Н2-4-36: носителей 27</title></circle>
+<text x="410.0" y="992" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-36</text>
+<circle cx="482.0" cy="968" r="5.0" fill="#d29922" fill-opacity="0.85"><title>Н2-4-37: носителей 0</title></circle>
+<text x="482.0" y="1002" font-size="9" fill="#8b949e" text-anchor="middle">Н2-4-37</text>
+<text x="40" y="1046" font-size="15" fill="#c9d1d9" font-weight="bold">Игорный бизнес</text>
+<text x="40" y="1064" font-size="12" fill="#8b949e">1 обрыв(ов), без носителей: 1</text>
+<circle cx="410.0" cy="1042" r="5.0" fill="none" stroke="#ff6b81" stroke-width="1.8"><title>Н2-12</title></circle>
+<text x="410.0" y="1066" font-size="9" fill="#8b949e" text-anchor="middle">Н2-12</text>
+<rect x="30" y="1082" width="1740" height="74" fill="#161b22"/>
+<text x="40" y="1120" font-size="15" fill="#c9d1d9" font-weight="bold">Нерезиденты</text>
+<text x="40" y="1138" font-size="12" fill="#8b949e">1 обрыв(ов), без носителей: 0</text>
+<circle cx="410.0" cy="1116" r="9.5" fill="#d29922" fill-opacity="0.85"><title>Н2.3-7: носителей 100</title></circle>
+<text x="410.0" y="1140" font-size="9" fill="#8b949e" text-anchor="middle">Н2.3-7</text>
+<text x="40" y="1200" font-size="13" fill="#8b949e">Строка: налог по первой статье находки вне общей части и переходных положений. Точка: одна находка-обрыв (слева направо по номеру статьи), подпись: номер находки (docs/nahodki.md, docs/v2/nahodki.md, docs/v3/nahodki.md).</text>
+<text x="40" y="1220" font-size="13" fill="#8b949e">Цвет: подвид (у порога: скачок на пороге; иной обрыв: у режима, во времени; в тексте: слово «обрыв» только в тексте находки). Размер: число носителей ровно у порога в синтетической популяции.</text>
+<text x="40" y="1240" font-size="13" fill="#c9d1d9">Пустая точка не значит «обрыва нет»: у порога нет носителей или признака нет в популяции (граница модели, не результат о норме). Не все обрывы дают скачок в тенге: часть это обрыв во времени или режима.</text>
+<text x="40" y="1304" font-size="11" fill="#8b949e">Скрипт tools/make_viz_atlas_obryvov.py; data/results/v3_karta_obryvov_perepis.csv, v3_karta_obryvov.csv, docs/*/nahodki.md. Ярлыки и размеры скачков: reports/v3/karta_obryvov.md.</text>
+</svg>

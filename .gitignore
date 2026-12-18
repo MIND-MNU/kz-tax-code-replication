@@ -1,0 +1,11 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.hypothesis/
+.tools/
+.env
+.env.*
+vendor/

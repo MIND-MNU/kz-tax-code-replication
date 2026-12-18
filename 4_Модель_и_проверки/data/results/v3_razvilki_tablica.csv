@@ -1,0 +1,332 @@
+развилка,файл,переключатель,функции,оба_варианта_в_тесте,причина,модули_в_тексте
+Р-1,docs/razvilki.md,есть,nk/ipn/worker.py::withhold_year(base_mode); nk/ipn/worker.py::_withhold(base_mode),False,,nk/ipn/worker.py
+Р-2,docs/razvilki.md,не найден,,,снята или закрыта,
+Р-3,docs/razvilki.md,есть,nk/ipn/property.py::held_at_least(mode); nk/ipn/property.py::real_estate_gain(mode); nk/ipn/property.py::vehicle_gain(mode),True,,nk/ipn/property.py
+Р-4,docs/razvilki.md,есть,nk/ipn/personal.py::total_income(rent_net); nk/ipn/personal.py::taxable_self(rent_net); nk/ipn/personal.py::ipn_due(rent_net),True,,
+Р-5,docs/razvilki.md,есть,nk/regimes/transitions.py::eligible_to_return_simpl(min_gap); nk/regimes/transitions.py::step(min_gap),True,,nk/regimes/transitions.py
+Р-6,docs/razvilki.md,есть,nk/ipn/personal.py::taxable_self(abz); nk/ipn/personal.py::_agent_included(abz); nk/ipn/personal.py::ipn_due(abz),False,,nk/ipn/personal.py;nk/run.py
+Р-7,docs/razvilki.md,есть,nk/total.py::ip_simplified(ip_base); nk/total.py::ip_general(ip_base); nk/social/contrib.py::ip_self_contrib(base_mode),True,,nk/social/contrib.py;nk/total.py
+Р-8,docs/razvilki.md,есть,nk/regimes/rules.py::commission_agent_income(fee_included),True,,nk/regimes/rules.py
+Р-9,docs/razvilki.md,есть,nk/ipn/property.py::real_estate_gain(parking_land_variant),True,,nk/ipn/property.py
+Р-10,docs/razvilki.md,есть,nk/ipn/ip_income.py::claim_assignment_gain(variant),True,,
+Р-11,docs/razvilki.md,есть,nk/ipn/worker.py::vosms(ep_variant); nk/regimes/core.py::unified_payment(variant); nk/ipn/worker.py::vosms(ep_employer),True,,nk/analysis/gorizont.py;nk/ipn/worker.py;nk/regimes/core.py
+Р-12,docs/razvilki.md,есть,nk/kpn/deductions.py::purchase_deduction(cash_variant),True,,nk/kpn/deductions.py
+Р-13,docs/razvilki.md,есть,nk/nds/payment.py::excess_written_off_on_deregistration(reading),True,,nk/nds/payment.py
+Р-14,docs/razvilki.md,есть,nk/nds/credit.py::credit_allowed_basic(special_reading),True,,nk/nds/credit.py
+Р-15,docs/razvilki.md,есть,nk/social/rules.py::oppv(limits),True,,nk/social/rules.py
+Р-16,docs/razvilki.md,есть,nk/kpn/gains.py::disposal_result(reading),True,,nk/kpn/gains.py
+Р-17,docs/razvilki.md,есть,nk/kpn/fixed_assets.py::initial_cost_trust_return(reading); nk/kpn/fixed_assets.py::transition_initial_cost(reading); nk/kpn/fixed_assets.py::special_regime_return_cost(reading),True,,nk/kpn/fixed_assets.py
+Р-18,docs/razvilki.md,есть,nk/kpn/reduction_337.py::exempt_income_reduction(reading); nk/kpn/reduction_337.py::sunset_active(reading),True,,nk/kpn/reduction_337.py
+Р-19,docs/razvilki.md,есть,nk/social/contrib.py::social_tax(min_object); nk/social/contrib.py::employer_cost(min_object); nk/social/sn.py::object_employer(min_object),True,,nk/social/contrib.py;nk/social/sn.py
+Р-20,docs/razvilki.md,есть,nk/nds/zero_rate.py::aircraft_fuel_is_zero_rate(reading),True,,
+Р-21,docs/razvilki.md,есть,nk/nds/zero_rate.py::refined_gold_is_zero_rate(reading),True,,
+Р-22,docs/razvilki.md,есть,nk/ipn/self_declared.py::cfc_foreign_credit(reading); nk/ipn/self_declared.py::cfc_kz_credit_414(reading),True,,
+Р-23,docs/razvilki.md,есть,nk/kpn/fixed_assets.py::initial_cost_trust_return(reading),True,,
+Р-24,docs/razvilki.md,есть,nk/social/sn.py::is_payer(reading),True,,
+Р-25,docs/razvilki.md,есть,nk/kpn/deduct_general.py::membership_fees_deduction(reading),True,,
+Р-26,docs/razvilki.md,есть,nk/social/contrib.py::ip_self_contrib(base_mode),True,,
+Р-27,docs/razvilki.md,есть,nk/nonres/pe.py::dependent_agent(reading),True,,
+Р-28,docs/razvilki.md,есть,nk/social/rules.py::so_subject(reading),True,,
+Р-29,docs/razvilki.md,есть,nk/admin/audit_proc.py::vat_audit_periods(limitation_start); nk/kpn/losses.py::__init__(limitation_start); nk/nonres/pe_tax.py::pe_credit_for_withheld(limitation_start),False,,
+Р-30,docs/razvilki.md,есть,nk/social/rules.py::osms_self_payer_unpaid(reading),True,,
+Р-31,docs/razvilki.md,есть,nk/subsoil/ant.py::carry_forward(window_reading),True,,
+Р-32,docs/razvilki.md,есть,nk/land/tax.py::base_rate(x40_scope); nk/land/tax.py::annual_tax(x40_scope),True,,
+Р3.9-16,docs/razvilki.md,есть,nk/admin/documents.py::delivery_date(reading_16),True,,nk/admin/documents.py
+Р3.9-40,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма об ограничении доступа к интернет-площадке (ст. 89 п. 2), в налоговых расчётах модели не участвует",
+Р-33,docs/razvilki.md,есть,nk/compare.py::ip_simpl(ip_base); nk/regimes/core.py::simplified_year(multi_rate_variant),True,,
+Р3.9-64,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о приложениях к акту налоговой проверки (ст. 159 п. 2, ст. 170 п. 1), в налоговых расчётах модели не участвует",
+Р3.9-72,docs/razvilki.md,есть,nk/kpn2/longterm.py::actual_method_income(reading_72),True,,nk/kpn2/longterm.py
+Р3.9-80,docs/razvilki.md,есть,nk/kpn/losses.py::derivative_loss_carry_allowed(reading_80),True,,nk/kpn/losses.py
+Р3.9-10,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о корректировке без штрафов при отозванном разъяснении (ст. 30 п. 3), в налоговых расчётах модели не участвует",
+Р3.9-26,docs/razvilki.md,не найден,,,"без переключателя: приостановление обязательства безвестно отсутствующего (ст. 72 п. 1 ч. 2 пп. 1)), в налоговых расчётах модели не участвует, ГК РК нет в sources",
+Р3.9-42,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о доступе к имуществу при инвентаризации (ст. 92 п. 6 пп. 2)), в налоговых расчётах модели не участвует",
+Р3.9-136,docs/razvilki.md,есть,nk/fees/plata_misc.py::mining_rate(trigger); nk/fees/plata_misc.py::mining_fee(trigger),True,,nk/fees/plata_misc.py
+Р3.9-A132,docs/razvilki.md,есть,nk/subsoil/royalty.py::base_period(floor),True,,nk/subsoil/royalty.py
+Р3.9-A36,docs/razvilki.md,есть,nk/kpn/payment.py::advance_after_declaration(correction_deadline_reading),True,,nk/kpn/payment.py
+Р3.9-A44,docs/razvilki.md,есть,nk/admin/audit_proc.py::notification_served_date(reading_a44),True,,nk/admin/audit_proc.py
+Р3.9-A76,docs/razvilki.md,не найден,,,"без переключателя: в ядре нет вида налоговой отчётности (первоначальная, очередная; ст. 114 п. 3 пп. 1)), nk/ считает налог, не вид декларации; денежной разницы нет",
+Р3.9-A34,docs/razvilki.md,не найден,,,"без переключателя: в модели нет постановки на регистрационный учёт по видам деятельности (ст. 104 п. 1 пп. 7)), nk/ считает налог, не учёт; денежной разницы нет",
+Р3.9-A50,docs/razvilki.md,не найден,,,без переключателя: в модели нет ликвидации с промежуточным балансом и датой признания дохода по ст. 242 п. 1 пп. 2); денежной разницы в расчётах нет,
+Р3.9-A82,docs/razvilki.md,не найден,,,"без переключателя: ядро считает зачёт НДС по налогу оборота, выбор между основаниями ст. 480 пп. 6 и 7 при равных датах не моделируется; денежной разницы нет",
+Р3.9-A125,docs/razvilki.md,есть,nk/subsoil/ndpi_min.py::uranium_rate(surcharge),True,,nk/subsoil/ndpi_min.py
+Р3.9-К4,docs/razvilki.md,есть,nk/admin/closure.py::closure_report_deadline(liquidation_reading),True,,nk/admin/closure.py
+Р-35,docs/razvilki.md,есть,nk/admin/measures.py::execution_deadline(reading); nk/admin/measures.py::property_restriction_amount(reading),True,,nk/admin/measures.py
+Р3.9-5,docs/razvilki.md,не найден,,,"без переключателя: в nk/ статус взаимосвязанных сторон (ст. 14 п. 1 пп. 7)) не вычисляется, налог считается без него",
+Р3.9-13,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о правах налогового органа (ст. 43 п. 1 пп. 2)), в налоговых расчётах модели не участвует",
+Р3.9-53,docs/razvilki.md,есть,nk/kpn/payment.py::advance_after_declaration(correction_deadline_reading),True,,nk/kpn/payment.py
+Р3.9-61,docs/razvilki.md,есть,nk/admin/audit_basis.py::complex_audit_allowed(reading_61); nk/admin/audit_basis.py::complex_audit_allowed(own_request),True,,nk/admin/audit_basis.py
+Р3.9-A109,docs/razvilki.md,есть,nk/regimes/rules.py::recognition_date_725(reading_67),True,,nk/regimes/rules.py
+Р3.9-A79,docs/razvilki.md,есть,nk/nds/turnover_size.py::unreturned_container_size(reading),False,,nk/nds/turnover_size.py
+Р3.9-A17,docs/razvilki.md,есть,nk/admin/trust.py::heir_debt(orphan_reading),True,,nk/admin/trust.py
+Р3.9-A121,docs/razvilki.md,есть,nk/subsoil/ndpi_hc.py::split_volume(reading_a121); nk/subsoil/ndpi_hc.py::split_volume(refinery_sale); nk/subsoil/ndpi_hc.py::split_volume(refinery_sale_later),True,,nk/subsoil/ndpi_hc.py
+Р3.9-133,docs/razvilki.md,есть,nk/fees/plata_eco.py::declaration_deadline(boundary),True,,nk/fees/plata_eco.py
+Р3.9-165,docs/razvilki.md,есть,nk/subsoil/ant.py::tax_base(reading_165),True,,nk/subsoil/ant.py
+Р3.9-21,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма об обязанностях кастодианов (ст. 54 п. 4), в налоговых расчётах модели не участвует",
+Р3.9-A23,docs/razvilki.md,не найден,,,"без переключателя: ядро не ведёт календарь налогового органа и приём сведений об объёмах негативного воздействия (ст. 82 п. 1 пп. 3)); на сумму налога не влияет, разница 10 рабочих дней в сроке уведомления на условном примере",
+Р3.9-A95,docs/razvilki.md,есть,nk/gambling/tax.py::quarter_tax(same_month),True,,nk/gambling/tax.py
+Р3.9-A143,docs/razvilki.md,есть,nk/transition.py::ipn_refund_deadline(reading); nk/transition.py::pension_recalc_window(reading); nk/transition.py::ipn_refund_deadline(bank_account_given),True,,nk/transition.py
+Р3.9-1,docs/razvilki.md,не найден,,,"без переключателя: nk/admin/vat_refund.py::late_refund_penalty (ст. 125 п. 10, ст. 5 п. 2 пп. 2) абз. 3) считает пени по списку дней от вызывающего, случай чистого зачёта не различает, вариант не выбирает",nk/admin/vat_refund.py
+Р3.9-17,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма об уведомлениях акимов (ст. 52 п. 3), налог на транспорт считается ядром независимо от уведомления",
+Р3.9-25,docs/razvilki.md,не найден,,,"без переключателя: nk/admin/trust.py::founder_trust_income и manager_trust_income (ст. 70 п. 1, ст. 71 п. 1): основания вознаграждения во входах нет, вариант функции не выбирают; вознаграждение в расчёт дохода учредителя не входит",nk/admin/trust.py
+Р3.9-41,docs/razvilki.md,есть,nk/admin/obligation.py::penalty_accrues(reading); nk/admin/obligation.py::emergency_suspension_end(reading); nk/admin/obligation.py::emergency_suspension_end(securing_measure),True,,nk/admin/obligation.py
+Р3.9-49,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о снятии с учёта ИП (ст. 98 п. 1), в налоговых расчётах модели не участвует",
+Р3.9-57,docs/razvilki.md,не найден,,,"без переключателя: процедура заключения к акту при возврате НДС (ст. 129 п. 9 пп. 1)), в модели нет сроков процедуры возврата",
+Р3.9-65,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о запросах иностранным органам (ст. 160 п. 1 пп. 5)), в расчётах модели не участвует",
+Р3.9-141,docs/razvilki.md,есть,nk/nonres/treaty_refund.py::filed_late_p9_pp1(reading); nk/nonres/treaty_refund.py::assistance_request_allowed(reading); nk/nonres/treaty_refund.py::assistance_request_allowed(resident_kz_source_income),True,,nk/nonres/treaty_refund.py
+Р3.9-81,docs/razvilki.md,не найден,,,"без переключателя: срок переноса убытка по ПФИ (ст. 342 п. 2) в ядре задан числом периодов, разница лет и налоговых периодов только при коротких периодах",nk/kpn/losses.py;nk/kpn2/derivatives.py
+Р3.9-89,docs/razvilki.md,не найден,,,"без переключателя: в ядре базу по ст. 411 для ИП считает nk/ipn/ip_income.py отдельно, пропущенная запятая государственного текста в расчётах не участвует",nk/ipn/ip_income.py
+Р3.9-97,docs/razvilki.md,есть,nk/ipn/agent_source.py::reduction_unconditional(reading_97); nk/ipn/agent_source.py::reduction_unconditional(bank_second_tier),True,,nk/analysis/predelnye.py;nk/ipn/agent_source.py
+Р3.9-145,docs/razvilki.md,есть,nk/regimes/rules.py::simplified_conditions(reading_145),True,,nk/regimes/rules.py
+Р3.9-185,docs/razvilki.md,есть,nk/transition.py::real_estate_gain_taxable(reading_185),True,,nk/transition.py
+Р3.9-A54,docs/razvilki.md,есть,nk/kpn/fixed_assets.py::initial_cost_trust_return(reading); nk/kpn/fixed_assets.py::transition_initial_cost(reading); nk/kpn/fixed_assets.py::special_regime_return_cost(reading),True,,nk/kpn/fixed_assets.py
+Р3.9-129,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о квартальных сведениях местных органов (ст. 625 п. 10), в налоговых расчётах модели не участвует",
+Р3.9-161,docs/razvilki.md,есть,nk/subsoil/excess_profit.py::tax_period(reading_161),True,,nk/subsoil/excess_profit.py
+Р3.9-169,docs/razvilki.md,есть,nk/subsoil/in_kind.py::current_payments(reading_169),True,,nk/subsoil/in_kind.py
+Р3.9-73,docs/razvilki.md,есть,nk/kpn2/subsoil.py::misuse_income(reading_73),True,,nk/kpn2/subsoil.py
+Р3.9-137,docs/razvilki.md,есть,nk/nonres/withholding.py::report_deadlines_for_payment(reading_137),True,,nk/nonres/withholding.py
+Р3.9-6,docs/razvilki.md,есть,nk/kpn/core.py::kpn_year(coop_reading); nk/kpn/rates.py::kpn_by_activity(reading_r39_6); nk/nds/credit_methods.py::additional_credit_eligible(beekeeping_reading); nk/kpn/core.py::kpn_year(coop_bee_processing_only); nk/kpn/rates.py::kpn_by_activity(coop_bee_production),True,,nk/kpn/core.py;nk/kpn/rates.py;nk/nds/credit_methods.py
+Р3.9-102,docs/razvilki.md,есть,nk/nds/payers.py::turnover_class(reading_102),True,,nk/nds/payers.py
+Р3.9-118,docs/razvilki.md,не найден,,,"без переключателя: nk/excise/tax.py::excise_place даёт место уплаты акциза по одному основанию (ст. 550 п. 2 или п. 3); операцию с двумя основаниями сразу функция не принимает, выбор оставлен вызывающему; денежной разницы в расчётах нет",nk/excise/tax.py
+Р3.9-134,docs/razvilki.md,есть,nk/fees/plata_misc.py::ad_is_payer(reading); nk/fees/plata_misc.py::ad_fee_for_days(reading); nk/fees/plata_misc.py::mining_fee_with_faulty_meter(reading); nk/fees/plata_misc.py::mining_payers_for_object(reading); nk/fees/plata_misc.py::mining_rate(reading); nk/fees/plata_misc.py::mining_fee(reading),True,,nk/fees/plata_misc.py
+Р3.9-158,docs/razvilki.md,есть,nk/subsoil/excess_profit.py::kpn_on_contract(reading),True,,nk/subsoil/excess_profit.py
+Р3.9-174,docs/razvilki.md,есть,nk/compare.py::_unified(ipn_share_reading); nk/compare.py::worker_form_ep(ipn_share_reading),False,,nk/compare.py;nk/regimes/core.py
+Р3.9-190,docs/razvilki.md,не найден,,,без переключателя: доход от уступки права требования по ДДУ (ст. 843 п. 3) смешанного основания в ядре не моделируется; разница вариантов зависит от условных чисел,
+Р3.9-166,docs/razvilki.md,не найден,,,"без переключателя: ставки ст. 814 есть в nk/subsoil/ant.py::rate, признак сложного морского проекта (ст. 756 п. 4) один на всю базу года; деление года по дням вызывающий получает двумя вызовами с частями базы, отдельного переключателя нет",nk/subsoil/ant.py
+Р3.9-171,docs/razvilki.md,есть,nk/subsoil/in_kind.py::current_payments(reading),True,,nk/subsoil/in_kind.py
+Р3.9-66,docs/razvilki.md,не найден,,,"без переключателя: процедурная норма о доступе к информационной системе банка при проверке (ст. 160 п. 1 пп. 6) ч. 2), в налоговых расчётах модели не участвует",
+Р3.9-74,docs/razvilki.md,не найден,,,"без переключателя: исключение контрактов на общераспространённые ископаемые из режима параграфа недропользователей (ст. 303 п. 3 пп. 1)), в расчётах популяции не участвует, переключателя нет",
+Р3.9-82,docs/razvilki.md,есть,nk/kpn/losses.py::compensate(reading_82); nk/kpn/losses.py::compensate(reading_82),True,,nk/kpn/losses.py
+Р3.9-163,docs/razvilki.md,есть,nk/subsoil/ant.py::right_period_ok(reading_163); nk/subsoil/ant.py::eligible(addendum); nk/subsoil/ant.py::right_period_ok(addendum); nk/subsoil/ant.py::eligible(notified_by_1_march_2018); nk/subsoil/ant.py::right_period_ok(notified_by_1_march_2018); nk/subsoil/ant.py::eligible(signed_before_2018); nk/subsoil/ant.py::right_period_ok(signed_before_2018),True,,nk/subsoil/ant.py
+Р3.9-155,docs/razvilki.md,не найден,,,"без переключателя: роялти (ст. 791 п. 1) вне первой волны; ядро получает готовый признак территории, граница 31.12.2026 в нём не считается (Н2-4-22)",nk/subsoil/royalty.py
+Р3.9-39,docs/razvilki.md,не найден,,,"без переключателя: приостановление выписки ЭСФ при смерти или признании умершим (ст. 88 п. 1 пп. 9)) в ядре не моделируется; денежной разницы нет, разница 5 рабочих дней на условном примере",
+Р3.9-63,docs/razvilki.md,есть,nk/admin/audit_basis.py::audit_form_valid(form); nk/admin/audit_basis.py::period_excluded_by_tax_audit(form); nk/admin/audit_basis.py::prescription_contents(form); nk/admin/audit_basis.py::prescription_signer(form),True,"без переключателя: nk/admin/audit_basis.py::prescription_contents при хронометражном обследовании оставляет срок без проверяемых периодов (вариант Б, ст. 154 п. 1 пп. 5)); денежной разницы нет",nk/admin/audit_basis.py
+Р3.9-71,docs/razvilki.md,не найден,,,без переключателя: ядро не различает сооружения общего пользования среди фиксированных активов (ст. 275 п. 2 пп. 3)); разница вариантов зависит от условных чисел,
+Р3.9-151,docs/razvilki.md,есть,nk/subsoil/bonus.py::add_workdays(reading); nk/subsoil/bonus.py::tax_period(reading); nk/subsoil/bonus.py::tax_period(term_start),True,,nk/subsoil/bonus.py
+Р3.9-119,docs/razvilki.md,не найден,,,без переключателя: срок заявления о ввозе по ст. 551 п. 4 и п. 6 (процедурная норма) в ядре не моделируется; разница вариантов один месяц в сроке на условном примере,nk/excise/tax.py
+Р3.9-167,docs/razvilki.md,есть,nk/subsoil/ant.py::tax_period(reading),True,,nk/subsoil/ant.py
+Р3.9-175,docs/razvilki.md,есть,nk/ecom/foreign_vat.py::kz_buyer(reading); nk/ecom/foreign_vat.py::kz_buyer(goods),True,,nk/ecom/foreign_vat.py
+Р3.9-191,docs/razvilki.md,есть,nk/transition.py::insurer_2026_adjustments(diff_reading),True,,nk/transition.py
+Р3.9-95,docs/razvilki.md,есть,nk/ipn/asset_declaration.py::deadline(reading),True,,nk/ipn/asset_declaration.py
+Р3.9-156,docs/razvilki.md,есть,nk/subsoil/excess_profit.py::gross_income(gap_reading),True,,nk/subsoil/excess_profit.py
+Р3.9-98,docs/razvilki.md,есть,nk/ipn/agent_source.py::reduction_vocational(reading_98),True,,nk/ipn/agent_source.py
+Р3.9-106,docs/razvilki.md,не найден,,,"без переключателя: комплект документов для нулевой ставки при поставке на территорию СЭЗ (ст. 470 п. 2 пп. 3), 4)): СЭЗ вне первой волны, переключателя нет",
+Р3.9-114,docs/razvilki.md,есть,nk/eaeu/vat.py::tolling_deadline_exceeded(reading_114),True,,nk/eaeu/vat.py
+Р3.9-130,docs/razvilki.md,не найден,,,"без переключателя: освобождение «рекреации» от платы за пользование природными ресурсами (ст. 627 п. 2 пп. 1) и ст. 625 п. 5 пп. 5)): плата за лесные ресурсы в популяцию не входит, переключателя нет",
+Р3.9-170,docs/razvilki.md,есть,nk/subsoil/in_kind.py::year_settlement_due(reading_170),True,,nk/core/calendar.py;nk/subsoil/in_kind.py
+Р3.9-178,docs/razvilki.md,есть,nk/nds/credit.py::credit_period_date(reading_178); nk/transition.py::vat_credit_car(reading_178); nk/nds/credit.py::credit_period_date(passenger_car_fixed_asset); nk/transition.py::vat_credit_car(year); nk/transition.py::insurer_2026_adjustments(year),True,,nk/nds/credit.py;nk/transition.py
+Р3.9-A56,docs/razvilki.md,есть,nk/kpn/fixed_assets.py::small_balance_deduction(reading_282),True,,nk/kpn/fixed_assets.py
+Р3.9-A120,docs/razvilki.md,есть,nk/subsoil/ndpi_hc.py::split_volume(reading_a120); nk/subsoil/ndpi_hc.py::split_volume(gas_domestic_or_own); nk/subsoil/ndpi_hc.py::split_volume(industrial_innovative_subject),True,,nk/subsoil/ndpi_hc.py
+Р3.9-91,docs/razvilki.md,есть,nk/ipn/self_declared.py::tax_period(reading_91),True,,nk/ipn/self_declared.py
+Р3.9-К126,docs/razvilki.md,есть,nk/admin/vat_refund.py::refundable_excess(reading_k126),True,,nk/admin/vat_refund.py
+Р3.9-44,docs/razvilki.md,не найден,,,"без переключателя: оснований снятия с регистрационного учёта по ст. 94 п. 4 в ядре нет (nk/admin/registration.py ведёт сроки регистрации, порог и реестр бездействующих); на суммы налогов не влияет",nk/admin/registration.py
+Р3.9-52,docs/razvilki.md,не найден,,,"без переключателя: nk/admin/registration.py::is_dormant принимает число полных месяцев после последней отчётности (ст. 108 п. 1), счёт конца срока оставлен вызывающему; разница вариантов один день, денежной разницы нет",nk/admin/registration.py
+Р3.9-140,docs/razvilki.md,есть,nk/nonres/individuals.py::individual_declaration_deadline(reading_140),True,,nk/nonres/individuals.py
+Р3.9-188,docs/razvilki.md,есть,nk/transition.py::real_estate_gain_taxable(reading_188); nk/transition.py::real_estate_gain_taxable(contribution),True,,nk/transition.py
+Р3.9-19,docs/razvilki.md,не найден,,,"без переключателя: срок представления сведений уполномоченным органом в области охраны окружающей среды (ст. 52 п. 7 ч. 2): обязанность органа, не налогоплательщика, функции в nk/ нет, переключателя нет",nk/core/calendar.py
+Р3.9-75,docs/razvilki.md,функция названа,nk/kpn2/subsoil.py::unproductive_well_costs,,"без переключателя: nk/kpn2/subsoil.py::unproductive_well_costs (ст. 314) берёт суммы расходов до и после даты начала добычи входом, расходы самого дня относит вызывающий; переключатель не нужен",nk/kpn2/subsoil.py
+Р3.9-A139,docs/razvilki.md,есть,nk/subsoil/ant.py::payment_due(reading_a139),True,,nk/subsoil/ant.py
+Р3.9-A35,docs/razvilki.md,есть,nk/admin/registration.py::registration_deadline(termination_reading); nk/admin/registration.py::registration_deadline(notice),True,,nk/admin/registration.py
+Р3.9-A123,docs/razvilki.md,функция названа,nk/subsoil/ndpi_min.py::value; nk/subsoil/ndpi_min.py::weighted_sale_price,,"без переключателя: nk/subsoil/ndpi_min.py::value (ст. 780 п. 3 пп. 2), п. 7) берёт цену входом, цену для объёма, переданного внутри лица, задаёт вызывающий; переключатель не нужен",nk/subsoil/ndpi_min.py
+Р3.9-К242,docs/razvilki.md,есть,nk/kpn/income_items.py::writeoff_income(reading_242); nk/kpn/income_items.py::writeoff_income(liquidation_check),True,,nk/kpn/income_items.py
+Р3.9-К348,docs/razvilki.md,есть,nk/kpn/payment.py::new_person_advance_payer(text),True,,nk/kpn/payment.py
+Р3.9-К745,docs/razvilki.md,есть,nk/prefs/invest.py::solid_payable(lease_reading); nk/prefs/invest.py::payable(leased_out); nk/prefs/invest.py::stable_rate(leased_out); nk/prefs/invest.py::solid_payable(leased_out),True,,nk/prefs/invest.py
+Р3.9-К812,docs/razvilki.md,есть,nk/subsoil/ant.py::eligible(individual_reading); nk/subsoil/ant.py::eligible(caspian_fully); nk/subsoil/ant.py::eligible(is_legal_entity),True,,nk/subsoil/ant.py
+Р3.9-269-1,docs/razvilki.md,есть,nk/kpn2/subsoil.py::research_deduction(reading_269); nk/kpn2/subsoil.py::research_deduction(science_center_financing),True,,nk/kpn/deduct_other.py;nk/kpn2/subsoil.py
+Р3.9-84-1,docs/razvilki.md,есть,nk/admin/obligation.py::penalty_accrues(appeal_reading),True,,nk/admin/measures.py;nk/admin/obligation.py
+Р3.9-К454,docs/razvilki.md,функция названа,nk/nds/turnover.py::nonresident_purchase_turnover,,"без переключателя: nk/nds/turnover.py::nonresident_purchase_turnover (ст. 454 п. 1) берёт признак «приобретено плательщиком НДС» входом (buyer_vat_payer), относить ли к плательщикам импортёра без регистрации (ст. 447 п. 1 пп. 2)), решает вызывающий; разница вариантов 160 000 тг на 1 000 000 тг услуг на условном примере записи",nk/nds/turnover.py
+Р3.9-331-1,docs/razvilki.md,есть,nk/kpn/reduction_337.py::disabled_org_kpn_reduction(count_reading),True,,nk/kpn/reduction_337.py
+Р3.9-335-1,docs/razvilki.md,есть,nk/kpn2/cfc_reductions.py::period_adjustment(foreign_period_months_2),True,,nk/kpn2/cfc_reductions.py
+Р3.9-335-2,docs/razvilki.md,есть,nk/kpn2/cfc_reductions.py::direct_coefficient(control_reading); nk/kpn2/cfc_reductions.py::direct_coefficient(has_control),True,,nk/kpn2/cfc_profit.py;nk/kpn2/cfc_reductions.py
+Р3.9-462-1,docs/razvilki.md,есть,nk/nds/turnover_size.py::commission_size(reading_462),True,,nk/nds/turnover_size.py
+Р3.9-335-3,docs/razvilki.md,есть,nk/kpn2/cfc_profit.py::total_cfc_profit(reading_335_3),True,,nk/kpn2/cfc_profit.py
+Р-36,docs/razvilki.md,есть,nk/run.py::person_burden(zero_reading); nk/social/contrib.py::social_contrib(zero_reading); nk/social/contrib.py::employer_cost(zero_reading),True,,nk/analysis/nagruzka.py;nk/run.py;nk/run2.py;nk/social/contrib.py
+Р-37,docs/razvilki.md,есть,nk/social/contrib.py::ip_self_contrib(so_zero_reading),True,,nk/analysis/nagruzka.py;nk/run.py;nk/run2.py;nk/social/contrib.py
+Р3.9-К544,docs/razvilki.md,есть,nk/excise/tax.py::fuel_sale_sphere(branch_reading),True,,nk/excise/tax.py
+Р3.9-К548,docs/razvilki.md,есть,nk/excise/tax.py::deduction(row21_reading),True,,nk/excise/tax.py
+Р3.9-К144,docs/razvilki.md,есть,nk/admin/monitoring.py::list_status_after_event(reading_n2_1_7); nk/admin/monitoring.py::list_status_after_event(criteria_reading),True,,nk/admin/monitoring.py
+Р3.9-К166,docs/razvilki.md,есть,nk/admin/audit_proc.py::barter_documents_ok(operation),True,"без переключателя: nk/admin/audit_proc.py::barter_documents_ok закодирован только вариант А (ст. 166 п. 9: заём вещами вне ЕАЭС ValueError), вариант Б не закодирован; денежной разницы в расчётах модели нет",nk/admin/audit_proc.py
+Р3.9-К129,docs/razvilki.md,есть,nk/admin/vat_refund.py::refund_schedule_kind(reading_129_p7),True,,nk/admin/vat_refund.py
+Р3.9-К667,docs/razvilki.md,есть,nk/fees/gosposhlina_667.py::notary_real_estate_fee(relative_reading); nk/fees/gosposhlina_667.py::notary_real_estate_fee(recipient_relation); nk/fees/gosposhlina_667.py::notary_real_estate_fee(relative),True,,nk/analysis/semya_poln.py;nk/fees/gosposhlina_667.py
+Р3.9-К687,docs/razvilki.md,есть,nk/nonres/withholding.py::info_chain_deadlines(calendar_reading); nk/nonres/withholding.py::info_chain_deadlines(text),True,,nk/nonres/withholding.py
+Р3.9-К718,docs/razvilki.md,есть,nk/social/rules.py::self_employed_contrib(above_threshold); nk/social/contrib.py::platform_executor_contrib(over_threshold),True,,nk/regimes/core.py;nk/social/contrib.py;nk/social/rules.py;nk/total.py
+Р3.9-К567,docs/razvilki.md,есть,nk/transport/tax.py::due_dates(payment_reading),True,,nk/transport/tax.py
+Р3.9-К518,docs/razvilki.md,есть,nk/eaeu/vat_docs.py::lease_import_value(excise_reading); nk/eaeu/vat_docs.py::lease_import_value(excise),True,,nk/eaeu/vat_docs.py
+Р3.9-К529,docs/razvilki.md,есть,nk/eaeu/vat_docs.py::commission_turnover(principal_nonresident_not_payer),True,"без переключателя: nk/eaeu/vat_docs.py::commission_turnover вариант выбирает вызывающий признаком principal_nonresident_not_payer (по умолчанию False, вариант А ст. 529 п. 2); разница 9 500 000 тг оборота на примере записи",nk/eaeu/vat_docs.py
+Р3.9-К682,docs/razvilki.md,есть,nk/nonres/rates.py::tax_at_source(treaty_reading); nk/nonres/rates.py::tax_at_source(treaty_rate),True,,nk/nonres/rates.py
+Р3.9-К679,docs/razvilki.md,есть,nk/nonres/source_income.py::claim_assignment_income_buyer(recognized_reading); nk/nonres/source_income.py::claim_income_buyer(recognized_reading),True,,nk/nonres/source_income.py
+Р-38,docs/razvilki.md,есть,nk/social/contrib.py::opvr(opvr_self_reading); nk/social/contrib.py::employer_cost(opvr_self_reading); nk/social/rules.py::self_employed_contrib(opvr_exempt_reading); nk/total.py::self_employed(opvr_self_reading); nk/social/contrib.py::opvr(birth); nk/social/contrib.py::employer_cost(birth); nk/social/contrib.py::platform_executor_contrib(birth); nk/social/rules.py::opvr_exempt(birth); nk/social/rules.py::self_employed_contrib(birth); nk/social/contrib.py::osms_employer(category); nk/social/rules.py::so_subject(category); nk/social/rules.py::osms_exempt(category); nk/social/rules.py::osms_payment_base(category); nk/social/rules.py::so_payment_base(category); nk/total.py::worker(category); nk/total.py::self_employed(category),True,,nk/social/contrib.py;nk/social/rules.py;nk/total.py
+Р3.9-К22,docs/razvilki.md,есть,nk/core/calendar.py::shift_64(reading_64); nk/nonres/treaty_agent.py::copy_of_residency_document_deadline(reading_64); nk/nonres/treaty_refund.py::appeal_resubmission_deadline(reading_64); nk/nonres/treaty_refund.py::appeal_deadline(reading_64); nk/nonres/treaty_refund.py::certificate_deadline(reading_64); nk/regimes/core.py::self_employed_month(reading_social_due); nk/regimes/core.py::unified_remittance_date(reading_64); nk/social/rules.py::self_employed_contrib(reading_social_due); nk/social/rules.py::payment_deadline(reading_social_due); nk/admin/obligation.py::limitation_expiry(shift_nonworking); nk/nonres/treaty_agent.py::excess_withheld_refund(shift_to_workday); nk/nonres/treaty_refund.py::filing_window(shift_to_workday),True,,nk/admin/obligation.py;nk/core/calendar.py;nk/nonres/treaty_agent.py;nk/nonres/treaty_refund.py;nk/regimes/core.py;nk/social/rules.py
+Р3.9-К388,docs/razvilki.md,есть,nk/ipn/gains.py::derivative_gain(purpose_rule),True,,nk/ipn/gains.py
+Р3.9-К370,docs/razvilki.md,есть,nk/ipn/non_income.py::advert_gift_taxable(unit_reading); nk/nds/turnover.py::is_not_sale_453(ad_unit_reading),True,,nk/ipn/non_income.py;nk/nds/turnover.py
+Р3.9-К126-1,docs/razvilki.md,есть,nk/admin/vat_refund.py::refundable_excess(intl_cap_by_excess),True,,nk/admin/vat_refund.py
+Р-39,docs/razvilki.md,есть,nk/total.py::ip_general(contrib_loss); nk/run.py::subject_burden(contrib_loss),True,,nk/run.py;nk/total.py
+Р-40,docs/razvilki.md,есть,nk/social/rules.py::self_employed_contrib(osms_cap_reading),True,,nk/social/rules.py
+Р3.9-К348-1,docs/razvilki.md,есть,nk/kpn/payment.py::advance_payer(disabled_reading),True,,nk/kpn/payment.py
+Р3.9-К282,docs/razvilki.md,есть,nk/kpn/fixed_assets.py::small_balance_deduction(reading_282_p1); nk/kpn/fixed_assets.py::small_balance_deduction(disposed_group1),True,,nk/kpn/fixed_assets.py
+Р3.9-К121,docs/razvilki.md,есть,nk/admin/vat_refund.py::offset_or_refund_allowed(signing_bonus_p4_reading); nk/admin/vat_refund.py::offset_or_refund_allowed(operation); nk/admin/vat_refund.py::offset_or_refund_allowed(suspended_reporting_or_audit); nk/admin/vat_refund.py::offset_or_refund_allowed(within_art_120_p3_p4_exception),True,,nk/admin/vat_refund.py
+Р3.9-К679-1,docs/razvilki.md,есть,nk/nonres/source_income.py::material_benefit_income(pp28_reading); nk/nonres/source_income.py::individual_employment_income(in_kz_activity); nk/nonres/source_income.py::material_benefit_income(in_kz_activity),True,,nk/nonres/source_income.py
+Р3.9-К441,docs/razvilki.md,есть,nk/ipn/worker.py::withhold_year(negative_reading); nk/ipn/worker.py::_withhold(negative_reading),False,,nk/ipn/worker.py
+Р3.9-К628,docs/razvilki.md,есть,nk/fees/plata_prirodnye.py::water_fee(exempt_first),True,,nk/fees/plata_prirodnye.py
+Р3.9-К558,docs/razvilki.md,есть,nk/social/sn.py::sn_ip(employees_other_activity); nk/social/sn.py::sn_ip(farm_agri); nk/social/sn.py::sn_ip(farm_self_other),True,,nk/social/sn.py
+Р-41,docs/razvilki.md,есть,nk/regimes/core.py::unified_payment(employer_size); nk/regimes/core.py::unified_payment(medium_vosms),True,,nk/regimes/core.py
+Р-42,docs/razvilki.md,есть,nk/run2.py::subj_wave2(transferred_special_reading),True,,nk/run2.py
+Р2-1,docs/v2/razvilki.md,не найден,,,"без переключателя: вариант Б отклонён в тексте развилки (п. 6 ст. 565 привязывает срок к году выпуска), не кодируется; nk/transport/tax.py::service_years",
+Р2-2,docs/v2/razvilki.md,есть,nk/run2.py::hh_wave2(other_reading); nk/transport/tax.py::annual_tax(coef_on_surcharge),True,,
+Р2-3,docs/v2/razvilki.md,есть,nk/transport/tax.py::stolen_year_share(reading),True,,
+Р2-4,docs/v2/razvilki.md,есть,nk/transport/tax.py::kfh_trucks_exempt_units(truck_power_kw); nk/transport/tax.py::kfh_trucks_exempt_set(truck_powers_kw),True,,
+Р2-5,docs/v2/razvilki.md,есть,nk/land/tax.py::industry_rate(policy); nk/land/tax.py::bonitet_when_unknown(policy),True,,
+Р2-6,docs/v2/razvilki.md,есть,nk/land/tax.py::local_decision_effective(reading),True,,
+Р2-4-1,docs/v2/razvilki.md,есть,nk/prefs/sez.py::kpn_reduction(p10_boundary_reading),True,,nk/prefs/sez.py
+Р2-4-2,docs/v2/razvilki.md,есть,nk/prefs/hub.py::ip_reduction(literal); nk/prefs/hub.py::hub_kpn(literal),True,,nk/prefs/hub.py
+Р2-4-3,docs/v2/razvilki.md,есть,nk/prefs/invest.py::stable_rate(always_signing),True,,nk/prefs/invest.py
+Р2-4-4,docs/v2/razvilki.md,есть,nk/prefs/invest.py::kpn_term(ten_calendar_years),True,,nk/prefs/invest.py
+Р2-3-1,docs/v2/razvilki.md,есть,nk/nonres/rates.py::tax_at_source(haven_priority); nk/nonres/rates.py::_code_tax(haven_priority),False,,nk/nonres/rates.py
+Р2-3-2,docs/v2/razvilki.md,есть,nk/nonres/rates.py::tax_at_source(pe_exclusion_whole_article),True,,
+Р2.1-1,docs/v2/razvilki.md,есть,nk/admin/obligation.py::penalty_amount(days_in_year),True,,
+Р2-4-5,docs/v2/razvilki.md,есть,nk/subsoil/rent_export.py::tax(marginal); nk/subsoil/rent_export.py::rent_export_tax(marginal),True,,nk/subsoil/rent_export.py
+Р2-7,docs/v2/razvilki.md,есть,nk/property/legal.py::rate(p7_reading),True,,
+Р2-4-6,docs/v2/razvilki.md,есть,nk/subsoil/general.py::ant_available(top_at_least); nk/subsoil/ant.py::eligible(top_at_least),True,,nk/subsoil/general.py
+Р2-3-3,docs/v2/razvilki.md,есть,nk/nonres/individuals.py::source_tax_individual(threshold_reading); nk/nonres/individuals.py::source_tax_individual(ytd_before); nk/nonres/individuals.py::art693_tax(ytd_before),True,,nk/nonres/individuals.py
+Р2-3-4,docs/v2/razvilki.md,есть,nk/nonres/individuals.py::immigrant_tax(rate),True,,
+Р2-4-7,docs/v2/razvilki.md,есть,nk/subsoil/bonus.py::license_bonus(upper_exclusive),True,,nk/subsoil/bonus.py
+Р2-4-8,docs/v2/razvilki.md,есть,nk/subsoil/bonus.py::start_hc_production(unapproved_pro_rata),True,,
+Р2-4-9,docs/v2/razvilki.md,есть,nk/admin/audit_proc.py::prescription_delivery_deadline(is_workday),True,,
+Р2-4-10,docs/v2/razvilki.md,есть,nk/subsoil/historic.py::start_of_payment(reading),True,,nk/subsoil/historic.py
+Р2.1-2,docs/v2/razvilki.md,есть,nk/admin/obligation.py::penalty_accrues(reading),True,,
+Р2-8,docs/v2/razvilki.md,есть,nk/fees/sbory.py::first_registration_code(boundary); nk/fees/sbory.py::first_registration_fee(boundary); nk/fees/sbory.py::axle_fee(boundary),True,,nk/fees/sbory.py
+Р2-4-11,docs/v2/razvilki.md,есть,nk/subsoil/ndpi_hc.py::oil_rate_2027(mode),True,,
+Р2-4-12,docs/v2/razvilki.md,есть,nk/subsoil/ndpi_hc.py::ndpi_gas(own_needs_reading),True,,
+Р2-9,docs/v2/razvilki.md,есть,nk/fees/plata_land.py::exploration_rate_mrp(boundary),True,,
+Р2-4-13,docs/v2/razvilki.md,не найден,,,"без переключателя: формулы биржевой и мировой цены в sources изображениями (NEED_SOURCES.md); вариант Б (взвешивание) из текста не следует, кодировать нечего",
+Р2-10,docs/v2/razvilki.md,есть,nk/excise/tax.py::vehicle_excise(whole_volume),True,,
+Р2-3-5,docs/v2/razvilki.md,есть,nk/kpn2/derivatives.py::is_long_term(swap_term_condition_applies),True,,nk/kpn2/derivatives.py
+Р2-4-14,docs/v2/razvilki.md,есть,nk/ipn/asset_declaration.py::cash_to_report(cap_reading),True,,nk/ipn/asset_declaration.py
+Р2-4-15,docs/v2/razvilki.md,есть,nk/nonres/pe_tax.py::pe_credit_for_withheld(agreement_reading); nk/transition.py::pension_recalc_window(reading),True,,nk/transition.py
+Р2-3-6,docs/v2/razvilki.md,не найден,,,"без переключателя: формула ст. 316 п. 2 в тексте отсутствует (NEED_SOURCES.md); nk/kpn2/uranium.py::amortization реализует вариант А, переключателя на вариант Б нет",
+Р2-4-16,docs/v2/razvilki.md,есть,nk/admin/audit_proc.py::vat_refund_amount(reading),True,,
+Р2-3-7,docs/v2/razvilki.md,есть,nk/kpn/status.py::agri_coop_provisions_apply(reading),True,,nk/kpn/status.py
+Р2-А2-2,docs/v2/razvilki.md,есть,nk/land/tax.py::base_rate(reading),True,,
+Р2-4-2а,docs/v2/razvilki.md,есть,nk/prefs/invest.py::solid_annul_from(reading),True,,
+Р2-Б2-2,docs/v2/razvilki.md,есть,nk/transport/tax.py::org_tax(truck_reading); nk/transport/tax.py::_org_exempt(truck_reading); nk/transport/tax.py::person_tax(truck_reading),False,,
+Р2-4-17,docs/v2/razvilki.md,есть,nk/prefs/invest.py::capped_end_year(reading); nk/prefs/invest.py::payable(reading),True,,
+Р2-2-1,docs/v2/razvilki.md,есть,nk/fees/plata_prirodnye.py::hunting_rate(single_column); nk/fees/plata_prirodnye.py::hunting_fee(single_column),True,,
+Р2-2-2,docs/v2/razvilki.md,есть,nk/fees/plata_prirodnye.py::wood_rate(sparse); nk/fees/plata_prirodnye.py::wood_fee(sparse); nk/fees/plata_prirodnye.py::slash_fee(sparse),True,,
+Р2-2-3,docs/v2/razvilki.md,есть,nk/fees/plata_prirodnye.py::fish_installments(reading),True,,
+Р2-3-8,docs/v2/razvilki.md,есть,nk/fees/plata_misc.py::mining_rate(reading),True,,
+Р2-4-18,docs/v2/razvilki.md,есть,nk/fees/gosposhlina_667.py::notary_real_estate_fee(mortgage_reading),True,,
+Р2-2-4,docs/v2/razvilki.md,есть,nk/fees/plata_eco.py::rate_mrp(bap_unit); nk/fees/plata_eco.py::rate_unit(bap_unit); nk/fees/plata_eco.py::fee(bap_unit),True,,
+Р2-2-5,docs/v2/razvilki.md,есть,nk/fees/plata_eco.py::table_key(cat23_reading); nk/fees/plata_eco.py::fee(cat23_reading),True,,
+Р2-2-6,docs/v2/razvilki.md,есть,nk/fees/plata_eco.py::payment_deadline(cross_ref),True,,
+Р2-3-9,docs/v2/razvilki.md,есть,nk/nonres/withholding.py::resident_voluntary_payment(reading); nk/nonres/withholding.py::resident_voluntary_report_deadline(reading),True,,
+Р2-3-10,docs/v2/razvilki.md,есть,nk/nonres/pe.py::similar_contracts(reading),True,,
+Р2-14,docs/v2/razvilki.md,есть,nk/property/individual.py::tax_with_exemption(reading),True,,
+Р2-4-19,docs/v2/razvilki.md,есть,nk/prefs/hub.py::hub_kpn(ip_base),True,,
+Р2-9б,docs/v2/razvilki.md,есть,nk/subsoil/rent_export.py::period_of_obligation(reading),True,,
+Р2-4-20,docs/v2/razvilki.md,есть,nk/ipn/property.py::held_at_least(mode); nk/transition.py::_before_start(boundary); nk/transition.py::housing_exempt(boundary),True,,
+Р2-3-11,docs/v2/razvilki.md,есть,nk/nonres/individuals.py::art693_taxable_income(reading); nk/nonres/individuals.py::art693_per_person(reading),True,,
+Р2-3-12,docs/v2/razvilki.md,есть,nk/nonres/treaty_refund.py::filed_late_p9_pp1(reading),True,,
+Р2-4-21,docs/v2/razvilki.md,есть,nk/admin/np_invoice.py::buyer_request_in_time(reading); nk/admin/np_invoice.py::paper_entry_deadline(reading); nk/core/calendar.py::non_working_days(reading); nk/core/calendar.py::is_workday(reading); nk/core/calendar.py::next_workday(reading); nk/core/calendar.py::add_workdays(reading); nk/core/calendar.py::shift_64(reading_64); nk/nds/invoice.py::_shift_64(reading); nk/nds/invoice.py::invoice_required(reading); nk/nds/invoice.py::buyer_request_in_time(reading); nk/nds/invoice.py::paper_entry_deadline(reading); nk/nds/invoice.py::invoice_deadline(reading_64); nk/nds/invoice.py::invoice_on_time(reading),False,,nk/admin/np_invoice.py;nk/core/calendar.py;nk/nds/invoice.py
+Р2-3-13,docs/v2/razvilki.md,есть,nk/kpn2/provisions.py::forgiveness_pp8_pp9(reading),True,,
+Р2-3-14,docs/v2/razvilki.md,есть,nk/kpn2/uranium.py::v2_2026(reading),True,,
+Р2-3-15,docs/v2/razvilki.md,есть,nk/fees/plata_misc.py::mining_fee_with_faulty_meter(reading),True,,
+Р2-3-16,docs/v2/razvilki.md,есть,nk/fees/plata_misc.py::mining_payers_for_object(reading),True,,
+Р2-3-17,docs/v2/razvilki.md,есть,nk/fees/plata_misc.py::ad_fee_for_days(reading),True,,
+Р2.1-3,docs/v2/razvilki.md,есть,nk/admin/deferral.py::penalties_accrue_during_change(emergency_exception_applies),True,,
+Р2.1-4,docs/v2/razvilki.md,есть,nk/admin/trust.py::manager_individual_options(reading),True,,
+Р2.1-5,docs/v2/razvilki.md,есть,nk/admin/measures.py::property_restriction_amount(reading),True,,
+Р2.1-6,docs/v2/razvilki.md,есть,nk/admin/info.py::notary_reports_contract(reading),True,,
+Р2-4-22,docs/v2/razvilki.md,есть,nk/subsoil/historic.py::schedule(small_old_reading),True,,
+Р2-4-23,docs/v2/razvilki.md,есть,nk/subsoil/ndpi_min.py::water_tax(no_separate_reading),True,,
+Р2-3-18,docs/v2/razvilki.md,есть,nk/kpn2/subsoil.py::in_kind_tax_payment(reading),True,,
+Р2-3-19,docs/v2/razvilki.md,есть,nk/kpn2/provisions.py::former_bank_forgiveness_not_income(reading),True,,
+Р2-5-1,docs/v2/razvilki.md,есть,nk/excise/tax.py::is_payer(assembly_reading),True,,
+Р2-5-2,docs/v2/razvilki.md,есть,nk/excise/tax.py::import_alcohol_cigar_adv(reading),True,,
+Р2-4-24,docs/v2/razvilki.md,есть,nk/fees/gosposhlina_667.py::court_exempt(pp18_reading),True,,
+Р2-5-3,docs/v2/razvilki.md,есть,nk/fees/plata_eco.py::coefficient(table_reading); nk/fees/plata_eco.py::fee(table_reading),True,,
+Р2-2-38,docs/v2/razvilki.md,есть,nk/eaeu/vat_docs.py::leasing_invoice_amounts(reading),True,,
+Р2-11,docs/v2/razvilki.md,есть,nk/land/tax.py::local_factor(reading_576),True,,
+Р2-12,docs/v2/razvilki.md,есть,nk/property/individual.py::shared_object_tax(reading),True,,
+Р2-3-20,docs/v2/razvilki.md,есть,nk/ipn/non_income.py::per_diem_taxable(reading); nk/nonres/exemptions.py::director_compensation_limit(reading),True,,nk/ipn/non_income.py
+Р2-3-21,docs/v2/razvilki.md,есть,nk/nonres/exemptions.py::director_compensation_limit(residence_reading),True,,
+Р2-3-22,docs/v2/razvilki.md,есть,nk/nonres/individuals.py::foreign_staff_base(reading),True,,
+Р2-3-23,docs/v2/razvilki.md,есть,nk/kpn2/cfc_statement.py::recognised_as_holder(reading),True,,
+Р2-3-24,docs/v2/razvilki.md,есть,nk/kpn2/subsoil_balances.py::balance_after_corrections(reading),True,,
+Р2-3-25,docs/v2/razvilki.md,есть,nk/ipn/non_income.py::per_diem_taxable(reading),True,,
+Р2-3-26,docs/v2/razvilki.md,есть,nk/kpn2/cfc_status.py::effective_rate(reading),True,снята или закрыта,
+Р2-1-1,docs/v2/razvilki.md,есть,nk/nds/exempt_list.py::import_exempt_16(reading),True,,
+Р2-1-2,docs/v2/razvilki.md,есть,nk/admin/vat_refund.py::overpaid_amount_p3(reading),True,,
+Р2-2-39,docs/v2/razvilki.md,есть,nk/admin/audit_proc.py::vat_refund_amount(reading); nk/eaeu/vat.py::tolling_work_rate(reading); nk/admin/audit_proc.py::vat_audit_periods(kind); nk/admin/audit_proc.py::currency_proceeds_required(kind),True,,nk/admin/audit_proc.py
+Р2-3-27,docs/v2/razvilki.md,есть,nk/kpn2/cfc_reductions.py::group_dividends_reduction(reading),True,,
+Р2-3-28,docs/v2/razvilki.md,есть,nk/kpn2/cfc_reductions.py::group_dividends_reduction(same_dividends),True,,
+Р2-3-29,docs/v2/razvilki.md,не найден,,,"без переключателя: nk/nonres/pe.py::fixed_place_pe (ст. 227 п. 2) сравнивает с порогом 10 дней число дней exhibition_goods_sale_days, которое подаёт вызывающий (по каждой выставке или в сумме); вариант функция не выбирает",nk/nonres/pe.py;nk/nonres/pe_tax.py
+Р2-3-30,docs/v2/razvilki.md,есть,nk/admin/tax_accounting.py::default_allocation_method(reading); nk/admin/tax_accounting.py::default_allocation_method(kind),True,,nk/admin/tax_accounting.py;nk/kpn/rates.py;nk/subsoil/accounting.py
+Р2.2-55,docs/v2/razvilki.md,есть,nk/excise/tax.py::fuel_sale_sphere(reading),True,,
+Р2-1-3,docs/v2/razvilki.md,есть,nk/nds/exempt_list.py::agreement_use_condition_kept(reading),True,,
+Р3.3-1,docs/v3/razvilki.md,есть,nk/regimes/core.py::unified_payment(variant),True,,nk/regimes/core.py
+Р3.3-2,docs/v3/razvilki.md,не найден,,,снята или закрыта,
+Р3.3-3,docs/v3/razvilki.md,есть,nk/regimes/core.py::simplified_year(wage_reading); nk/total.py::ip_simplified(wage_reading),True,,nk/regimes/core.py;nk/total.py
+Р3.3-4,docs/v3/razvilki.md,не найден,,,"без переключателя: вариант только в indep/ (заявленный доход ИП): в nk доход для ОПВ и СО задаётся входом (ip_self_contrib, income_declared), развилка сводится к выбору входа",
+Р3.3-5,docs/v3/razvilki.md,не найден,,,"без переключателя: вариант только в indep/ (земля казино, графа 3 или 4 ст. 577): в nk график ставок один (nk/land/tax.py), переключателя нет",
+Р3.6-1,docs/v3/razvilki.md,есть,nk/property/individual.py::statutory_value(k_mrp_reading),True,,nk/analysis/indexaciya.py;nk/property/individual.py
+Р3.8-1,docs/v3/razvilki.md,есть,nk/analysis/sankcii_sochetaniya.py::fine_278_1(variant); nk/analysis/sankcii_sochetaniya.py::total_ratio(variant),True,,nk/analysis/sankcii_sochetaniya.py
+Р3.4-1,docs/v3/razvilki.md,есть,nk/total.py::ip_general(so_deductible),True,,nk/total.py
+Р3.4-2,docs/v3/razvilki.md,есть,nk/run2.py::subj_wave2(se_eaeu_payer),True,,nk/run2.py
+Р3.7-1,docs/v3/razvilki.md,есть,nk/kpn/core.py::kpn_year(credit_reading); nk/kpn/core.py::_kpn_result(credit_reading),False,,nk/analysis/formy.py;nk/kpn/core.py
+Р3.8-2,docs/v3/razvilki.md,есть,nk/analysis/koap_sostavy.py::fine(variant),True,,nk/analysis/koap_sostavy.py
+Р3.3-6,docs/v3/razvilki.md,не найден,,,"без переключателя: развилка закрыта: nk верно (вариант Б, договор выше п. 2 по ст. 22 п. 5): в nk ставка договора (treaty_rate) всегда выше п. 2 (nk/nonres/rates.py:36-37), переключателя нет; tax_at_source(haven_priority) относится к другой развилке Р2-3-1 (п. 3 «Астана Хаб» против льготного государства п. 2); расхождение в indep/nonres.py (исполнитель 3)",nk/nonres/rates.py
+Р3.7-2,docs/v3/razvilki.md,не найден,,,снята или закрыта,
+Р3.4-3,docs/v3/razvilki.md,есть,nk/analysis/admin_load.py::SELF_SOCIAL_READING(SELF_SOCIAL_READING),True,,nk/analysis/admin_load.py
+Р3.2-1,docs/v3/razvilki.md,есть,nk/run2.py::housing_objects(base),True,,nk/run2.py
+Р3.8-3,docs/v3/razvilki.md,есть,nk/analysis/koap_sostavy.py::fine(variant),True,,
+Р3.7-3,docs/v3/razvilki.md,есть,nk/analysis/formy.py::property_rate_individual_business(variant); nk/analysis/formy.py::group_disposal_deduction(variant); nk/analysis/formy.py::fx_income_ipn(variant),True,,nk/analysis/formy.py
+Р3.7-4,docs/v3/razvilki.md,есть,nk/analysis/formy.py::property_rate_individual_business(variant); nk/analysis/formy.py::group_disposal_deduction(variant); nk/analysis/formy.py::fx_income_ipn(variant),True,,nk/analysis/formy.py;nk/kpn/fixed_assets.py
+Р3.1-1,docs/v3/razvilki.md,есть,nk/analysis/sroki.py::profile_self_employed(reading),True,,nk/analysis/sroki.py
+Р3.4-4,docs/v3/razvilki.md,есть,nk/excise/tax.py::rate(text),True,,
+Р3.4-5,docs/v3/razvilki.md,есть,nk/social/contrib.py::ip_self_contrib(opv_cap_text),True,,
+Р3.4-6,docs/v3/razvilki.md,есть,nk/land/tax.py::base_rate(text); nk/land/tax.py::annual_tax(text),True,,
+Р3.5-1,docs/v3/razvilki.md,есть,nk/ipn/reductions.py::reduction_400(text),True,,
+Р3.6-2,docs/v3/razvilki.md,есть,nk/ipn/reductions.py::social_deduction_full(adoption_reading),True,,
+Р3.5-2,docs/v3/razvilki.md,не найден,,,"без переключателя: срок ответа профучастников (ст. 56 п. 13) в расчёте не участвует (администрирование), кодировать нечего",
+Р3.2-5,docs/v3/razvilki.md,не найден,,,снята или закрыта,nk/ipn/other.py
+Р3.2-2,docs/v3/razvilki.md,есть,nk/kpn/non_income.py::ifrs_value_change_income(text),True,,nk/kpn/non_income.py
+Р3.2-3,docs/v3/razvilki.md,есть,nk/nonres/exemptions.py::_p4(text),True,,nk/nonres/exemptions.py
+Р3.2-4,docs/v3/razvilki.md,есть,nk/nonres/withholding.py::is_tax_agent(text); nk/nonres/withholding.py::info_chain_deadlines(text),True,,nk/nonres/withholding.py
+Р3.6-3,docs/v3/razvilki.md,есть,nk/analysis/poisk_doli.py::dividend_vs_sale(reading),True,,nk/analysis/poisk_doli.py
+Р3.4-7,docs/v3/razvilki.md,есть,nk/ipn/income_kinds.py::worker_noncash_income(services_text),True,,
+Р3.4-8,docs/v3/razvilki.md,есть,nk/ipn/agent_source.py::reduction_unconditional(annuity_not_prepension),True,,
+Р3.4-9,docs/v3/razvilki.md,есть,nk/nds/credit.py::credit_adjustment_land(text),True,,
+Р3.4-10,docs/v3/razvilki.md,есть,nk/nonres/treaty_agent.py::article706_conditions(text); nk/nonres/treaty_agent.py::excess_withheld_refund(text),True,,
+Р3.2-6,docs/v3/razvilki.md,есть,nk/kpn/reduction_337.py::disabled_workers_reduction(variant),True,,nk/analysis/kpn_priznaki.py;nk/kpn/reduction_337.py
+Р3.2-7,docs/v3/razvilki.md,есть,nk/ipn/reductions.py::cfc_ipn(reading),True,,nk/ipn/reductions.py
+Р3.7-5,docs/v3/razvilki.md,есть,nk/regimes/simplified_multirate.py::simplified_multi_rate(variant),True,,
+Р3.7-6,docs/v3/razvilki.md,не найден,,,"без переключателя: принято А (развилка): в расчёте модели декларация об активах несовершеннолетнего не считается; nk/ipn/asset_declaration.py::who_files(True) возвращает «законный представитель» (вариант Б), по умолчанию действует А",
+Р3.7-7,docs/v3/razvilki.md,есть,nk/kpn/payment.py::advance_after_declaration(zero_after_cfc_exclusion),True,,nk/kpn/payment.py
+Р3.2-8,docs/v3/razvilki.md,есть,nk/run.py::SCHOLAR_FULL_TIME(SCHOLAR_FULL_TIME),True,,nk/analysis/predelnye.py;nk/run.py
+Р3.2-9,docs/v3/razvilki.md,есть,nk/property/individual.py::exempt_threshold_mrp(other_reading); nk/run2.py::is_disabled(other_reading); nk/run2.py::hh_wave2(other_reading); nk/total.py::other_has_benefits(reading); nk/total.py::osms_disability_exempt(reading); nk/total.py::worker(foreign_opv_reading); nk/total.py::self_employed(opvr_self_reading); nk/total.py::ip_simplified(ip_base),False,,nk/total.py
+Р3.5-3,docs/v3/razvilki.md,есть,nk/analysis/formy.py::ipn_270_02_dividends(art409),True,,nk/analysis/formy.py
+Р3.5-4,docs/v3/razvilki.md,есть,nk/analysis/formy.py::property_rate_individual_business(variant); nk/analysis/formy.py::group_disposal_deduction(variant); nk/analysis/formy.py::fx_income_ipn(variant),True,,nk/analysis/formy.py
+Р3.5-5,docs/v3/razvilki.md,есть,nk/kpn/deduct_interest.py::doubtful_claim_start(assignee_reading),True,,
+Р3.5-6,docs/v3/razvilki.md,не найден,,,снята или закрыта,
+Р3.5-7,docs/v3/razvilki.md,есть,nk/kpn/fx_gain.py::fx_gain_tenge(variant),True,,nk/kpn/fx_gain.py
+Р3.5-8,docs/v3/razvilki.md,есть,nk/ipn/agent_source.py::dr_dividend_withheld(rate_variant),True,,
+Р3.5-9,docs/v3/razvilki.md,есть,nk/ipn/agent_source.py::dr_dividend_withheld(rate_variant),True,,
+Р3.5-10,docs/v3/razvilki.md,есть,nk/nds/zero_rate.py::intl_carrier_leg_is_international(transit_reading); nk/nds/zero_rate.py::intl_transport_kind(transit); nk/nds/zero_rate.py::intl_carrier_leg_is_international(transit),True,,nk/nds/zero_rate.py
+Р3.6-4,docs/v3/razvilki.md,есть,nk/analysis/gorizont.py::immigrant_person_side(opv_reading),True,,nk/analysis/gorizont.py
+Р3.5-11,docs/v3/razvilki.md,есть,nk/admin/obligation.py::penalty_accrues(reading); nk/admin/obligation.py::emergency_suspension_end(reading); nk/nds/turnover.py::lease_payment_date(reading); nk/nds/turnover.py::lease_payment_date(art213_met),True,,nk/admin/obligation.py;nk/nds/turnover.py
+Р3.5-12,docs/v3/razvilki.md,есть,nk/nds/registration_window.py::turnover_before_registration(reading),True,,nk/nds/registration_window.py
+Р3.5-13,docs/v3/razvilki.md,не найден,,,"без переключателя: вариант Б не закодирован: nk/regimes/core.py::farm_income (ст. 729) принимает уже посчитанные суммы; различие читается только по ссылке на ст. 237-256, расчёт сумм вне модели",nk/regimes/core.py
+Р3.2-10,docs/v3/razvilki.md,есть,nk/fees/plata_misc.py::ad_size_class(boundary),True,,nk/fees/plata_misc.py
+Р3.2-11,docs/v3/razvilki.md,есть,nk/compare.py::too_social(reading); nk/kpn/core.py::rate(social_reading); nk/kpn/core.py::kpn_year(social_reading); nk/kpn/rates.py::kpn_by_activity(reading_r39_6); nk/kpn/rates.py::social_org_kpn(reading); nk/nonres/pe_tax.py::pe_total_burden(art330_net_reading); nk/total.py::too_general(social_reading),True,,nk/kpn/core.py;nk/kpn/rates.py
+Р3.2-12,docs/v3/razvilki.md,не найден,,,без переключателя: норма Соцкодекса о коэффициенте стажа вне nk (выплаты не считаются); оба варианта разобраны цифрами в Н3.2-32,
+Р3.2-13,docs/v3/razvilki.md,есть,nk/eaeu/vat.py::import_base(gap_reading),True,,nk/eaeu/vat.py
+Р3.8-4,docs/v3/razvilki.md,не найден,,,снята или закрыта,
+Р3.8-5,docs/v3/razvilki.md,не найден,,,без переключателя: пособие по ст. 237 СК вне nk (выплаты не считаются); оба варианта разобраны цифрами в Н3.8-12,
+Р3.8-6,docs/v3/razvilki.md,есть,nk/social/contrib.py::platform_executor_net(platform_burden),True,,nk/social/contrib.py
+Р3.8-7,docs/v3/razvilki.md,не найден,,,без переключателя: пособие по ст. 236 СК вне nk (выплаты не считаются); оба варианта разобраны цифрами в Н3.8-14,
+Р3.5-14,docs/v3/razvilki.md,есть,nk/ipn/agent_source.py::dr_remit_deadline(reading),True,,
+Р3.5-15,docs/v3/razvilki.md,есть,nk/core/calendar.py::non_working_days(reading); nk/core/calendar.py::is_workday(reading); nk/core/calendar.py::next_workday(reading); nk/core/calendar.py::add_workdays(reading),True,,nk/core/calendar.py
+Р3.5-16,docs/v3/razvilki.md,есть,nk/analysis/sroki.py::build(social_shift),True,,nk/analysis/sroki.py
+Р3.5-17,docs/v3/razvilki.md,есть,nk/property/legal.py::leased_share(reading),True,,nk/property/legal.py
+Р3.5-18,docs/v3/razvilki.md,есть,nk/property/legal.py::network_in_base(reading),True,,nk/property/legal.py
+Р3.5-19,docs/v3/razvilki.md,есть,nk/property/individual.py::payer_in_case(joint_reading); nk/property/individual.py::payer_in_case(joint_agreed),True,,nk/property/individual.py
+Р3.5-20,docs/v3/razvilki.md,не найден,,,без переключателя: акциз на топливо по акту № 1049 вне популяции (нет цены Цсрв); оба чтения порога «по цене выше 214584» разобраны цифрами в Н3.5-57 и сертификате N3_5_57,

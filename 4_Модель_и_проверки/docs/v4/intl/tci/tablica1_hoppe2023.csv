@@ -1,0 +1,101 @@
+страна (* ОЭСР 2016),TCI,уровень,код,уровень кода,рамка,уровень рамки
+Afghanistan,0.40,High,0.45,Medium,0.36,High
+Albania,0.50,Very high,0.51,High,0.50,Very high
+Argentina,0.36,Medium,0.43,Medium,0.29,Medium
+Armenia,0.33,Low,0.31,Very low,0.35,High
+Australia*,0.39,High,0.53,Very high,0.25,Low
+Austria*,0.34,Low,0.48,High,0.21,Very low
+Azerbaijan,0.37,Medium,0.31,Very low,0.44,Very high
+Bangladesh,0.35,Low,0.47,Medium,0.23,Very low
+Barbados,0.36,Medium,0.28,Very low,0.43,Very high
+Belarus,0.33,Low,0.34,Low,0.32,Medium
+Belgium*,0.37,Medium,0.44,Medium,0.29,Medium
+Botswana,0.34,Low,0.33,Very low,0.34,High
+Brazil,0.53,Very high,0.61,Very high,0.46,Very high
+Bulgaria,0.27,Very low,0.23,Very low,0.31,Medium
+Canada*,0.37,Medium,0.50,High,0.25,Low
+Chile*,0.42,Very high,0.58,Very high,0.26,Low
+"China, People’s",0.41,High,0.48,High,0.33,High
+Colombia,0.52,Very high,0.64,Very high,0.41,Very high
+Costa Rica,0.36,Medium,0.34,Low,0.38,Very high
+Croatia,0.47,Very high,0.50,High,0.44,Very high
+Cyprus,0.35,Low,0.37,Low,0.32,Medium
+Czech,0.43,Very high,0.49,High,0.38,Very high
+Denmark*,0.36,Medium,0.47,Medium,0.25,Low
+Dominican,0.33,Low,0.36,Low,0.30,Medium
+Ecuador,0.42,High,0.54,Very high,0.30,Medium
+Egypt,0.51,Very high,0.57,Very high,0.45,Very high
+El Salvador,0.33,Low,0.34,Low,0.31,Medium
+Estonia*,0.22,Very low,0.18,Very low,0.26,Low
+Ethiopia,0.40,High,0.33,Very low,0.47,Very high
+Finland*,0.34,Low,0.46,Medium,0.23,Very low
+France*,0.40,High,0.54,Very high,0.25,Low
+Germany*,0.37,Medium,0.48,High,0.26,Low
+Ghana,0.48,Very high,0.58,Very high,0.37,High
+Greece*,0.43,Very high,0.50,High,0.37,Very high
+Guatemala,0.35,Low,0.34,Low,0.36,High
+Hong Kong,0.25,Very low,0.26,Very low,0.24,Low
+Hungary*,0.35,Medium,0.37,Low,0.34,High
+India,0.39,High,0.55,Very high,0.24,Low
+Indonesia,0.48,Very high,0.56,Very high,0.40,Very high
+Ireland*,0.30,Very low,0.41,Low,0.19,Very low
+Israel*,0.28,Very low,0.36,Low,0.21,Very low
+Italy*,0.45,Very high,0.56,Very high,0.34,High
+Jamaica,0.33,Low,0.32,Very low,0.34,High
+Japan*,0.33,Low,0.48,High,0.18,Very low
+"Jersey, Channel",0.19,Very low,0.20,Very low,0.18,Very low
+Kazakhstan,0.42,High,0.49,High,0.35,High
+Kenya,0.40,High,0.50,High,0.30,Medium
+"Korea,",0.30,Very low,0.41,Low,0.19,Very low
+Kosovo,0.41,High,0.43,Medium,0.38,Very high
+"Lao, People’s",0.37,Medium,0.37,Low,0.38,Very high
+Lebanon,0.42,Very high,0.48,High,0.37,High
+Liechtenstein,0.26,Very low,0.40,Low,0.12,Very low
+Lithuania,0.27,Very low,0.32,Very low,0.23,Very low
+Luxembourg*,0.27,Very low,0.34,Low,0.19,Very low
+Macedonia,0.34,Low,0.30,Very low,0.39,Very high
+Madagascar,0.37,Medium,0.42,Medium,0.32,Medium
+Malaysia,0.34,Low,0.47,Medium,0.22,Very low
+Malta,0.32,Low,0.46,Medium,0.18,Very low
+Mauritius,0.22,Very low,0.30,Very low,0.14,Very low
+Mexico*,0.42,Very high,0.51,Very high,0.32,Medium
+Mongolia,0.45,Very high,0.55,Very high,0.35,High
+Netherlands*,0.32,Low,0.49,High,0.16,Very low
+New Zealand*,0.28,Very low,0.35,Low,0.21,Very low
+Nicaragua,0.20,Very low,0.12,Very low,0.29,Medium
+Nigeria,0.42,Very high,0.53,Very high,0.32,Medium
+Norway*,0.34,Low,0.44,Medium,0.24,Low
+Oman,0.30,Very low,0.31,Very low,0.29,Medium
+Pakistan,0.39,High,0.49,High,0.30,Medium
+Peru,0.37,Medium,0.37,Low,0.36,High
+Philippines,0.46,Very high,0.63,Very high,0.29,Medium
+Poland*,0.41,High,0.49,High,0.34,High
+Portugal*,0.37,Medium,0.49,High,0.24,Low
+Puerto Rico,0.30,Very low,0.33,Very low,0.27,Low
+Qatar,0.33,Low,0.30,Very low,0.35,High
+Romania,0.39,High,0.43,Medium,0.36,High
+Russian,0.42,High,0.53,Very high,0.30,Medium
+Saudi Arabia,0.44,Very high,0.47,Medium,0.41,Very high
+Serbia,0.40,High,0.45,Medium,0.35,High
+Singapore,0.25,Very low,0.33,Very low,0.17,Very low
+Slovakia*,0.42,High,0.54,Very high,0.29,Medium
+Slovenia*,0.37,Medium,0.47,Medium,0.28,Low
+South Africa,0.39,High,0.49,High,0.28,Medium
+Spain*,0.38,Medium,0.51,Very high,0.24,Low
+Sri Lanka,0.40,High,0.45,Medium,0.36,High
+Sweden*,0.36,Medium,0.49,High,0.24,Low
+Switzerland*,0.31,Very low,0.42,Medium,0.21,Very low
+Taiwan,0.34,Low,0.41,Low,0.27,Low
+Tanzania,0.47,Very high,0.57,Very high,0.37,High
+Thailand,0.40,High,0.46,Medium,0.34,High
+Tunisia,0.30,Very low,0.34,Low,0.27,Low
+Turkey*,0.37,Medium,0.45,Medium,0.29,Medium
+Uganda,0.31,Very low,0.35,Low,0.27,Low
+Ukraine,0.40,High,0.42,Low,0.37,Very high
+United,0.35,Medium,0.48,High,0.23,Very low
+United States of,0.37,Medium,0.50,High,0.23,Low
+Uruguay,0.34,Low,0.41,Low,0.27,Low
+Venezuela,0.35,Medium,0.30,Very low,0.41,Very high
+Vietnam,0.45,Very high,0.53,Very high,0.37,Very high
+Yemen,0.23,Very low,0.25,Very low,0.21,Very low
+Zimbabwe,0.49,Very high,0.43,Medium,0.54,Very high

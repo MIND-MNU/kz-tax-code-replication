@@ -1,0 +1,9 @@
+block,dwelling,transport_no_benefit,transport_both,property_gold,property_silver,diff_property,notary_both,wage_month,deduction_adopter,deduction_birth_parent,ipn_gain_adopter,reading,price,purchase,assessed,basis_after_gift,gain_joint_sale,gain_after_divorce_gift,tax_joint,tax_gift,diff,real_estate_relative,real_estate_other,vehicle_relative,vehicle_other,diff_real_estate,diff_vehicle,alimony_year,ipn_payer,ipn_payer_after_alimony,ipn_on_alimony_recipient
+silver_vs_gold,15000000.0,16475.0,0.0,13287.5,26100.0,12812.5,0.0,,,,,,,,,,,,,,,,,,,,,,,,
+silver_vs_gold,40000000.0,16475.0,0.0,124975.0,146600.0,21625.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,
+adopter,,,,,,,,600000.0,3814650.0,0.0,381465.0,A,,,,,,,,,,,,,,,,,,,
+adopter,,,,,,,,600000.0,0.0,0.0,0.0,B,,,,,,,,,,,,,,,,,,,
+divorce_gift,,,,,,,,,,,,,25000000.0,20000000.0,12000000.0,16000000.0,5000000.0,9000000.0,500000.0,900000.0,400000.0,,,,,,,,,,
+divorce_gift,,,,,,,,,,,,,25000000.0,20000000.0,20000000.0,20000000.0,5000000.0,5000000.0,500000.0,500000.0,0.0,,,,,,,,,,
+notary,,,,,,,,,,,,,,,,,,,,,,21625.0,30275.0,8650.0,21625.0,8650.0,12975.0,,,,
+alimony,,,,,,,,400000.0,,,,,,,,,,,,,,,,,,,,1200000.0,266700.0,266700.0,0.0

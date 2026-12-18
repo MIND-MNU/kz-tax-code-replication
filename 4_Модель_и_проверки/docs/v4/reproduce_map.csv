@@ -1,0 +1,75 @@
+выход,статус,модуль,функция,данные
+reports/v4/arenda.md,вручную,,,
+reports/v4/avtoperevozchik.md,вручную,,,
+reports/v4/emtr.md,вручную,,,
+reports/v4/etalon.md,вручную,,,
+reports/v4/fari.md,вручную,,,
+reports/v4/fig/README.md,описание,,,
+reports/v4/fig/arenda_nagruzka_formy.png,генератор найден,tools/fig_v4.py,fig_arenda,docs/v4/arenda/setka.csv
+reports/v4/fig/avtoperevozchik_nds.png,генератор найден,tools/fig_v4.py,fig_carrier,docs/v4/carrier/setka.csv
+reports/v4/fig/construction_pik_razriva.png,генератор найден,tools/fig_v4.py,fig_construction,docs/v4/construction/setka.csv
+reports/v4/fig/emtr_ip_scenarii.png,генератор найден,tools/fig_v4.py,fig_emtr,docs/v4/intl/emtr/kz_emtr_ip.csv
+reports/v4/fig/fari_aetr_po_cene.png,генератор найден,tools/fig_v4.py,fig_fari,docs/v4/intl/fari/aetr_po_cene.csv
+reports/v4/fig/ithub_nagruzka_formy.png,генератор найден,tools/fig_v4.py,fig_ithub,docs/v4/ithub/setka.csv
+reports/v4/fig/marketplace_ostaetsya_prodavcu.png,генератор найден,tools/fig_v4.py,fig_marketplace,docs/v4/marketplace/komissiya.csv
+reports/v4/fig/medicina_nds_2026.png,генератор найден,tools/fig_v4.py,fig_medicina,docs/v4/medicine/setka.csv
+reports/v4/fig/ndsimport_dolya_importa.png,генератор найден,tools/fig_v4.py,fig_ndsimport,docs/v4/impvat/sut2023_dolya.csv
+reports/v4/fig/pererabotchik_zamorozhennyi_ostatok.png,генератор найден,tools/fig_v4.py,fig_pererabotchik,docs/v4/pererabotchik/shemy.csv
+reports/v4/fig/selhoz_zerno_formy.png,генератор найден,tools/fig_v4.py,fig_selhoz,docs/v4/selhoz/setka_cena_s_nds.csv
+reports/v4/fig/vozvrat_otrasli_cena_deneg.png,генератор найден,tools/fig_v4.py,fig_vozvrat_otrasli,docs/v4/impvat/otrasli.csv
+reports/v4/fig/zerno_sroki_vozvrata.png,генератор найден,tools/fig_v4.py,fig_zerno_sroki,docs/v4/zerno/vozvrat_sroki_po_godam.csv
+reports/v4/fig/zerno_zagranica_npv.png,генератор найден,tools/fig_v4.py,fig_zagranica,docs/v4/zerno/zagranica_uzly.csv
+reports/v4/fig/zoloto_nalogi_po_cene.png,генератор найден,tools/fig_v4.py,fig_zoloto,docs/v4/zoloto/setka_cena.csv
+reports/v4/it_hub.md,вручную,,,
+reports/v4/marketplace.md,вручную,,,
+reports/v4/maslihaty_net_sverka.md,вручную,,,
+reports/v4/maslihaty_proverka.md,вручную,,,
+reports/v4/medicina.md,вручную,,,
+reports/v4/mezhdunarodnye_testy.md,вручную,,,
+reports/v4/ndsimport.md,вручную,,,
+reports/v4/nedra_ann.md,вручную,,,
+reports/v4/nedra_ndpi.md,вручную,,,
+reports/v4/pererabotchik.md,вручную,,,
+reports/v4/porog_nds.md,вручную,,,
+reports/v4/royalti_is.md,вручную,,,
+reports/v4/selhoz.md,вручную,,,
+reports/v4/stroitelstvo.md,вручную,,,
+reports/v4/taxing_wages_razlozhenie.png,генератор найден,nk/applied/intl/run_taxing_wages.py,plot,
+reports/v4/viz/README.md,описание,,,
+reports/v4/viz/admin_nagruzka.png,генератор найден,tools/make_viz_admin.py,to_png,data/results/v3_chasy_form.csv; data/results/v3_admin.csv
+reports/v4/viz/admin_nagruzka.svg,генератор найден,tools/make_viz_admin.py,build,data/results/v3_chasy_form.csv; data/results/v3_admin.csv
+reports/v4/viz/atlas_obryvov.png,генератор найден,tools/make_viz_atlas_obryvov.py,to_png,data/results/v3_karta_obryvov_perepis.csv; data/results/v3_karta_obryvov.csv
+reports/v4/viz/atlas_obryvov.svg,генератор найден,tools/make_viz_atlas_obryvov.py,build,data/results/v3_karta_obryvov_perepis.csv; data/results/v3_karta_obryvov.csv
+reports/v4/viz/marshruty_zerno.png,генератор найден,tools/make_viz_marshruty_zerno.py,to_png,
+reports/v4/viz/marshruty_zerno.svg,генератор найден,tools/make_viz_marshruty_zerno.py,build,
+reports/v4/viz/maslihaty.png,генератор найден,tools/make_viz_maslihaty.py,to_png,data/results/v3_regiony_poln.csv; data/results/v3_regiony.csv
+reports/v4/viz/maslihaty.svg,генератор найден,tools/make_viz_maslihaty.py,build,data/results/v3_regiony_poln.csv; data/results/v3_regiony.csv
+reports/v4/viz/maslihaty_karta.png,генератор найден,tools/make_karta_maslihaty.py,to_png,
+reports/v4/viz/maslihaty_karta.svg,генератор найден,tools/make_karta_maslihaty.py,build,
+reports/v4/viz/nagruzka_subekty.png,генератор найден,tools/make_viz_nagruzka.py,to_png,data/results/v3_nagruzka.csv; data/results/v3_predelnye.csv; data/results/threshold_jumps.csv
+reports/v4/viz/nagruzka_subekty.svg,генератор найден,tools/make_viz_nagruzka.py,build,data/results/v3_nagruzka.csv; data/results/v3_predelnye.csv; data/results/threshold_jumps.csv
+reports/v4/viz/nds_zerno.png,генератор найден,tools/make_viz_nds_zerno.py,to_png,
+reports/v4/viz/nds_zerno.svg,генератор найден,tools/make_viz_nds_zerno.py,build,
+reports/v4/viz/otsylki_admin.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_admin.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_imushestvennye.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_imushestvennye.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_ipn.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_ipn.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_kpn.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_kpn.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_ndpi.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_ndpi.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_nds.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_nds.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_social.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_social.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_specrezhimy.png,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/otsylki_specrezhimy.svg,генератор найден,tools/make_viz_otsylki.py,draw,
+reports/v4/viz/vozvrat_vremya.png,генератор найден,tools/make_viz_vozvrat_vremya.py,to_png,docs/v4/zerno/vozvrat_sroki_po_godam.csv
+reports/v4/viz/vozvrat_vremya.svg,генератор найден,tools/make_viz_vozvrat_vremya.py,build,docs/v4/zerno/vozvrat_sroki_po_godam.csv
+reports/v4/vozvrat_otkaz.md,вручную,,,
+reports/v4/vozvrat_otrasli.md,вручную,,,
+reports/v4/zerno.md,вручную,,,
+reports/v4/zerno_zagranica.md,вручную,,,
+reports/v4/zoloto.md,вручную,,,

@@ -1,0 +1,14 @@
+pytest
+# версия закреплена: при профиле derandomize (tests/conftest.py) примеры совпадают только при одной версии
+hypothesis==6.170.35
+z3-solver
+numpy
+pandas
+matplotlib
+networkx
+# tools/otrasli72.py, tools/sut2023_import_dolya.py, tools/vozvrat_modelnaya.py (их импортируют тесты)
+openpyxl
+# tests/test_etalon.py
+pyyaml
+# clerk (Catala из vendor/) вызывает ninja при сборке: без него тесты Catala падают
+ninja

@@ -1,0 +1,686 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1260" width="1160" height="1260" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1160" height="1260" fill="#0d1117"/>
+<text x="20" y="34" font-size="22" fill="#c9d1d9" font-weight="bold">Матрица отсылок: глава (строка) ссылается на главу (столбец)</text>
+<text x="20" y="58" font-size="13" fill="#8b949e">Яркость: число отсылок (максимум 80). Диагональ: отсылки внутри главы. Главы по номеру первой статьи.</text>
+<rect x="110" y="120" width="9" height="9" fill="#288cae"><title>Глава 1 -> Глава 1: 13</title></rect>
+<rect x="510" y="120" width="9" height="9" fill="#374939"><title>Глава 1 -> Глава 39: 1</title></rect>
+<rect x="990" y="120" width="9" height="9" fill="#374939"><title>Глава 1 -> Глава 86: 1</title></rect>
+<rect x="1070" y="120" width="9" height="9" fill="#495338"><title>Глава 1 -> Глава 94: 3</title></rect>
+<rect x="1090" y="120" width="9" height="9" fill="#374939"><title>Глава 1 -> Раздел 22: 1</title></rect>
+<rect x="110" y="130" width="9" height="9" fill="#414e38"><title>ОСМС -> Глава 1: 2</title></rect>
+<rect x="120" y="130" width="9" height="9" fill="#28799c"><title>ОСМС -> ОСМС: 6</title></rect>
+<rect x="180" y="130" width="9" height="9" fill="#495338"><title>ОСМС -> Глава 7: 3</title></rect>
+<rect x="370" y="130" width="9" height="9" fill="#495338"><title>ОСМС -> Соц. кодекс: 3</title></rect>
+<rect x="510" y="130" width="9" height="9" fill="#374939"><title>ОСМС -> Глава 39: 1</title></rect>
+<rect x="520" y="130" width="9" height="9" fill="#414e38"><title>ОСМС -> Глава 40: 2</title></rect>
+<rect x="550" y="130" width="9" height="9" fill="#565a37"><title>ОСМС -> Глава 43: 5</title></rect>
+<rect x="900" y="130" width="9" height="9" fill="#374939"><title>ОСМС -> Глава 77: 1</title></rect>
+<rect x="1070" y="130" width="9" height="9" fill="#5b5c36"><title>ОСМС -> Глава 94: 6</title></rect>
+<rect x="160" y="140" width="9" height="9" fill="#414e38"><title>Глава 2 -> Глава 5: 2</title></rect>
+<rect x="990" y="140" width="9" height="9" fill="#374939"><title>Глава 2 -> Глава 86: 1</title></rect>
+<rect x="140" y="150" width="9" height="9" fill="#288aac"><title>Глава 3 -> Глава 3: 12</title></rect>
+<rect x="160" y="150" width="9" height="9" fill="#414e38"><title>Глава 3 -> Глава 5: 2</title></rect>
+<rect x="180" y="150" width="9" height="9" fill="#374939"><title>Глава 3 -> Глава 7: 1</title></rect>
+<rect x="280" y="150" width="9" height="9" fill="#374939"><title>Глава 3 -> Глава 17: 1</title></rect>
+<rect x="530" y="150" width="9" height="9" fill="#414e38"><title>Глава 3 -> Глава 41: 2</title></rect>
+<rect x="840" y="150" width="9" height="9" fill="#374939"><title>Глава 3 -> Раздел 15: 1</title></rect>
+<rect x="160" y="170" width="9" height="9" fill="#28abca"><title>Глава 5 -> Глава 5: 30</title></rect>
+<rect x="180" y="170" width="9" height="9" fill="#374939"><title>Глава 5 -> Глава 7: 1</title></rect>
+<rect x="210" y="170" width="9" height="9" fill="#495338"><title>Глава 5 -> Глава 10: 3</title></rect>
+<rect x="310" y="170" width="9" height="9" fill="#374939"><title>Глава 5 -> Глава 20: 1</title></rect>
+<rect x="330" y="170" width="9" height="9" fill="#374939"><title>Глава 5 -> Глава 22: 1</title></rect>
+<rect x="500" y="170" width="9" height="9" fill="#414e38"><title>Глава 5 -> Глава 38: 2</title></rect>
+<rect x="520" y="170" width="9" height="9" fill="#495338"><title>Глава 5 -> Глава 40: 3</title></rect>
+<rect x="840" y="170" width="9" height="9" fill="#374939"><title>Глава 5 -> Раздел 15: 1</title></rect>
+<rect x="160" y="180" width="9" height="9" fill="#374939"><title>Глава 6 -> Глава 5: 1</title></rect>
+<rect x="170" y="180" width="9" height="9" fill="#287599"><title>Глава 6 -> Глава 6: 5</title></rect>
+<rect x="160" y="190" width="9" height="9" fill="#414e38"><title>Глава 7 -> Глава 5: 2</title></rect>
+<rect x="180" y="190" width="9" height="9" fill="#289cbd"><title>Глава 7 -> Глава 7: 21</title></rect>
+<rect x="330" y="190" width="9" height="9" fill="#505637"><title>Глава 7 -> Глава 22: 4</title></rect>
+<rect x="560" y="190" width="9" height="9" fill="#374939"><title>Глава 7 -> Глава 44: 1</title></rect>
+<rect x="650" y="190" width="9" height="9" fill="#374939"><title>Глава 7 -> Глава 53: 1</title></rect>
+<rect x="840" y="190" width="9" height="9" fill="#374939"><title>Глава 7 -> Раздел 15: 1</title></rect>
+<rect x="850" y="190" width="9" height="9" fill="#495338"><title>Глава 7 -> Глава 72: 3</title></rect>
+<rect x="160" y="210" width="9" height="9" fill="#414e38"><title>Глава 9 -> Глава 5: 2</title></rect>
+<rect x="200" y="210" width="9" height="9" fill="#286087"><title>Глава 9 -> Глава 9: 1</title></rect>
+<rect x="540" y="210" width="9" height="9" fill="#374939"><title>Глава 9 -> Глава 42: 1</title></rect>
+<rect x="640" y="210" width="9" height="9" fill="#374939"><title>Глава 9 -> Глава 52: 1</title></rect>
+<rect x="160" y="220" width="9" height="9" fill="#565a37"><title>Глава 10 -> Глава 5: 5</title></rect>
+<rect x="210" y="220" width="9" height="9" fill="#28a0c0"><title>Глава 10 -> Глава 10: 23</title></rect>
+<rect x="160" y="240" width="9" height="9" fill="#374939"><title>Глава 12 -> Глава 5: 1</title></rect>
+<rect x="230" y="240" width="9" height="9" fill="#287599"><title>Глава 12 -> Глава 12: 5</title></rect>
+<rect x="890" y="240" width="9" height="9" fill="#374939"><title>Глава 12 -> Глава 76: 1</title></rect>
+<rect x="160" y="250" width="9" height="9" fill="#374939"><title>Глава 13 -> Глава 5: 1</title></rect>
+<rect x="240" y="250" width="9" height="9" fill="#287196"><title>Глава 13 -> Глава 13: 4</title></rect>
+<rect x="250" y="260" width="9" height="9" fill="#287fa2"><title>Глава 14 -> Глава 14: 8</title></rect>
+<rect x="360" y="260" width="9" height="9" fill="#495338"><title>Глава 14 -> Глава 25: 3</title></rect>
+<rect x="140" y="270" width="9" height="9" fill="#374939"><title>Глава 15 -> Глава 3: 1</title></rect>
+<rect x="160" y="270" width="9" height="9" fill="#565a37"><title>Глава 15 -> Глава 5: 5</title></rect>
+<rect x="210" y="270" width="9" height="9" fill="#495338"><title>Глава 15 -> Глава 10: 3</title></rect>
+<rect x="260" y="270" width="9" height="9" fill="#2882a5"><title>Глава 15 -> Глава 15: 9</title></rect>
+<rect x="270" y="270" width="9" height="9" fill="#374939"><title>Глава 15 -> Глава 16: 1</title></rect>
+<rect x="140" y="280" width="9" height="9" fill="#505637"><title>Глава 16 -> Глава 3: 4</title></rect>
+<rect x="270" y="280" width="9" height="9" fill="#2887aa"><title>Глава 16 -> Глава 16: 11</title></rect>
+<rect x="160" y="290" width="9" height="9" fill="#374939"><title>Глава 17 -> Глава 5: 1</title></rect>
+<rect x="280" y="290" width="9" height="9" fill="#287599"><title>Глава 17 -> Глава 17: 5</title></rect>
+<rect x="160" y="300" width="9" height="9" fill="#374939"><title>Глава 18 -> Глава 5: 1</title></rect>
+<rect x="290" y="300" width="9" height="9" fill="#2897b8"><title>Глава 18 -> Глава 18: 18</title></rect>
+<rect x="140" y="320" width="9" height="9" fill="#374939"><title>Глава 20 -> Глава 3: 1</title></rect>
+<rect x="160" y="320" width="9" height="9" fill="#505637"><title>Глава 20 -> Глава 5: 4</title></rect>
+<rect x="170" y="320" width="9" height="9" fill="#374939"><title>Глава 20 -> Глава 6: 1</title></rect>
+<rect x="210" y="320" width="9" height="9" fill="#374939"><title>Глава 20 -> Глава 10: 1</title></rect>
+<rect x="310" y="320" width="9" height="9" fill="#28a8c7"><title>Глава 20 -> Глава 20: 28</title></rect>
+<rect x="360" y="320" width="9" height="9" fill="#414e38"><title>Глава 20 -> Глава 25: 2</title></rect>
+<rect x="380" y="320" width="9" height="9" fill="#505637"><title>Глава 20 -> Глава 26: 4</title></rect>
+<rect x="410" y="320" width="9" height="9" fill="#414e38"><title>Глава 20 -> Глава 29: 2</title></rect>
+<rect x="420" y="320" width="9" height="9" fill="#374939"><title>Глава 20 -> Глава 30: 1</title></rect>
+<rect x="460" y="320" width="9" height="9" fill="#414e38"><title>Глава 20 -> Глава 34: 2</title></rect>
+<rect x="570" y="320" width="9" height="9" fill="#374939"><title>Глава 20 -> Глава 45: 1</title></rect>
+<rect x="600" y="320" width="9" height="9" fill="#495338"><title>Глава 20 -> Глава 48: 3</title></rect>
+<rect x="610" y="320" width="9" height="9" fill="#414e38"><title>Глава 20 -> Глава 49: 2</title></rect>
+<rect x="620" y="320" width="9" height="9" fill="#495338"><title>Глава 20 -> Глава 50: 3</title></rect>
+<rect x="630" y="320" width="9" height="9" fill="#374939"><title>Глава 20 -> Глава 51: 1</title></rect>
+<rect x="990" y="320" width="9" height="9" fill="#495338"><title>Глава 20 -> Глава 86: 3</title></rect>
+<rect x="180" y="340" width="9" height="9" fill="#374939"><title>Глава 22 -> Глава 7: 1</title></rect>
+<rect x="330" y="340" width="9" height="9" fill="#2895b6"><title>Глава 22 -> Глава 22: 17</title></rect>
+<rect x="350" y="360" width="9" height="9" fill="#28678d"><title>Глава 24 -> Глава 24: 2</title></rect>
+<rect x="360" y="360" width="9" height="9" fill="#414e38"><title>Глава 24 -> Глава 25: 2</title></rect>
+<rect x="380" y="360" width="9" height="9" fill="#374939"><title>Глава 24 -> Глава 26: 1</title></rect>
+<rect x="360" y="370" width="9" height="9" fill="#28a2c1"><title>Глава 25 -> Глава 25: 24</title></rect>
+<rect x="370" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Соц. кодекс: 1</title></rect>
+<rect x="380" y="370" width="9" height="9" fill="#756a34"><title>Глава 25 -> Глава 26: 12</title></rect>
+<rect x="410" y="370" width="9" height="9" fill="#505637"><title>Глава 25 -> Глава 29: 4</title></rect>
+<rect x="420" y="370" width="9" height="9" fill="#414e38"><title>Глава 25 -> Глава 30: 2</title></rect>
+<rect x="430" y="370" width="9" height="9" fill="#414e38"><title>Глава 25 -> Глава 31: 2</title></rect>
+<rect x="440" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Глава 32: 1</title></rect>
+<rect x="460" y="370" width="9" height="9" fill="#414e38"><title>Глава 25 -> Глава 34: 2</title></rect>
+<rect x="510" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Глава 39: 1</title></rect>
+<rect x="520" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Глава 40: 1</title></rect>
+<rect x="550" y="370" width="9" height="9" fill="#495338"><title>Глава 25 -> Глава 43: 3</title></rect>
+<rect x="620" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Глава 50: 1</title></rect>
+<rect x="840" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Раздел 15: 1</title></rect>
+<rect x="860" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Глава 73: 1</title></rect>
+<rect x="1070" y="370" width="9" height="9" fill="#374939"><title>Глава 25 -> Глава 94: 1</title></rect>
+<rect x="1090" y="370" width="9" height="9" fill="#5b5c36"><title>Глава 25 -> Раздел 22: 6</title></rect>
+<rect x="310" y="380" width="9" height="9" fill="#505637"><title>Соц. кодекс -> Глава 20: 4</title></rect>
+<rect x="360" y="380" width="9" height="9" fill="#565a37"><title>Соц. кодекс -> Глава 25: 5</title></rect>
+<rect x="370" y="380" width="9" height="9" fill="#287c9f"><title>Соц. кодекс -> Соц. кодекс: 7</title></rect>
+<rect x="380" y="380" width="9" height="9" fill="#565a37"><title>Соц. кодекс -> Глава 26: 5</title></rect>
+<rect x="510" y="380" width="9" height="9" fill="#414e38"><title>Соц. кодекс -> Глава 39: 2</title></rect>
+<rect x="520" y="380" width="9" height="9" fill="#374939"><title>Соц. кодекс -> Глава 40: 1</title></rect>
+<rect x="550" y="380" width="9" height="9" fill="#374939"><title>Соц. кодекс -> Глава 43: 1</title></rect>
+<rect x="1070" y="380" width="9" height="9" fill="#495338"><title>Соц. кодекс -> Глава 94: 3</title></rect>
+<rect x="110" y="390" width="9" height="9" fill="#414e38"><title>Глава 26 -> Глава 1: 2</title></rect>
+<rect x="310" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Глава 20: 1</title></rect>
+<rect x="360" y="390" width="9" height="9" fill="#495338"><title>Глава 26 -> Глава 25: 3</title></rect>
+<rect x="380" y="390" width="9" height="9" fill="#28e6ff"><title>Глава 26 -> Глава 26: 80</title></rect>
+<rect x="410" y="390" width="9" height="9" fill="#716834"><title>Глава 26 -> Глава 29: 11</title></rect>
+<rect x="420" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Глава 30: 1</title></rect>
+<rect x="440" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Глава 32: 1</title></rect>
+<rect x="460" y="390" width="9" height="9" fill="#414e38"><title>Глава 26 -> Глава 34: 2</title></rect>
+<rect x="470" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Глава 35: 1</title></rect>
+<rect x="520" y="390" width="9" height="9" fill="#414e38"><title>Глава 26 -> Глава 40: 2</title></rect>
+<rect x="550" y="390" width="9" height="9" fill="#414e38"><title>Глава 26 -> Глава 43: 2</title></rect>
+<rect x="610" y="390" width="9" height="9" fill="#6d6634"><title>Глава 26 -> Глава 49: 10</title></rect>
+<rect x="780" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Глава 66: 1</title></rect>
+<rect x="840" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Раздел 15: 1</title></rect>
+<rect x="910" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Глава 78: 1</title></rect>
+<rect x="990" y="390" width="9" height="9" fill="#374939"><title>Глава 26 -> Глава 86: 1</title></rect>
+<rect x="1090" y="390" width="9" height="9" fill="#414e38"><title>Глава 26 -> Раздел 22: 2</title></rect>
+<rect x="390" y="400" width="9" height="9" fill="#287196"><title>Глава 27 -> Глава 27: 4</title></rect>
+<rect x="470" y="400" width="9" height="9" fill="#374939"><title>Глава 27 -> Глава 35: 1</title></rect>
+<rect x="400" y="410" width="9" height="9" fill="#286d92"><title>Глава 28 -> Глава 28: 3</title></rect>
+<rect x="160" y="420" width="9" height="9" fill="#374939"><title>Глава 29 -> Глава 5: 1</title></rect>
+<rect x="380" y="420" width="9" height="9" fill="#656135"><title>Глава 29 -> Глава 26: 8</title></rect>
+<rect x="410" y="420" width="9" height="9" fill="#28bad7"><title>Глава 29 -> Глава 29: 40</title></rect>
+<rect x="630" y="420" width="9" height="9" fill="#374939"><title>Глава 29 -> Глава 51: 1</title></rect>
+<rect x="990" y="420" width="9" height="9" fill="#505637"><title>Глава 29 -> Глава 86: 4</title></rect>
+<rect x="1020" y="420" width="9" height="9" fill="#374939"><title>Глава 29 -> Глава 89: 1</title></rect>
+<rect x="360" y="430" width="9" height="9" fill="#495338"><title>Глава 30 -> Глава 25: 3</title></rect>
+<rect x="420" y="430" width="9" height="9" fill="#2893b4"><title>Глава 30 -> Глава 30: 16</title></rect>
+<rect x="160" y="440" width="9" height="9" fill="#374939"><title>Глава 31 -> Глава 5: 1</title></rect>
+<rect x="380" y="440" width="9" height="9" fill="#414e38"><title>Глава 31 -> Глава 26: 2</title></rect>
+<rect x="430" y="440" width="9" height="9" fill="#287196"><title>Глава 31 -> Глава 31: 4</title></rect>
+<rect x="110" y="450" width="9" height="9" fill="#374939"><title>Глава 32 -> Глава 1: 1</title></rect>
+<rect x="440" y="450" width="9" height="9" fill="#287599"><title>Глава 32 -> Глава 32: 5</title></rect>
+<rect x="480" y="450" width="9" height="9" fill="#495338"><title>Глава 32 -> Глава 36: 3</title></rect>
+<rect x="360" y="460" width="9" height="9" fill="#414e38"><title>Глава 33 -> Глава 25: 2</title></rect>
+<rect x="380" y="460" width="9" height="9" fill="#374939"><title>Глава 33 -> Глава 26: 1</title></rect>
+<rect x="450" y="460" width="9" height="9" fill="#28d2ed"><title>Глава 33 -> Глава 33: 61</title></rect>
+<rect x="480" y="460" width="9" height="9" fill="#414e38"><title>Глава 33 -> Глава 36: 2</title></rect>
+<rect x="500" y="460" width="9" height="9" fill="#505637"><title>Глава 33 -> Глава 38: 4</title></rect>
+<rect x="530" y="460" width="9" height="9" fill="#414e38"><title>Глава 33 -> Глава 41: 2</title></rect>
+<rect x="840" y="460" width="9" height="9" fill="#565a37"><title>Глава 33 -> Раздел 15: 5</title></rect>
+<rect x="380" y="470" width="9" height="9" fill="#374939"><title>Глава 34 -> Глава 26: 1</title></rect>
+<rect x="410" y="470" width="9" height="9" fill="#374939"><title>Глава 34 -> Глава 29: 1</title></rect>
+<rect x="460" y="470" width="9" height="9" fill="#287196"><title>Глава 34 -> Глава 34: 4</title></rect>
+<rect x="850" y="470" width="9" height="9" fill="#414e38"><title>Глава 34 -> Глава 72: 2</title></rect>
+<rect x="1090" y="470" width="9" height="9" fill="#605f36"><title>Глава 34 -> Раздел 22: 7</title></rect>
+<rect x="340" y="480" width="9" height="9" fill="#374939"><title>Глава 35 -> Глава 23: 1</title></rect>
+<rect x="350" y="480" width="9" height="9" fill="#374939"><title>Глава 35 -> Глава 24: 1</title></rect>
+<rect x="360" y="480" width="9" height="9" fill="#696435"><title>Глава 35 -> Глава 25: 9</title></rect>
+<rect x="390" y="480" width="9" height="9" fill="#374939"><title>Глава 35 -> Глава 27: 1</title></rect>
+<rect x="470" y="480" width="9" height="9" fill="#287196"><title>Глава 35 -> Глава 35: 4</title></rect>
+<rect x="1090" y="480" width="9" height="9" fill="#414e38"><title>Глава 35 -> Раздел 22: 2</title></rect>
+<rect x="160" y="490" width="9" height="9" fill="#374939"><title>Глава 36 -> Глава 5: 1</title></rect>
+<rect x="330" y="490" width="9" height="9" fill="#374939"><title>Глава 36 -> Глава 22: 1</title></rect>
+<rect x="350" y="490" width="9" height="9" fill="#374939"><title>Глава 36 -> Глава 24: 1</title></rect>
+<rect x="360" y="490" width="9" height="9" fill="#374939"><title>Глава 36 -> Глава 25: 1</title></rect>
+<rect x="440" y="490" width="9" height="9" fill="#495338"><title>Глава 36 -> Глава 32: 3</title></rect>
+<rect x="450" y="490" width="9" height="9" fill="#505637"><title>Глава 36 -> Глава 33: 4</title></rect>
+<rect x="460" y="490" width="9" height="9" fill="#495338"><title>Глава 36 -> Глава 34: 3</title></rect>
+<rect x="470" y="490" width="9" height="9" fill="#374939"><title>Глава 36 -> Глава 35: 1</title></rect>
+<rect x="480" y="490" width="9" height="9" fill="#2890b2"><title>Глава 36 -> Глава 36: 15</title></rect>
+<rect x="490" y="490" width="9" height="9" fill="#374939"><title>Глава 36 -> Глава 37: 1</title></rect>
+<rect x="500" y="490" width="9" height="9" fill="#495338"><title>Глава 36 -> Глава 38: 3</title></rect>
+<rect x="860" y="490" width="9" height="9" fill="#414e38"><title>Глава 36 -> Глава 73: 2</title></rect>
+<rect x="1090" y="490" width="9" height="9" fill="#374939"><title>Глава 36 -> Раздел 22: 1</title></rect>
+<rect x="160" y="500" width="9" height="9" fill="#374939"><title>Глава 37 -> Глава 5: 1</title></rect>
+<rect x="210" y="500" width="9" height="9" fill="#374939"><title>Глава 37 -> Глава 10: 1</title></rect>
+<rect x="490" y="500" width="9" height="9" fill="#287fa2"><title>Глава 37 -> Глава 37: 8</title></rect>
+<rect x="500" y="500" width="9" height="9" fill="#374939"><title>Глава 37 -> Глава 38: 1</title></rect>
+<rect x="510" y="500" width="9" height="9" fill="#374939"><title>Глава 37 -> Глава 39: 1</title></rect>
+<rect x="840" y="500" width="9" height="9" fill="#414e38"><title>Глава 37 -> Раздел 15: 2</title></rect>
+<rect x="850" y="500" width="9" height="9" fill="#374939"><title>Глава 37 -> Глава 72: 1</title></rect>
+<rect x="880" y="500" width="9" height="9" fill="#374939"><title>Глава 37 -> Глава 75: 1</title></rect>
+<rect x="1090" y="500" width="9" height="9" fill="#495338"><title>Глава 37 -> Раздел 22: 3</title></rect>
+<rect x="440" y="510" width="9" height="9" fill="#374939"><title>Глава 38 -> Глава 32: 1</title></rect>
+<rect x="500" y="510" width="9" height="9" fill="#287196"><title>Глава 38 -> Глава 38: 4</title></rect>
+<rect x="840" y="510" width="9" height="9" fill="#374939"><title>Глава 38 -> Раздел 15: 1</title></rect>
+<rect x="330" y="520" width="9" height="9" fill="#374939"><title>Глава 39 -> Глава 22: 1</title></rect>
+<rect x="510" y="520" width="9" height="9" fill="#28678d"><title>Глава 39 -> Глава 39: 2</title></rect>
+<rect x="870" y="520" width="9" height="9" fill="#374939"><title>Глава 39 -> Глава 74: 1</title></rect>
+<rect x="900" y="520" width="9" height="9" fill="#374939"><title>Глава 39 -> Глава 77: 1</title></rect>
+<rect x="110" y="530" width="9" height="9" fill="#505637"><title>Глава 40 -> Глава 1: 4</title></rect>
+<rect x="360" y="530" width="9" height="9" fill="#495338"><title>Глава 40 -> Глава 25: 3</title></rect>
+<rect x="380" y="530" width="9" height="9" fill="#565a37"><title>Глава 40 -> Глава 26: 5</title></rect>
+<rect x="450" y="530" width="9" height="9" fill="#565a37"><title>Глава 40 -> Глава 33: 5</title></rect>
+<rect x="460" y="530" width="9" height="9" fill="#414e38"><title>Глава 40 -> Глава 34: 2</title></rect>
+<rect x="510" y="530" width="9" height="9" fill="#374939"><title>Глава 40 -> Глава 39: 1</title></rect>
+<rect x="520" y="530" width="9" height="9" fill="#28d2ed"><title>Глава 40 -> Глава 40: 61</title></rect>
+<rect x="530" y="530" width="9" height="9" fill="#6d6634"><title>Глава 40 -> Глава 41: 10</title></rect>
+<rect x="550" y="530" width="9" height="9" fill="#656135"><title>Глава 40 -> Глава 43: 8</title></rect>
+<rect x="840" y="530" width="9" height="9" fill="#505637"><title>Глава 40 -> Раздел 15: 4</title></rect>
+<rect x="850" y="530" width="9" height="9" fill="#414e38"><title>Глава 40 -> Глава 72: 2</title></rect>
+<rect x="1090" y="530" width="9" height="9" fill="#374939"><title>Глава 40 -> Раздел 22: 1</title></rect>
+<rect x="160" y="540" width="9" height="9" fill="#374939"><title>Глава 41 -> Глава 5: 1</title></rect>
+<rect x="200" y="540" width="9" height="9" fill="#374939"><title>Глава 41 -> Глава 9: 1</title></rect>
+<rect x="450" y="540" width="9" height="9" fill="#414e38"><title>Глава 41 -> Глава 33: 2</title></rect>
+<rect x="480" y="540" width="9" height="9" fill="#495338"><title>Глава 41 -> Глава 36: 3</title></rect>
+<rect x="510" y="540" width="9" height="9" fill="#495338"><title>Глава 41 -> Глава 39: 3</title></rect>
+<rect x="520" y="540" width="9" height="9" fill="#6d6634"><title>Глава 41 -> Глава 40: 10</title></rect>
+<rect x="530" y="540" width="9" height="9" fill="#28a0c0"><title>Глава 41 -> Глава 41: 23</title></rect>
+<rect x="540" y="540" width="9" height="9" fill="#374939"><title>Глава 41 -> Глава 42: 1</title></rect>
+<rect x="370" y="550" width="9" height="9" fill="#374939"><title>Глава 42 -> Соц. кодекс: 1</title></rect>
+<rect x="530" y="550" width="9" height="9" fill="#374939"><title>Глава 42 -> Глава 41: 1</title></rect>
+<rect x="540" y="550" width="9" height="9" fill="#2882a5"><title>Глава 42 -> Глава 42: 9</title></rect>
+<rect x="490" y="560" width="9" height="9" fill="#374939"><title>Глава 43 -> Глава 37: 1</title></rect>
+<rect x="510" y="560" width="9" height="9" fill="#414e38"><title>Глава 43 -> Глава 39: 2</title></rect>
+<rect x="520" y="560" width="9" height="9" fill="#656135"><title>Глава 43 -> Глава 40: 8</title></rect>
+<rect x="550" y="560" width="9" height="9" fill="#2882a5"><title>Глава 43 -> Глава 43: 9</title></rect>
+<rect x="1090" y="560" width="9" height="9" fill="#374939"><title>Глава 43 -> Раздел 22: 1</title></rect>
+<rect x="180" y="570" width="9" height="9" fill="#374939"><title>Глава 44 -> Глава 7: 1</title></rect>
+<rect x="310" y="570" width="9" height="9" fill="#374939"><title>Глава 44 -> Глава 20: 1</title></rect>
+<rect x="560" y="570" width="9" height="9" fill="#286d92"><title>Глава 44 -> Глава 44: 3</title></rect>
+<rect x="570" y="570" width="9" height="9" fill="#414e38"><title>Глава 44 -> Глава 45: 2</title></rect>
+<rect x="600" y="570" width="9" height="9" fill="#414e38"><title>Глава 44 -> Глава 48: 2</title></rect>
+<rect x="640" y="570" width="9" height="9" fill="#374939"><title>Глава 44 -> Глава 52: 1</title></rect>
+<rect x="110" y="580" width="9" height="9" fill="#374939"><title>Глава 45 -> Глава 1: 1</title></rect>
+<rect x="310" y="580" width="9" height="9" fill="#414e38"><title>Глава 45 -> Глава 20: 2</title></rect>
+<rect x="560" y="580" width="9" height="9" fill="#414e38"><title>Глава 45 -> Глава 44: 2</title></rect>
+<rect x="570" y="580" width="9" height="9" fill="#288cae"><title>Глава 45 -> Глава 45: 13</title></rect>
+<rect x="580" y="580" width="9" height="9" fill="#374939"><title>Глава 45 -> Глава 46: 1</title></rect>
+<rect x="600" y="580" width="9" height="9" fill="#495338"><title>Глава 45 -> Глава 48: 3</title></rect>
+<rect x="630" y="580" width="9" height="9" fill="#374939"><title>Глава 45 -> Глава 51: 1</title></rect>
+<rect x="640" y="580" width="9" height="9" fill="#374939"><title>Глава 45 -> Глава 52: 1</title></rect>
+<rect x="1090" y="580" width="9" height="9" fill="#374939"><title>Глава 45 -> Раздел 22: 1</title></rect>
+<rect x="310" y="590" width="9" height="9" fill="#374939"><title>Глава 46 -> Глава 20: 1</title></rect>
+<rect x="360" y="590" width="9" height="9" fill="#414e38"><title>Глава 46 -> Глава 25: 2</title></rect>
+<rect x="380" y="590" width="9" height="9" fill="#374939"><title>Глава 46 -> Глава 26: 1</title></rect>
+<rect x="570" y="590" width="9" height="9" fill="#656135"><title>Глава 46 -> Глава 45: 8</title></rect>
+<rect x="580" y="590" width="9" height="9" fill="#287c9f"><title>Глава 46 -> Глава 46: 7</title></rect>
+<rect x="600" y="590" width="9" height="9" fill="#374939"><title>Глава 46 -> Глава 48: 1</title></rect>
+<rect x="590" y="600" width="9" height="9" fill="#2899b9"><title>Глава 47 -> Глава 47: 19</title></rect>
+<rect x="600" y="600" width="9" height="9" fill="#374939"><title>Глава 47 -> Глава 48: 1</title></rect>
+<rect x="630" y="600" width="9" height="9" fill="#374939"><title>Глава 47 -> Глава 51: 1</title></rect>
+<rect x="640" y="600" width="9" height="9" fill="#374939"><title>Глава 47 -> Глава 52: 1</title></rect>
+<rect x="990" y="600" width="9" height="9" fill="#374939"><title>Глава 47 -> Глава 86: 1</title></rect>
+<rect x="110" y="610" width="9" height="9" fill="#414e38"><title>Глава 48 -> Глава 1: 2</title></rect>
+<rect x="270" y="610" width="9" height="9" fill="#374939"><title>Глава 48 -> Глава 16: 1</title></rect>
+<rect x="310" y="610" width="9" height="9" fill="#414e38"><title>Глава 48 -> Глава 20: 2</title></rect>
+<rect x="590" y="610" width="9" height="9" fill="#374939"><title>Глава 48 -> Глава 47: 1</title></rect>
+<rect x="600" y="610" width="9" height="9" fill="#2882a5"><title>Глава 48 -> Глава 48: 9</title></rect>
+<rect x="640" y="610" width="9" height="9" fill="#414e38"><title>Глава 48 -> Глава 52: 2</title></rect>
+<rect x="1090" y="610" width="9" height="9" fill="#565a37"><title>Глава 48 -> Раздел 22: 5</title></rect>
+<rect x="110" y="620" width="9" height="9" fill="#374939"><title>Глава 49 -> Глава 1: 1</title></rect>
+<rect x="310" y="620" width="9" height="9" fill="#414e38"><title>Глава 49 -> Глава 20: 2</title></rect>
+<rect x="360" y="620" width="9" height="9" fill="#414e38"><title>Глава 49 -> Глава 25: 2</title></rect>
+<rect x="380" y="620" width="9" height="9" fill="#505637"><title>Глава 49 -> Глава 26: 4</title></rect>
+<rect x="410" y="620" width="9" height="9" fill="#374939"><title>Глава 49 -> Глава 29: 1</title></rect>
+<rect x="560" y="620" width="9" height="9" fill="#495338"><title>Глава 49 -> Глава 44: 3</title></rect>
+<rect x="570" y="620" width="9" height="9" fill="#374939"><title>Глава 49 -> Глава 45: 1</title></rect>
+<rect x="580" y="620" width="9" height="9" fill="#414e38"><title>Глава 49 -> Глава 46: 2</title></rect>
+<rect x="600" y="620" width="9" height="9" fill="#5b5c36"><title>Глава 49 -> Глава 48: 6</title></rect>
+<rect x="610" y="620" width="9" height="9" fill="#28bcd9"><title>Глава 49 -> Глава 49: 42</title></rect>
+<rect x="620" y="620" width="9" height="9" fill="#505637"><title>Глава 49 -> Глава 50: 4</title></rect>
+<rect x="640" y="620" width="9" height="9" fill="#374939"><title>Глава 49 -> Глава 52: 1</title></rect>
+<rect x="1090" y="620" width="9" height="9" fill="#414e38"><title>Глава 49 -> Раздел 22: 2</title></rect>
+<rect x="160" y="630" width="9" height="9" fill="#374939"><title>Глава 50 -> Глава 5: 1</title></rect>
+<rect x="170" y="630" width="9" height="9" fill="#374939"><title>Глава 50 -> Глава 6: 1</title></rect>
+<rect x="210" y="630" width="9" height="9" fill="#414e38"><title>Глава 50 -> Глава 10: 2</title></rect>
+<rect x="310" y="630" width="9" height="9" fill="#605f36"><title>Глава 50 -> Глава 20: 7</title></rect>
+<rect x="570" y="630" width="9" height="9" fill="#414e38"><title>Глава 50 -> Глава 45: 2</title></rect>
+<rect x="580" y="630" width="9" height="9" fill="#374939"><title>Глава 50 -> Глава 46: 1</title></rect>
+<rect x="590" y="630" width="9" height="9" fill="#414e38"><title>Глава 50 -> Глава 47: 2</title></rect>
+<rect x="600" y="630" width="9" height="9" fill="#374939"><title>Глава 50 -> Глава 48: 1</title></rect>
+<rect x="610" y="630" width="9" height="9" fill="#414e38"><title>Глава 50 -> Глава 49: 2</title></rect>
+<rect x="620" y="630" width="9" height="9" fill="#288aac"><title>Глава 50 -> Глава 50: 12</title></rect>
+<rect x="630" y="630" width="9" height="9" fill="#414e38"><title>Глава 50 -> Глава 51: 2</title></rect>
+<rect x="180" y="640" width="9" height="9" fill="#414e38"><title>Глава 51 -> Глава 7: 2</title></rect>
+<rect x="550" y="640" width="9" height="9" fill="#374939"><title>Глава 51 -> Глава 43: 1</title></rect>
+<rect x="560" y="640" width="9" height="9" fill="#605f36"><title>Глава 51 -> Глава 44: 7</title></rect>
+<rect x="580" y="640" width="9" height="9" fill="#374939"><title>Глава 51 -> Глава 46: 1</title></rect>
+<rect x="600" y="640" width="9" height="9" fill="#495338"><title>Глава 51 -> Глава 48: 3</title></rect>
+<rect x="610" y="640" width="9" height="9" fill="#374939"><title>Глава 51 -> Глава 49: 1</title></rect>
+<rect x="620" y="640" width="9" height="9" fill="#414e38"><title>Глава 51 -> Глава 50: 2</title></rect>
+<rect x="630" y="640" width="9" height="9" fill="#2899b9"><title>Глава 51 -> Глава 51: 19</title></rect>
+<rect x="640" y="640" width="9" height="9" fill="#414e38"><title>Глава 51 -> Глава 52: 2</title></rect>
+<rect x="260" y="650" width="9" height="9" fill="#495338"><title>Глава 52 -> Глава 15: 3</title></rect>
+<rect x="310" y="650" width="9" height="9" fill="#414e38"><title>Глава 52 -> Глава 20: 2</title></rect>
+<rect x="560" y="650" width="9" height="9" fill="#374939"><title>Глава 52 -> Глава 44: 1</title></rect>
+<rect x="570" y="650" width="9" height="9" fill="#414e38"><title>Глава 52 -> Глава 45: 2</title></rect>
+<rect x="590" y="650" width="9" height="9" fill="#505637"><title>Глава 52 -> Глава 47: 4</title></rect>
+<rect x="600" y="650" width="9" height="9" fill="#374939"><title>Глава 52 -> Глава 48: 1</title></rect>
+<rect x="630" y="650" width="9" height="9" fill="#605f36"><title>Глава 52 -> Глава 51: 7</title></rect>
+<rect x="640" y="650" width="9" height="9" fill="#28c8e4"><title>Глава 52 -> Глава 52: 52</title></rect>
+<rect x="640" y="660" width="9" height="9" fill="#374939"><title>Глава 53 -> Глава 52: 1</title></rect>
+<rect x="650" y="660" width="9" height="9" fill="#2887aa"><title>Глава 53 -> Глава 53: 11</title></rect>
+<rect x="180" y="670" width="9" height="9" fill="#374939"><title>Глава 54 -> Глава 7: 1</title></rect>
+<rect x="270" y="670" width="9" height="9" fill="#495338"><title>Глава 54 -> Глава 16: 3</title></rect>
+<rect x="640" y="670" width="9" height="9" fill="#495338"><title>Глава 54 -> Глава 52: 3</title></rect>
+<rect x="650" y="670" width="9" height="9" fill="#857332"><title>Глава 54 -> Глава 53: 17</title></rect>
+<rect x="660" y="670" width="9" height="9" fill="#2885a7"><title>Глава 54 -> Глава 54: 10</title></rect>
+<rect x="270" y="680" width="9" height="9" fill="#374939"><title>Глава 55 -> Глава 16: 1</title></rect>
+<rect x="650" y="680" width="9" height="9" fill="#374939"><title>Глава 55 -> Глава 53: 1</title></rect>
+<rect x="670" y="680" width="9" height="9" fill="#28678d"><title>Глава 55 -> Глава 55: 2</title></rect>
+<rect x="330" y="690" width="9" height="9" fill="#374939"><title>Глава 56 -> Глава 22: 1</title></rect>
+<rect x="370" y="690" width="9" height="9" fill="#374939"><title>Глава 56 -> Соц. кодекс: 1</title></rect>
+<rect x="550" y="690" width="9" height="9" fill="#505637"><title>Глава 56 -> Глава 43: 4</title></rect>
+<rect x="680" y="690" width="9" height="9" fill="#287c9f"><title>Глава 56 -> Глава 56: 7</title></rect>
+<rect x="840" y="690" width="9" height="9" fill="#414e38"><title>Глава 56 -> Раздел 15: 2</title></rect>
+<rect x="1090" y="690" width="9" height="9" fill="#374939"><title>Глава 56 -> Раздел 22: 1</title></rect>
+<rect x="680" y="700" width="9" height="9" fill="#656135"><title>Глава 57 -> Глава 56: 8</title></rect>
+<rect x="690" y="700" width="9" height="9" fill="#286087"><title>Глава 57 -> Глава 57: 1</title></rect>
+<rect x="160" y="720" width="9" height="9" fill="#374939"><title>Глава 59 -> Глава 5: 1</title></rect>
+<rect x="500" y="720" width="9" height="9" fill="#374939"><title>Глава 59 -> Глава 38: 1</title></rect>
+<rect x="710" y="720" width="9" height="9" fill="#287196"><title>Глава 59 -> Глава 59: 4</title></rect>
+<rect x="500" y="730" width="9" height="9" fill="#374939"><title>Глава 60 -> Глава 38: 1</title></rect>
+<rect x="710" y="730" width="9" height="9" fill="#374939"><title>Глава 60 -> Глава 59: 1</title></rect>
+<rect x="720" y="730" width="9" height="9" fill="#28678d"><title>Глава 60 -> Глава 60: 2</title></rect>
+<rect x="160" y="750" width="9" height="9" fill="#374939"><title>Глава 62 -> Глава 5: 1</title></rect>
+<rect x="740" y="750" width="9" height="9" fill="#286087"><title>Глава 62 -> Глава 62: 1</title></rect>
+<rect x="750" y="750" width="9" height="9" fill="#374939"><title>Глава 62 -> Глава 63: 1</title></rect>
+<rect x="780" y="750" width="9" height="9" fill="#374939"><title>Глава 62 -> Глава 66: 1</title></rect>
+<rect x="110" y="760" width="9" height="9" fill="#374939"><title>Глава 63 -> Глава 1: 1</title></rect>
+<rect x="750" y="760" width="9" height="9" fill="#28aac9"><title>Глава 63 -> Глава 63: 29</title></rect>
+<rect x="1090" y="760" width="9" height="9" fill="#374939"><title>Глава 63 -> Раздел 22: 1</title></rect>
+<rect x="740" y="770" width="9" height="9" fill="#374939"><title>Глава 64 -> Глава 62: 1</title></rect>
+<rect x="750" y="770" width="9" height="9" fill="#505637"><title>Глава 64 -> Глава 63: 4</title></rect>
+<rect x="110" y="790" width="9" height="9" fill="#374939"><title>Глава 66 -> Глава 1: 1</title></rect>
+<rect x="160" y="790" width="9" height="9" fill="#495338"><title>Глава 66 -> Глава 5: 3</title></rect>
+<rect x="320" y="790" width="9" height="9" fill="#374939"><title>Глава 66 -> Глава 21: 1</title></rect>
+<rect x="380" y="790" width="9" height="9" fill="#374939"><title>Глава 66 -> Глава 26: 1</title></rect>
+<rect x="410" y="790" width="9" height="9" fill="#374939"><title>Глава 66 -> Глава 29: 1</title></rect>
+<rect x="500" y="790" width="9" height="9" fill="#374939"><title>Глава 66 -> Глава 38: 1</title></rect>
+<rect x="780" y="790" width="9" height="9" fill="#28a0c0"><title>Глава 66 -> Глава 66: 23</title></rect>
+<rect x="790" y="790" width="9" height="9" fill="#505637"><title>Глава 66 -> Глава 67: 4</title></rect>
+<rect x="990" y="790" width="9" height="9" fill="#414e38"><title>Глава 66 -> Глава 86: 2</title></rect>
+<rect x="160" y="800" width="9" height="9" fill="#374939"><title>Глава 67 -> Глава 5: 1</title></rect>
+<rect x="750" y="800" width="9" height="9" fill="#374939"><title>Глава 67 -> Глава 63: 1</title></rect>
+<rect x="780" y="800" width="9" height="9" fill="#374939"><title>Глава 67 -> Глава 66: 1</title></rect>
+<rect x="790" y="800" width="9" height="9" fill="#28a2c1"><title>Глава 67 -> Глава 67: 24</title></rect>
+<rect x="800" y="810" width="9" height="9" fill="#286d92"><title>Глава 68 -> Глава 68: 3</title></rect>
+<rect x="140" y="820" width="9" height="9" fill="#374939"><title>Глава 69 -> Глава 3: 1</title></rect>
+<rect x="420" y="820" width="9" height="9" fill="#374939"><title>Глава 69 -> Глава 30: 1</title></rect>
+<rect x="810" y="820" width="9" height="9" fill="#287196"><title>Глава 69 -> Глава 69: 4</title></rect>
+<rect x="500" y="830" width="9" height="9" fill="#505637"><title>Глава 70 -> Глава 38: 4</title></rect>
+<rect x="750" y="830" width="9" height="9" fill="#414e38"><title>Глава 70 -> Глава 63: 2</title></rect>
+<rect x="790" y="830" width="9" height="9" fill="#414e38"><title>Глава 70 -> Глава 67: 2</title></rect>
+<rect x="820" y="830" width="9" height="9" fill="#28e4fd"><title>Глава 70 -> Глава 70: 78</title></rect>
+<rect x="920" y="830" width="9" height="9" fill="#374939"><title>Глава 70 -> Глава 79: 1</title></rect>
+<rect x="220" y="840" width="9" height="9" fill="#374939"><title>Глава 71 -> Глава 11: 1</title></rect>
+<rect x="830" y="840" width="9" height="9" fill="#287fa2"><title>Глава 71 -> Глава 71: 8</title></rect>
+<rect x="110" y="850" width="9" height="9" fill="#505637"><title>Раздел 15 -> Глава 1: 4</title></rect>
+<rect x="440" y="850" width="9" height="9" fill="#374939"><title>Раздел 15 -> Глава 32: 1</title></rect>
+<rect x="840" y="850" width="9" height="9" fill="#287c9f"><title>Раздел 15 -> Раздел 15: 7</title></rect>
+<rect x="870" y="850" width="9" height="9" fill="#374939"><title>Раздел 15 -> Глава 74: 1</title></rect>
+<rect x="180" y="860" width="9" height="9" fill="#374939"><title>Глава 72 -> Глава 7: 1</title></rect>
+<rect x="200" y="860" width="9" height="9" fill="#414e38"><title>Глава 72 -> Глава 9: 2</title></rect>
+<rect x="330" y="860" width="9" height="9" fill="#374939"><title>Глава 72 -> Глава 22: 1</title></rect>
+<rect x="500" y="860" width="9" height="9" fill="#565a37"><title>Глава 72 -> Глава 38: 5</title></rect>
+<rect x="840" y="860" width="9" height="9" fill="#827133"><title>Глава 72 -> Раздел 15: 16</title></rect>
+<rect x="850" y="860" width="9" height="9" fill="#2897b8"><title>Глава 72 -> Глава 72: 18</title></rect>
+<rect x="160" y="870" width="9" height="9" fill="#374939"><title>Глава 73 -> Глава 5: 1</title></rect>
+<rect x="360" y="870" width="9" height="9" fill="#374939"><title>Глава 73 -> Глава 25: 1</title></rect>
+<rect x="500" y="870" width="9" height="9" fill="#374939"><title>Глава 73 -> Глава 38: 1</title></rect>
+<rect x="840" y="870" width="9" height="9" fill="#374939"><title>Глава 73 -> Раздел 15: 1</title></rect>
+<rect x="860" y="870" width="9" height="9" fill="#287599"><title>Глава 73 -> Глава 73: 5</title></rect>
+<rect x="880" y="870" width="9" height="9" fill="#374939"><title>Глава 73 -> Глава 75: 1</title></rect>
+<rect x="330" y="880" width="9" height="9" fill="#495338"><title>Глава 74 -> Глава 22: 3</title></rect>
+<rect x="520" y="880" width="9" height="9" fill="#495338"><title>Глава 74 -> Глава 40: 3</title></rect>
+<rect x="550" y="880" width="9" height="9" fill="#374939"><title>Глава 74 -> Глава 43: 1</title></rect>
+<rect x="840" y="880" width="9" height="9" fill="#605f36"><title>Глава 74 -> Раздел 15: 7</title></rect>
+<rect x="850" y="880" width="9" height="9" fill="#495338"><title>Глава 74 -> Глава 72: 3</title></rect>
+<rect x="870" y="880" width="9" height="9" fill="#28799c"><title>Глава 74 -> Глава 74: 6</title></rect>
+<rect x="950" y="880" width="9" height="9" fill="#374939"><title>Глава 74 -> Глава 82: 1</title></rect>
+<rect x="130" y="890" width="9" height="9" fill="#374939"><title>Глава 75 -> Глава 2: 1</title></rect>
+<rect x="160" y="890" width="9" height="9" fill="#605f36"><title>Глава 75 -> Глава 5: 7</title></rect>
+<rect x="330" y="890" width="9" height="9" fill="#505637"><title>Глава 75 -> Глава 22: 4</title></rect>
+<rect x="840" y="890" width="9" height="9" fill="#374939"><title>Глава 75 -> Раздел 15: 1</title></rect>
+<rect x="850" y="890" width="9" height="9" fill="#414e38"><title>Глава 75 -> Глава 72: 2</title></rect>
+<rect x="860" y="890" width="9" height="9" fill="#495338"><title>Глава 75 -> Глава 73: 3</title></rect>
+<rect x="870" y="890" width="9" height="9" fill="#374939"><title>Глава 75 -> Глава 74: 1</title></rect>
+<rect x="880" y="890" width="9" height="9" fill="#28c0dd"><title>Глава 75 -> Глава 75: 45</title></rect>
+<rect x="180" y="900" width="9" height="9" fill="#374939"><title>Глава 76 -> Глава 7: 1</title></rect>
+<rect x="890" y="900" width="9" height="9" fill="#286d92"><title>Глава 76 -> Глава 76: 3</title></rect>
+<rect x="110" y="910" width="9" height="9" fill="#374939"><title>Глава 77 -> Глава 1: 1</title></rect>
+<rect x="900" y="910" width="9" height="9" fill="#28678d"><title>Глава 77 -> Глава 77: 2</title></rect>
+<rect x="910" y="920" width="9" height="9" fill="#289ebe"><title>Глава 78 -> Глава 78: 22</title></rect>
+<rect x="710" y="930" width="9" height="9" fill="#374939"><title>Глава 79 -> Глава 59: 1</title></rect>
+<rect x="780" y="930" width="9" height="9" fill="#374939"><title>Глава 79 -> Глава 66: 1</title></rect>
+<rect x="920" y="930" width="9" height="9" fill="#2887aa"><title>Глава 79 -> Глава 79: 11</title></rect>
+<rect x="480" y="940" width="9" height="9" fill="#414e38"><title>Глава 80 -> Глава 36: 2</title></rect>
+<rect x="600" y="940" width="9" height="9" fill="#414e38"><title>Глава 80 -> Глава 48: 2</title></rect>
+<rect x="640" y="940" width="9" height="9" fill="#414e38"><title>Глава 80 -> Глава 52: 2</title></rect>
+<rect x="650" y="940" width="9" height="9" fill="#374939"><title>Глава 80 -> Глава 53: 1</title></rect>
+<rect x="930" y="940" width="9" height="9" fill="#28799c"><title>Глава 80 -> Глава 80: 6</title></rect>
+<rect x="480" y="950" width="9" height="9" fill="#374939"><title>Глава 81 -> Глава 36: 1</title></rect>
+<rect x="940" y="950" width="9" height="9" fill="#287fa2"><title>Глава 81 -> Глава 81: 8</title></rect>
+<rect x="110" y="960" width="9" height="9" fill="#414e38"><title>Глава 82 -> Глава 1: 2</title></rect>
+<rect x="470" y="960" width="9" height="9" fill="#374939"><title>Глава 82 -> Глава 35: 1</title></rect>
+<rect x="480" y="960" width="9" height="9" fill="#414e38"><title>Глава 82 -> Глава 36: 2</title></rect>
+<rect x="550" y="960" width="9" height="9" fill="#374939"><title>Глава 82 -> Глава 43: 1</title></rect>
+<rect x="570" y="960" width="9" height="9" fill="#374939"><title>Глава 82 -> Глава 45: 1</title></rect>
+<rect x="600" y="960" width="9" height="9" fill="#495338"><title>Глава 82 -> Глава 48: 3</title></rect>
+<rect x="680" y="960" width="9" height="9" fill="#374939"><title>Глава 82 -> Глава 56: 1</title></rect>
+<rect x="950" y="960" width="9" height="9" fill="#2882a5"><title>Глава 82 -> Глава 82: 9</title></rect>
+<rect x="480" y="970" width="9" height="9" fill="#374939"><title>Глава 83 -> Глава 36: 1</title></rect>
+<rect x="990" y="970" width="9" height="9" fill="#414e38"><title>Глава 83 -> Глава 86: 2</title></rect>
+<rect x="480" y="980" width="9" height="9" fill="#374939"><title>Глава 84 -> Глава 36: 1</title></rect>
+<rect x="970" y="980" width="9" height="9" fill="#287599"><title>Глава 84 -> Глава 84: 5</title></rect>
+<rect x="990" y="990" width="9" height="9" fill="#374939"><title>Глава 85 -> Глава 86: 1</title></rect>
+<rect x="1020" y="990" width="9" height="9" fill="#374939"><title>Глава 85 -> Глава 89: 1</title></rect>
+<rect x="1060" y="990" width="9" height="9" fill="#374939"><title>Глава 85 -> Глава 93: 1</title></rect>
+<rect x="1090" y="990" width="9" height="9" fill="#374939"><title>Глава 85 -> Раздел 22: 1</title></rect>
+<rect x="310" y="1000" width="9" height="9" fill="#374939"><title>Глава 86 -> Глава 20: 1</title></rect>
+<rect x="360" y="1000" width="9" height="9" fill="#374939"><title>Глава 86 -> Глава 25: 1</title></rect>
+<rect x="380" y="1000" width="9" height="9" fill="#565a37"><title>Глава 86 -> Глава 26: 5</title></rect>
+<rect x="410" y="1000" width="9" height="9" fill="#505637"><title>Глава 86 -> Глава 29: 4</title></rect>
+<rect x="470" y="1000" width="9" height="9" fill="#414e38"><title>Глава 86 -> Глава 35: 2</title></rect>
+<rect x="780" y="1000" width="9" height="9" fill="#414e38"><title>Глава 86 -> Глава 66: 2</title></rect>
+<rect x="960" y="1000" width="9" height="9" fill="#414e38"><title>Глава 86 -> Глава 83: 2</title></rect>
+<rect x="990" y="1000" width="9" height="9" fill="#28a3c3"><title>Глава 86 -> Глава 86: 25</title></rect>
+<rect x="1020" y="1000" width="9" height="9" fill="#374939"><title>Глава 86 -> Глава 89: 1</title></rect>
+<rect x="1050" y="1000" width="9" height="9" fill="#505637"><title>Глава 86 -> Глава 92: 4</title></rect>
+<rect x="1000" y="1010" width="9" height="9" fill="#287599"><title>Глава 87 -> Глава 87: 5</title></rect>
+<rect x="1020" y="1010" width="9" height="9" fill="#505637"><title>Глава 87 -> Глава 89: 4</title></rect>
+<rect x="1010" y="1020" width="9" height="9" fill="#28678d"><title>Глава 88 -> Глава 88: 2</title></rect>
+<rect x="990" y="1030" width="9" height="9" fill="#414e38"><title>Глава 89 -> Глава 86: 2</title></rect>
+<rect x="1020" y="1030" width="9" height="9" fill="#28c8e4"><title>Глава 89 -> Глава 89: 52</title></rect>
+<rect x="1030" y="1030" width="9" height="9" fill="#374939"><title>Глава 89 -> Глава 90: 1</title></rect>
+<rect x="1090" y="1030" width="9" height="9" fill="#374939"><title>Глава 89 -> Раздел 22: 1</title></rect>
+<rect x="360" y="1040" width="9" height="9" fill="#374939"><title>Глава 90 -> Глава 25: 1</title></rect>
+<rect x="1020" y="1040" width="9" height="9" fill="#374939"><title>Глава 90 -> Глава 89: 1</title></rect>
+<rect x="1030" y="1040" width="9" height="9" fill="#287599"><title>Глава 90 -> Глава 90: 5</title></rect>
+<rect x="380" y="1050" width="9" height="9" fill="#374939"><title>Глава 91 -> Глава 26: 1</title></rect>
+<rect x="460" y="1050" width="9" height="9" fill="#414e38"><title>Глава 91 -> Глава 34: 2</title></rect>
+<rect x="480" y="1050" width="9" height="9" fill="#374939"><title>Глава 91 -> Глава 36: 1</title></rect>
+<rect x="500" y="1050" width="9" height="9" fill="#414e38"><title>Глава 91 -> Глава 38: 2</title></rect>
+<rect x="860" y="1050" width="9" height="9" fill="#374939"><title>Глава 91 -> Глава 73: 1</title></rect>
+<rect x="990" y="1050" width="9" height="9" fill="#374939"><title>Глава 91 -> Глава 86: 1</title></rect>
+<rect x="1000" y="1050" width="9" height="9" fill="#374939"><title>Глава 91 -> Глава 87: 1</title></rect>
+<rect x="1040" y="1050" width="9" height="9" fill="#2893b4"><title>Глава 91 -> Глава 91: 16</title></rect>
+<rect x="360" y="1060" width="9" height="9" fill="#374939"><title>Глава 92 -> Глава 25: 1</title></rect>
+<rect x="380" y="1060" width="9" height="9" fill="#374939"><title>Глава 92 -> Глава 26: 1</title></rect>
+<rect x="990" y="1060" width="9" height="9" fill="#414e38"><title>Глава 92 -> Глава 86: 2</title></rect>
+<rect x="1020" y="1060" width="9" height="9" fill="#374939"><title>Глава 92 -> Глава 89: 1</title></rect>
+<rect x="1050" y="1060" width="9" height="9" fill="#28799c"><title>Глава 92 -> Глава 92: 6</title></rect>
+<rect x="980" y="1070" width="9" height="9" fill="#374939"><title>Глава 93 -> Глава 85: 1</title></rect>
+<rect x="990" y="1070" width="9" height="9" fill="#505637"><title>Глава 93 -> Глава 86: 4</title></rect>
+<rect x="1020" y="1070" width="9" height="9" fill="#374939"><title>Глава 93 -> Глава 89: 1</title></rect>
+<rect x="1060" y="1070" width="9" height="9" fill="#286d92"><title>Глава 93 -> Глава 93: 3</title></rect>
+<rect x="110" y="1080" width="9" height="9" fill="#374939"><title>Глава 94 -> Глава 1: 1</title></rect>
+<rect x="550" y="1080" width="9" height="9" fill="#414e38"><title>Глава 94 -> Глава 43: 2</title></rect>
+<rect x="1070" y="1080" width="9" height="9" fill="#28678d"><title>Глава 94 -> Глава 94: 2</title></rect>
+<rect x="180" y="1090" width="9" height="9" fill="#374939"><title>Глава 95 -> Глава 7: 1</title></rect>
+<rect x="630" y="1090" width="9" height="9" fill="#414e38"><title>Глава 95 -> Глава 51: 2</title></rect>
+<rect x="110" y="1100" width="9" height="9" fill="#414e38"><title>Раздел 22 -> Глава 1: 2</title></rect>
+<rect x="160" y="1100" width="9" height="9" fill="#495338"><title>Раздел 22 -> Глава 5: 3</title></rect>
+<rect x="170" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 6: 1</title></rect>
+<rect x="210" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 10: 1</title></rect>
+<rect x="280" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 17: 1</title></rect>
+<rect x="360" y="1100" width="9" height="9" fill="#565a37"><title>Раздел 22 -> Глава 25: 5</title></rect>
+<rect x="380" y="1100" width="9" height="9" fill="#414e38"><title>Раздел 22 -> Глава 26: 2</title></rect>
+<rect x="420" y="1100" width="9" height="9" fill="#505637"><title>Раздел 22 -> Глава 30: 4</title></rect>
+<rect x="460" y="1100" width="9" height="9" fill="#505637"><title>Раздел 22 -> Глава 34: 4</title></rect>
+<rect x="470" y="1100" width="9" height="9" fill="#414e38"><title>Раздел 22 -> Глава 35: 2</title></rect>
+<rect x="480" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 36: 1</title></rect>
+<rect x="490" y="1100" width="9" height="9" fill="#414e38"><title>Раздел 22 -> Глава 37: 2</title></rect>
+<rect x="520" y="1100" width="9" height="9" fill="#565a37"><title>Раздел 22 -> Глава 40: 5</title></rect>
+<rect x="550" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 43: 1</title></rect>
+<rect x="570" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 45: 1</title></rect>
+<rect x="600" y="1100" width="9" height="9" fill="#495338"><title>Раздел 22 -> Глава 48: 3</title></rect>
+<rect x="610" y="1100" width="9" height="9" fill="#414e38"><title>Раздел 22 -> Глава 49: 2</title></rect>
+<rect x="680" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 56: 1</title></rect>
+<rect x="780" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 66: 1</title></rect>
+<rect x="810" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 69: 1</title></rect>
+<rect x="820" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 70: 1</title></rect>
+<rect x="830" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 71: 1</title></rect>
+<rect x="840" y="1100" width="9" height="9" fill="#414e38"><title>Раздел 22 -> Раздел 15: 2</title></rect>
+<rect x="900" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 77: 1</title></rect>
+<rect x="910" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 78: 1</title></rect>
+<rect x="980" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 85: 1</title></rect>
+<rect x="1020" y="1100" width="9" height="9" fill="#374939"><title>Раздел 22 -> Глава 89: 1</title></rect>
+<rect x="1090" y="1100" width="9" height="9" fill="#288aac"><title>Раздел 22 -> Раздел 22: 12</title></rect>
+<text x="106" y="128" font-size="8" fill="#8b949e" text-anchor="end">гл. 1</text>
+<text x="117" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 117 116)">гл. 1</text>
+<text x="106" y="138" font-size="8" fill="#8b949e" text-anchor="end">ОСМС</text>
+<text x="127" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 127 116)">ОСМС</text>
+<text x="106" y="148" font-size="8" fill="#8b949e" text-anchor="end">гл. 2</text>
+<text x="137" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 137 116)">гл. 2</text>
+<text x="106" y="158" font-size="8" fill="#8b949e" text-anchor="end">гл. 3</text>
+<text x="147" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 147 116)">гл. 3</text>
+<text x="106" y="168" font-size="8" fill="#8b949e" text-anchor="end">гл. 4</text>
+<text x="157" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 157 116)">гл. 4</text>
+<text x="106" y="178" font-size="8" fill="#8b949e" text-anchor="end">гл. 5</text>
+<text x="167" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 167 116)">гл. 5</text>
+<text x="106" y="188" font-size="8" fill="#8b949e" text-anchor="end">гл. 6</text>
+<text x="177" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 177 116)">гл. 6</text>
+<text x="106" y="198" font-size="8" fill="#8b949e" text-anchor="end">гл. 7</text>
+<text x="187" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 187 116)">гл. 7</text>
+<text x="106" y="208" font-size="8" fill="#8b949e" text-anchor="end">гл. 8</text>
+<text x="197" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 197 116)">гл. 8</text>
+<text x="106" y="218" font-size="8" fill="#8b949e" text-anchor="end">гл. 9</text>
+<text x="207" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 207 116)">гл. 9</text>
+<text x="106" y="228" font-size="8" fill="#8b949e" text-anchor="end">гл. 10</text>
+<text x="217" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 217 116)">гл. 10</text>
+<text x="106" y="238" font-size="8" fill="#8b949e" text-anchor="end">гл. 11</text>
+<text x="227" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 227 116)">гл. 11</text>
+<text x="106" y="248" font-size="8" fill="#8b949e" text-anchor="end">гл. 12</text>
+<text x="237" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 237 116)">гл. 12</text>
+<text x="106" y="258" font-size="8" fill="#8b949e" text-anchor="end">гл. 13</text>
+<text x="247" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 247 116)">гл. 13</text>
+<text x="106" y="268" font-size="8" fill="#8b949e" text-anchor="end">гл. 14</text>
+<text x="257" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 257 116)">гл. 14</text>
+<text x="106" y="278" font-size="8" fill="#8b949e" text-anchor="end">гл. 15</text>
+<text x="267" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 267 116)">гл. 15</text>
+<text x="106" y="288" font-size="8" fill="#8b949e" text-anchor="end">гл. 16</text>
+<text x="277" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 277 116)">гл. 16</text>
+<text x="106" y="298" font-size="8" fill="#8b949e" text-anchor="end">гл. 17</text>
+<text x="287" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 287 116)">гл. 17</text>
+<text x="106" y="308" font-size="8" fill="#8b949e" text-anchor="end">гл. 18</text>
+<text x="297" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 297 116)">гл. 18</text>
+<text x="106" y="318" font-size="8" fill="#8b949e" text-anchor="end">гл. 19</text>
+<text x="307" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 307 116)">гл. 19</text>
+<text x="106" y="328" font-size="8" fill="#8b949e" text-anchor="end">гл. 20</text>
+<text x="317" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 317 116)">гл. 20</text>
+<text x="106" y="338" font-size="8" fill="#8b949e" text-anchor="end">гл. 21</text>
+<text x="327" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 327 116)">гл. 21</text>
+<text x="106" y="348" font-size="8" fill="#8b949e" text-anchor="end">гл. 22</text>
+<text x="337" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 337 116)">гл. 22</text>
+<text x="106" y="358" font-size="8" fill="#8b949e" text-anchor="end">гл. 23</text>
+<text x="347" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 347 116)">гл. 23</text>
+<text x="106" y="368" font-size="8" fill="#8b949e" text-anchor="end">гл. 24</text>
+<text x="357" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 357 116)">гл. 24</text>
+<text x="106" y="378" font-size="8" fill="#8b949e" text-anchor="end">гл. 25</text>
+<text x="367" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 367 116)">гл. 25</text>
+<text x="106" y="388" font-size="8" fill="#8b949e" text-anchor="end">Соц. кодекс</text>
+<text x="377" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 377 116)">Соц. кодекс</text>
+<text x="106" y="398" font-size="8" fill="#8b949e" text-anchor="end">гл. 26</text>
+<text x="387" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 387 116)">гл. 26</text>
+<text x="106" y="408" font-size="8" fill="#8b949e" text-anchor="end">гл. 27</text>
+<text x="397" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 397 116)">гл. 27</text>
+<text x="106" y="418" font-size="8" fill="#8b949e" text-anchor="end">гл. 28</text>
+<text x="407" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 407 116)">гл. 28</text>
+<text x="106" y="428" font-size="8" fill="#8b949e" text-anchor="end">гл. 29</text>
+<text x="417" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 417 116)">гл. 29</text>
+<text x="106" y="438" font-size="8" fill="#8b949e" text-anchor="end">гл. 30</text>
+<text x="427" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 427 116)">гл. 30</text>
+<text x="106" y="448" font-size="8" fill="#8b949e" text-anchor="end">гл. 31</text>
+<text x="437" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 437 116)">гл. 31</text>
+<text x="106" y="458" font-size="8" fill="#8b949e" text-anchor="end">гл. 32</text>
+<text x="447" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 447 116)">гл. 32</text>
+<text x="106" y="468" font-size="8" fill="#8b949e" text-anchor="end">гл. 33</text>
+<text x="457" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 457 116)">гл. 33</text>
+<text x="106" y="478" font-size="8" fill="#8b949e" text-anchor="end">гл. 34</text>
+<text x="467" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 467 116)">гл. 34</text>
+<text x="106" y="488" font-size="8" fill="#8b949e" text-anchor="end">гл. 35</text>
+<text x="477" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 477 116)">гл. 35</text>
+<text x="106" y="498" font-size="8" fill="#8b949e" text-anchor="end">гл. 36</text>
+<text x="487" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 487 116)">гл. 36</text>
+<text x="106" y="508" font-size="8" fill="#8b949e" text-anchor="end">гл. 37</text>
+<text x="497" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 497 116)">гл. 37</text>
+<text x="106" y="518" font-size="8" fill="#8b949e" text-anchor="end">гл. 38</text>
+<text x="507" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 507 116)">гл. 38</text>
+<text x="106" y="528" font-size="8" fill="#8b949e" text-anchor="end">гл. 39</text>
+<text x="517" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 517 116)">гл. 39</text>
+<text x="106" y="538" font-size="8" fill="#8b949e" text-anchor="end">гл. 40</text>
+<text x="527" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 527 116)">гл. 40</text>
+<text x="106" y="548" font-size="8" fill="#8b949e" text-anchor="end">гл. 41</text>
+<text x="537" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 537 116)">гл. 41</text>
+<text x="106" y="558" font-size="8" fill="#8b949e" text-anchor="end">гл. 42</text>
+<text x="547" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 547 116)">гл. 42</text>
+<text x="106" y="568" font-size="8" fill="#8b949e" text-anchor="end">гл. 43</text>
+<text x="557" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 557 116)">гл. 43</text>
+<text x="106" y="578" font-size="8" fill="#8b949e" text-anchor="end">гл. 44</text>
+<text x="567" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 567 116)">гл. 44</text>
+<text x="106" y="588" font-size="8" fill="#8b949e" text-anchor="end">гл. 45</text>
+<text x="577" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 577 116)">гл. 45</text>
+<text x="106" y="598" font-size="8" fill="#8b949e" text-anchor="end">гл. 46</text>
+<text x="587" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 587 116)">гл. 46</text>
+<text x="106" y="608" font-size="8" fill="#8b949e" text-anchor="end">гл. 47</text>
+<text x="597" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 597 116)">гл. 47</text>
+<text x="106" y="618" font-size="8" fill="#8b949e" text-anchor="end">гл. 48</text>
+<text x="607" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 607 116)">гл. 48</text>
+<text x="106" y="628" font-size="8" fill="#8b949e" text-anchor="end">гл. 49</text>
+<text x="617" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 617 116)">гл. 49</text>
+<text x="106" y="638" font-size="8" fill="#8b949e" text-anchor="end">гл. 50</text>
+<text x="627" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 627 116)">гл. 50</text>
+<text x="106" y="648" font-size="8" fill="#8b949e" text-anchor="end">гл. 51</text>
+<text x="637" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 637 116)">гл. 51</text>
+<text x="106" y="658" font-size="8" fill="#8b949e" text-anchor="end">гл. 52</text>
+<text x="647" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 647 116)">гл. 52</text>
+<text x="106" y="668" font-size="8" fill="#8b949e" text-anchor="end">гл. 53</text>
+<text x="657" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 657 116)">гл. 53</text>
+<text x="106" y="678" font-size="8" fill="#8b949e" text-anchor="end">гл. 54</text>
+<text x="667" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 667 116)">гл. 54</text>
+<text x="106" y="688" font-size="8" fill="#8b949e" text-anchor="end">гл. 55</text>
+<text x="677" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 677 116)">гл. 55</text>
+<text x="106" y="698" font-size="8" fill="#8b949e" text-anchor="end">гл. 56</text>
+<text x="687" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 687 116)">гл. 56</text>
+<text x="106" y="708" font-size="8" fill="#8b949e" text-anchor="end">гл. 57</text>
+<text x="697" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 697 116)">гл. 57</text>
+<text x="106" y="718" font-size="8" fill="#8b949e" text-anchor="end">гл. 58</text>
+<text x="707" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 707 116)">гл. 58</text>
+<text x="106" y="728" font-size="8" fill="#8b949e" text-anchor="end">гл. 59</text>
+<text x="717" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 717 116)">гл. 59</text>
+<text x="106" y="738" font-size="8" fill="#8b949e" text-anchor="end">гл. 60</text>
+<text x="727" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 727 116)">гл. 60</text>
+<text x="106" y="748" font-size="8" fill="#8b949e" text-anchor="end">гл. 61</text>
+<text x="737" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 737 116)">гл. 61</text>
+<text x="106" y="758" font-size="8" fill="#8b949e" text-anchor="end">гл. 62</text>
+<text x="747" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 747 116)">гл. 62</text>
+<text x="106" y="768" font-size="8" fill="#8b949e" text-anchor="end">гл. 63</text>
+<text x="757" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 757 116)">гл. 63</text>
+<text x="106" y="778" font-size="8" fill="#8b949e" text-anchor="end">гл. 64</text>
+<text x="767" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 767 116)">гл. 64</text>
+<text x="106" y="788" font-size="8" fill="#8b949e" text-anchor="end">гл. 65</text>
+<text x="777" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 777 116)">гл. 65</text>
+<text x="106" y="798" font-size="8" fill="#8b949e" text-anchor="end">гл. 66</text>
+<text x="787" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 787 116)">гл. 66</text>
+<text x="106" y="808" font-size="8" fill="#8b949e" text-anchor="end">гл. 67</text>
+<text x="797" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 797 116)">гл. 67</text>
+<text x="106" y="818" font-size="8" fill="#8b949e" text-anchor="end">гл. 68</text>
+<text x="807" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 807 116)">гл. 68</text>
+<text x="106" y="828" font-size="8" fill="#8b949e" text-anchor="end">гл. 69</text>
+<text x="817" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 817 116)">гл. 69</text>
+<text x="106" y="838" font-size="8" fill="#8b949e" text-anchor="end">гл. 70</text>
+<text x="827" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 827 116)">гл. 70</text>
+<text x="106" y="848" font-size="8" fill="#8b949e" text-anchor="end">гл. 71</text>
+<text x="837" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 837 116)">гл. 71</text>
+<text x="106" y="858" font-size="8" fill="#8b949e" text-anchor="end">р. 15</text>
+<text x="847" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 847 116)">р. 15</text>
+<text x="106" y="868" font-size="8" fill="#8b949e" text-anchor="end">гл. 72</text>
+<text x="857" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 857 116)">гл. 72</text>
+<text x="106" y="878" font-size="8" fill="#8b949e" text-anchor="end">гл. 73</text>
+<text x="867" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 867 116)">гл. 73</text>
+<text x="106" y="888" font-size="8" fill="#8b949e" text-anchor="end">гл. 74</text>
+<text x="877" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 877 116)">гл. 74</text>
+<text x="106" y="898" font-size="8" fill="#8b949e" text-anchor="end">гл. 75</text>
+<text x="887" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 887 116)">гл. 75</text>
+<text x="106" y="908" font-size="8" fill="#8b949e" text-anchor="end">гл. 76</text>
+<text x="897" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 897 116)">гл. 76</text>
+<text x="106" y="918" font-size="8" fill="#8b949e" text-anchor="end">гл. 77</text>
+<text x="907" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 907 116)">гл. 77</text>
+<text x="106" y="928" font-size="8" fill="#8b949e" text-anchor="end">гл. 78</text>
+<text x="917" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 917 116)">гл. 78</text>
+<text x="106" y="938" font-size="8" fill="#8b949e" text-anchor="end">гл. 79</text>
+<text x="927" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 927 116)">гл. 79</text>
+<text x="106" y="948" font-size="8" fill="#8b949e" text-anchor="end">гл. 80</text>
+<text x="937" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 937 116)">гл. 80</text>
+<text x="106" y="958" font-size="8" fill="#8b949e" text-anchor="end">гл. 81</text>
+<text x="947" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 947 116)">гл. 81</text>
+<text x="106" y="968" font-size="8" fill="#8b949e" text-anchor="end">гл. 82</text>
+<text x="957" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 957 116)">гл. 82</text>
+<text x="106" y="978" font-size="8" fill="#8b949e" text-anchor="end">гл. 83</text>
+<text x="967" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 967 116)">гл. 83</text>
+<text x="106" y="988" font-size="8" fill="#8b949e" text-anchor="end">гл. 84</text>
+<text x="977" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 977 116)">гл. 84</text>
+<text x="106" y="998" font-size="8" fill="#8b949e" text-anchor="end">гл. 85</text>
+<text x="987" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 987 116)">гл. 85</text>
+<text x="106" y="1008" font-size="8" fill="#8b949e" text-anchor="end">гл. 86</text>
+<text x="997" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 997 116)">гл. 86</text>
+<text x="106" y="1018" font-size="8" fill="#8b949e" text-anchor="end">гл. 87</text>
+<text x="1007" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1007 116)">гл. 87</text>
+<text x="106" y="1028" font-size="8" fill="#8b949e" text-anchor="end">гл. 88</text>
+<text x="1017" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1017 116)">гл. 88</text>
+<text x="106" y="1038" font-size="8" fill="#8b949e" text-anchor="end">гл. 89</text>
+<text x="1027" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1027 116)">гл. 89</text>
+<text x="106" y="1048" font-size="8" fill="#8b949e" text-anchor="end">гл. 90</text>
+<text x="1037" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1037 116)">гл. 90</text>
+<text x="106" y="1058" font-size="8" fill="#8b949e" text-anchor="end">гл. 91</text>
+<text x="1047" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1047 116)">гл. 91</text>
+<text x="106" y="1068" font-size="8" fill="#8b949e" text-anchor="end">гл. 92</text>
+<text x="1057" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1057 116)">гл. 92</text>
+<text x="106" y="1078" font-size="8" fill="#8b949e" text-anchor="end">гл. 93</text>
+<text x="1067" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1067 116)">гл. 93</text>
+<text x="106" y="1088" font-size="8" fill="#8b949e" text-anchor="end">гл. 94</text>
+<text x="1077" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1077 116)">гл. 94</text>
+<text x="106" y="1098" font-size="8" fill="#8b949e" text-anchor="end">гл. 95</text>
+<text x="1087" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1087 116)">гл. 95</text>
+<text x="106" y="1108" font-size="8" fill="#8b949e" text-anchor="end">р. 22</text>
+<text x="1097" y="116" font-size="8" fill="#8b949e" transform="rotate(-90 1097 116)">р. 22</text>
+<text x="20" y="1138" font-size="13" fill="#c9d1d9">Главы, которые держат кодекс (входящие отсылки из других глав):</text>
+<text x="20" y="1158" font-size="13" fill="#c9d1d9">Глава 26: 54; Глава 5: 50; Глава 25: 46; Раздел 15: 46; Раздел 22: 36; Глава 40: 35; Глава 48: 29; Глава 43: 29.</text>
+<text x="20" y="1182" font-size="11" fill="#8b949e">Скрипт tools/make_karta.py; рёбра те же, что на карте karta.svg (docs/svyazi.csv, docs/v2/svyazi.csv).</text>
+</svg>

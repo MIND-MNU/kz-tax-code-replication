@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" width="1800" height="1000" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1800" height="1000" fill="#0d1117"/>
+<text x="40" y="46" font-size="26" fill="#c9d1d9" font-weight="bold">Карта отсылок: Спецрежимы (раздел 16, главы 76-79)</text>
+<text x="40" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">19</text>
+<text x="40" y="128" font-size="14" fill="#8b949e">статей</text>
+<text x="327" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">184</text>
+<text x="327" y="128" font-size="14" fill="#8b949e">норм</text>
+<text x="613" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">4</text>
+<text x="613" y="128" font-size="14" fill="#8b949e">отсылок внутри</text>
+<text x="900" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">4</text>
+<text x="900" y="128" font-size="14" fill="#8b949e">отсылок наружу</text>
+<text x="1187" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">7</text>
+<text x="1187" y="128" font-size="14" fill="#8b949e">отсылок извне</text>
+<text x="1473" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">28</text>
+<text x="1473" y="128" font-size="14" fill="#8b949e">находок</text>
+<rect x="33.9" y="160" width="276.7" height="610" fill="#161b22"/>
+<text x="172.2" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 76</text>
+<text x="495.0" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 77</text>
+<rect x="679.4" y="160" width="553.3" height="610" fill="#161b22"/>
+<text x="956.1" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 78</text>
+<text x="1509.4" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 79</text>
+<line x1="60" y1="640" x2="1760" y2="640" stroke="#30363d"/>
+<g fill="none" stroke="#a371f7">
+<path d="M 448.9 640 A 92.2 92.2 0 0 1 633.3 640" stroke-width="2.10" opacity="0.22"/>
+<path d="M 817.8 640 A 46.1 46.1 0 0 1 910.0 640" stroke-width="2.10" opacity="0.22"/>
+<path d="M 910.0 640 A 46.1 46.1 0 0 1 1002.2 640" stroke-width="2.10" opacity="0.22"/>
+<path d="M 1555.6 640 A 46.1 46.1 0 0 0 1463.3 640" stroke-width="2.10" opacity="0.22"/>
+</g>
+<g stroke="#8b949e" stroke-width="1.2" opacity="0.65">
+<line x1="172.2" y1="644" x2="172.2" y2="680.0"/>
+<line x1="633.3" y1="644" x2="633.3" y2="680.0"/>
+<line x1="1555.6" y1="644" x2="1555.6" y2="710.0"/>
+</g>
+<g fill="#a371f7" fill-opacity="0.9">
+<circle cx="80.0" cy="640" r="2.20"><title>ст. 715, входящих: 0</title></circle>
+<circle cx="172.2" cy="640" r="2.20"><title>ст. 716, входящих: 0</title></circle>
+<circle cx="264.4" cy="640" r="2.20"><title>ст. 717, входящих: 0</title></circle>
+<circle cx="356.7" cy="640" r="2.20"><title>ст. 718, входящих: 0</title></circle>
+<circle cx="448.9" cy="640" r="2.20"><title>ст. 719, входящих: 0</title></circle>
+<circle cx="541.1" cy="640" r="2.20"><title>ст. 720, входящих: 0</title></circle>
+<circle cx="633.3" cy="640" r="3.70"><title>ст. 721, входящих: 1</title></circle>
+<circle cx="725.6" cy="640" r="2.20"><title>ст. 722, входящих: 0</title></circle>
+<circle cx="817.8" cy="640" r="2.20"><title>ст. 723, входящих: 0</title></circle>
+<circle cx="910.0" cy="640" r="3.70"><title>ст. 724, входящих: 1</title></circle>
+<circle cx="1002.2" cy="640" r="3.70"><title>ст. 725, входящих: 1</title></circle>
+<circle cx="1094.4" cy="640" r="2.20"><title>ст. 726, входящих: 0</title></circle>
+<circle cx="1186.7" cy="640" r="2.20"><title>ст. 727, входящих: 0</title></circle>
+<circle cx="1278.9" cy="640" r="2.20"><title>ст. 728, входящих: 0</title></circle>
+<circle cx="1371.1" cy="640" r="2.20"><title>ст. 729, входящих: 0</title></circle>
+<circle cx="1463.3" cy="640" r="3.70"><title>ст. 730, входящих: 1</title></circle>
+<circle cx="1555.6" cy="640" r="2.20"><title>ст. 731, входящих: 0</title></circle>
+<circle cx="1647.8" cy="640" r="2.20"><title>ст. 732, входящих: 0</title></circle>
+<circle cx="1740.0" cy="640" r="2.20"><title>ст. 733, входящих: 0</title></circle>
+</g>
+<circle cx="80.0" cy="640" r="5.7" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-1: ст. 715</title></circle>
+<circle cx="172.2" cy="640" r="5.7" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н-17: ст. 716</title></circle>
+<circle cx="172.2" cy="640" r="8.9" fill="none" stroke="#ff9f43" stroke-width="1.6"><title>Н-18: ст. 716</title></circle>
+<circle cx="172.2" cy="640" r="12.1" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.4-7: ст. 716</title></circle>
+<circle cx="172.2" cy="640" r="15.3" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.4-9: ст. 716</title></circle>
+<circle cx="356.7" cy="640" r="5.7" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н-12: ст. 718</title></circle>
+<circle cx="356.7" cy="640" r="8.9" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.2-5: ст. 718</title></circle>
+<circle cx="356.7" cy="640" r="12.1" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.4-9: ст. 718</title></circle>
+<circle cx="448.9" cy="640" r="5.7" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-1: ст. 719</title></circle>
+<circle cx="448.9" cy="640" r="8.9" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н3.9-144: ст. 719</title></circle>
+<circle cx="541.1" cy="640" r="5.7" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н-12: ст. 720</title></circle>
+<circle cx="541.1" cy="640" r="8.9" fill="none" stroke="#e056fd" stroke-width="1.6"><title>Н3.1-4: ст. 720</title></circle>
+<circle cx="541.1" cy="640" r="12.1" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н3.4-5: ст. 720</title></circle>
+<circle cx="725.6" cy="640" r="5.7" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н-19: ст. 722</title></circle>
+<circle cx="725.6" cy="640" r="8.9" fill="none" stroke="#2ed573" stroke-width="1.6"><title>Н-20: ст. 722</title></circle>
+<circle cx="817.8" cy="640" r="5.7" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н-17: ст. 723</title></circle>
+<circle cx="817.8" cy="640" r="8.9" fill="none" stroke="#ff9f43" stroke-width="1.6"><title>Н-23: ст. 723</title></circle>
+<circle cx="817.8" cy="640" r="12.1" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.2-7: ст. 723</title></circle>
+<circle cx="817.8" cy="640" r="15.3" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.4-7: ст. 723</title></circle>
+<circle cx="910.0" cy="640" r="7.2" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н-14: ст. 724</title></circle>
+<circle cx="910.0" cy="640" r="10.4" fill="none" stroke="#ff9f43" stroke-width="1.6"><title>Н-23: ст. 724</title></circle>
+<circle cx="910.0" cy="640" r="13.6" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-39: ст. 724</title></circle>
+<circle cx="910.0" cy="640" r="16.8" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.2-12: ст. 724</title></circle>
+<circle cx="1002.2" cy="640" r="7.2" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н-40: ст. 725</title></circle>
+<circle cx="1002.2" cy="640" r="10.4" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-17: ст. 725</title></circle>
+<circle cx="1094.4" cy="640" r="5.7" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н-14: ст. 726</title></circle>
+<circle cx="1094.4" cy="640" r="8.9" fill="none" stroke="#ff9f43" stroke-width="1.6"><title>Н-23: ст. 726</title></circle>
+<circle cx="1094.4" cy="640" r="12.1" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н-40: ст. 726</title></circle>
+<circle cx="1094.4" cy="640" r="15.3" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н3.2-4: ст. 726</title></circle>
+<circle cx="1186.7" cy="640" r="5.7" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.2-26: ст. 727</title></circle>
+<circle cx="1278.9" cy="640" r="5.7" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.7-47: ст. 728</title></circle>
+<circle cx="1371.1" cy="640" r="5.7" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-39: ст. 729</title></circle>
+<circle cx="1371.1" cy="640" r="8.9" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.7-36: ст. 729</title></circle>
+<circle cx="1555.6" cy="640" r="5.7" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н-37: ст. 731</title></circle>
+<circle cx="1555.6" cy="640" r="8.9" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н3.7-47: ст. 731</title></circle>
+<circle cx="1740.0" cy="640" r="5.7" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.4-6: ст. 733</title></circle>
+<line x1="80.0" y1="650" x2="80.0" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="80.0" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">715</text>
+<line x1="172.2" y1="650" x2="172.2" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="172.2" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">716</text>
+<line x1="356.7" y1="650" x2="356.7" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="356.7" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">718</text>
+<line x1="448.9" y1="650" x2="448.9" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="448.9" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">719</text>
+<line x1="541.1" y1="650" x2="541.1" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="541.1" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">720</text>
+<line x1="633.3" y1="650" x2="633.3" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="633.3" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">721</text>
+<line x1="725.6" y1="650" x2="725.6" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="725.6" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">722</text>
+<line x1="817.8" y1="650" x2="817.8" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="817.8" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">723</text>
+<line x1="910.0" y1="650" x2="910.0" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="910.0" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">724</text>
+<line x1="1002.2" y1="650" x2="1002.2" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1002.2" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">725</text>
+<line x1="1094.4" y1="650" x2="1094.4" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1094.4" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">726</text>
+<line x1="1186.7" y1="650" x2="1186.7" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1186.7" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">727</text>
+<line x1="1278.9" y1="650" x2="1278.9" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1278.9" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">728</text>
+<line x1="1371.1" y1="650" x2="1371.1" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1371.1" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">729</text>
+<line x1="1463.3" y1="650" x2="1463.3" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1463.3" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">730</text>
+<line x1="1555.6" y1="650" x2="1555.6" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1555.6" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">731</text>
+<line x1="1740.0" y1="650" x2="1740.0" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1740.0" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">733</text>
+<text x="40" y="872" font-size="13" fill="#8b949e">Узел: статья НК (по порядку номеров, главы чередуют фон). Размер: число статей раздела, ссылающихся на неё. Дуга: отсылка статьи к статье внутри раздела (толщина: число норм-источников).</text>
+<text x="40" y="892" font-size="13" fill="#8b949e">Серая чёрточка вниз: отсылки статьи в другие разделы (длина: число). Кольцо: на статью есть находка, цвет: вид дефекта; подписаны статьи с находками и шесть самых цитируемых.</text>
+<circle cx="45" cy="914" r="5" fill="none" stroke="#ff5555" stroke-width="1.5"/>
+<text x="54" y="918" font-size="12" fill="#8b949e">противоречие (2)</text>
+<circle cx="201" cy="914" r="5" fill="none" stroke="#ff9f43" stroke-width="1.5"/>
+<text x="210" y="918" font-size="12" fill="#8b949e">пробел (4)</text>
+<circle cx="309" cy="914" r="5" fill="none" stroke="#e056fd" stroke-width="1.5"/>
+<text x="318" y="918" font-size="12" fill="#8b949e">отсылка по кругу (1)</text>
+<circle cx="497" cy="914" r="5" fill="none" stroke="#f1c40f" stroke-width="1.5"/>
+<text x="506" y="918" font-size="12" fill="#8b949e">неопределённость (3)</text>
+<circle cx="685" cy="914" r="5" fill="none" stroke="#ff6b81" stroke-width="1.5"/>
+<text x="694" y="918" font-size="12" fill="#8b949e">обрыв у порога (15)</text>
+<circle cx="857" cy="914" r="5" fill="none" stroke="#00d2d3" stroke-width="1.5"/>
+<text x="866" y="918" font-size="12" fill="#8b949e">неравенство форм (5)</text>
+<circle cx="1045" cy="914" r="5" fill="none" stroke="#2ed573" stroke-width="1.5"/>
+<text x="1054" y="918" font-size="12" fill="#8b949e">стимул к дроблению (1)</text>
+<circle cx="1249" cy="914" r="5" fill="none" stroke="#dfe6e9" stroke-width="1.5"/>
+<text x="1258" y="918" font-size="12" fill="#8b949e">иное (5)</text>
+<text x="40" y="944" font-size="13" fill="#c9d1d9">Самые цитируемые внутри раздела: ст. 730 (1), ст. 721 (1), ст. 724 (1), ст. 725 (1).</text>
+<text x="40" y="992" font-size="11" fill="#8b949e">Скрипт tools/make_viz_otsylki.py; числа из docs/pokrytie.csv, docs/v2/pokrytie.csv, docs/svyazi.csv, docs/v2/svyazi.csv, docs/*/nahodki.md (граф как в tools/make_karta.py).</text>
+</svg>

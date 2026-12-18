@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 892" width="1800" height="892" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1800" height="892" fill="#0d1117"/>
+<text x="40" y="46" font-size="26" fill="#c9d1d9" font-weight="bold">Административная нагрузка по видам субъектов: часы, формы, платежи</text>
+<text x="40" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">1 800</text>
+<text x="40" y="128" font-size="14" fill="#8b949e">субъектов</text>
+<text x="470" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">8</text>
+<text x="470" y="128" font-size="14" fill="#8b949e">видов</text>
+<text x="900" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">109</text>
+<text x="900" y="128" font-size="14" fill="#8b949e">макс. медиана часов в год (S2)</text>
+<text x="1330" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">3</text>
+<text x="1330" y="128" font-size="14" fill="#8b949e">сценария часов</text>
+<text x="40" y="194" font-size="15" fill="#c9d1d9" font-weight="bold">A. Часы в год (медиана), S0 / S1 / S2</text>
+<text x="640" y="194" font-size="15" fill="#c9d1d9" font-weight="bold">B. Форм и платежей в год (медиана)</text>
+<text x="1240" y="194" font-size="15" fill="#c9d1d9" font-weight="bold">C. Затраты выше 10 % налога: доля, верхняя / нижняя</text>
+<rect x="40" y="156" width="14" height="14" fill="#58a6ff"/>
+<text x="60" y="168" font-size="13" fill="#8b949e">S0: часы первого прохода</text>
+<rect x="330" y="156" width="14" height="14" fill="#3fb950"/>
+<text x="350" y="168" font-size="13" fill="#8b949e">S1: 1 ч + 2 мин на показатель</text>
+<rect x="620" y="156" width="14" height="14" fill="#d29922"/>
+<text x="640" y="168" font-size="13" fill="#8b949e">S2: S0 x 2, бухсопровождение</text>
+<rect x="910" y="156" width="14" height="14" fill="#a371f7"/><text x="930" y="168" font-size="13" fill="#8b949e">форм (светлее: обе волны)</text>
+<rect x="1160" y="156" width="14" height="14" fill="#f778ba"/><text x="1180" y="168" font-size="13" fill="#8b949e">платежей (светлее: обе волны)</text>
+<rect x="30" y="222" width="1740" height="64" fill="#161b22"/>
+<text x="40" y="244" font-size="14" fill="#c9d1d9" font-weight="bold">ТОО общ., крупное</text>
+<text x="40" y="262" font-size="12" fill="#8b949e">n = 16</text>
+<rect x="225" y="226" width="160.0" height="12" fill="#58a6ff"/>
+<text x="389.0" y="236" font-size="11" fill="#8b949e">58,2</text>
+<rect x="225" y="242" width="106.2" height="12" fill="#3fb950"/>
+<text x="335.2" y="252" font-size="11" fill="#8b949e">38,7</text>
+<rect x="225" y="258" width="300.0" height="12" fill="#d29922"/>
+<text x="529.0" y="268" font-size="11" fill="#8b949e">109,2</text>
+<rect x="650" y="228" width="154.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="228" width="140.0" height="12" fill="#a371f7"/>
+<text x="808.0" y="238" font-size="11" fill="#8b949e">ф 10 (обе волны 11)</text>
+<rect x="650" y="250" width="420.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="250" width="406.0" height="12" fill="#f778ba"/>
+<text x="1074.0" y="260" font-size="11" fill="#8b949e">п 29 (обе волны 30)</text>
+<rect x="1250" y="226" width="0.0" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.0" y1="224" x2="1250.0" y2="240" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="236" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="242" width="0.0" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.0" y1="240" x2="1250.0" y2="256" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="252" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="258" width="0.0" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1250.0" y1="256" x2="1250.0" y2="272" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="268" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<text x="40" y="308" font-size="14" fill="#c9d1d9" font-weight="bold">ТОО общ., малое</text>
+<text x="40" y="326" font-size="12" fill="#8b949e">n = 414</text>
+<rect x="225" y="290" width="143.5" height="12" fill="#58a6ff"/>
+<text x="372.5" y="300" font-size="11" fill="#8b949e">52,2</text>
+<rect x="225" y="306" width="89.7" height="12" fill="#3fb950"/>
+<text x="318.7" y="316" font-size="11" fill="#8b949e">32,7</text>
+<rect x="225" y="322" width="275.3" height="12" fill="#d29922"/>
+<text x="504.3" y="332" font-size="11" fill="#8b949e">100,2</text>
+<rect x="650" y="292" width="140.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="292" width="126.0" height="12" fill="#a371f7"/>
+<text x="794.0" y="302" font-size="11" fill="#8b949e">ф 9 (обе волны 10)</text>
+<rect x="650" y="314" width="252.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="314" width="238.0" height="12" fill="#f778ba"/>
+<text x="906.0" y="324" font-size="11" fill="#8b949e">п 17 (обе волны 18)</text>
+<rect x="1250" y="290" width="8.5" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.9" y1="288" x2="1250.9" y2="304" stroke="#ffffff" stroke-width="2"/>
+<text x="1262.5" y="300" font-size="11" fill="#8b949e">2,2 % / 0,2 %</text>
+<rect x="1250" y="306" width="4.7" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.9" y1="304" x2="1250.9" y2="320" stroke="#ffffff" stroke-width="2"/>
+<text x="1258.7" y="316" font-size="11" fill="#8b949e">1,2 % / 0,2 %</text>
+<rect x="1250" y="322" width="21.7" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1254.7" y1="320" x2="1254.7" y2="336" stroke="#ffffff" stroke-width="2"/>
+<text x="1275.7" y="332" font-size="11" fill="#8b949e">5,6 % / 1,2 %</text>
+<rect x="30" y="350" width="1740" height="64" fill="#161b22"/>
+<text x="40" y="372" font-size="14" fill="#c9d1d9" font-weight="bold">ТОО общ., среднее</text>
+<text x="40" y="390" font-size="12" fill="#8b949e">n = 67</text>
+<rect x="225" y="354" width="143.5" height="12" fill="#58a6ff"/>
+<text x="372.5" y="364" font-size="11" fill="#8b949e">52,2</text>
+<rect x="225" y="370" width="89.7" height="12" fill="#3fb950"/>
+<text x="318.7" y="380" font-size="11" fill="#8b949e">32,7</text>
+<rect x="225" y="386" width="275.3" height="12" fill="#d29922"/>
+<text x="504.3" y="396" font-size="11" fill="#8b949e">100,2</text>
+<rect x="650" y="356" width="140.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="356" width="126.0" height="12" fill="#a371f7"/>
+<text x="794.0" y="366" font-size="11" fill="#8b949e">ф 9 (обе волны 10)</text>
+<rect x="650" y="378" width="266.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="378" width="238.0" height="12" fill="#f778ba"/>
+<text x="920.0" y="388" font-size="11" fill="#8b949e">п 17 (обе волны 19)</text>
+<rect x="1250" y="354" width="0.0" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.0" y1="352" x2="1250.0" y2="368" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="364" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="370" width="0.0" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.0" y1="368" x2="1250.0" y2="384" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="380" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="386" width="0.0" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1250.0" y1="384" x2="1250.0" y2="400" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="396" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<text x="40" y="436" font-size="14" fill="#c9d1d9" font-weight="bold">ИП, общий режим</text>
+<text x="40" y="454" font-size="12" fill="#8b949e">n = 270</text>
+<rect x="225" y="418" width="135.2" height="12" fill="#58a6ff"/>
+<text x="364.2" y="428" font-size="11" fill="#8b949e">49,2</text>
+<rect x="225" y="434" width="95.2" height="12" fill="#3fb950"/>
+<text x="324.2" y="444" font-size="11" fill="#8b949e">34,7</text>
+<rect x="225" y="450" width="250.6" height="12" fill="#d29922"/>
+<text x="479.6" y="460" font-size="11" fill="#8b949e">91,2</text>
+<rect x="650" y="420" width="140.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="420" width="126.0" height="12" fill="#a371f7"/>
+<text x="794.0" y="430" font-size="11" fill="#8b949e">ф 9 (обе волны 10)</text>
+<rect x="650" y="442" width="420.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="442" width="406.0" height="12" fill="#f778ba"/>
+<text x="1074.0" y="452" font-size="11" fill="#8b949e">п 29 (обе волны 30)</text>
+<rect x="1250" y="418" width="0.0" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.0" y1="416" x2="1250.0" y2="432" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="428" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="434" width="0.0" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.0" y1="432" x2="1250.0" y2="448" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="444" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="450" width="11.6" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1250.0" y1="448" x2="1250.0" y2="464" stroke="#ffffff" stroke-width="2"/>
+<text x="1265.6" y="460" font-size="11" fill="#8b949e">3,0 % / 0,0 %</text>
+<rect x="30" y="478" width="1740" height="64" fill="#161b22"/>
+<text x="40" y="500" font-size="14" fill="#c9d1d9" font-weight="bold">ИП, упрощённая</text>
+<text x="40" y="518" font-size="12" fill="#8b949e">n = 534</text>
+<rect x="225" y="482" width="67.3" height="12" fill="#58a6ff"/>
+<text x="296.3" y="492" font-size="11" fill="#8b949e">24,5</text>
+<rect x="225" y="498" width="53.9" height="12" fill="#3fb950"/>
+<text x="282.9" y="508" font-size="11" fill="#8b949e">19,6</text>
+<rect x="225" y="514" width="116.7" height="12" fill="#d29922"/>
+<text x="345.7" y="524" font-size="11" fill="#8b949e">42,5</text>
+<rect x="650" y="484" width="98.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="484" width="84.0" height="12" fill="#a371f7"/>
+<text x="752.0" y="494" font-size="11" fill="#8b949e">ф 6 (обе волны 7)</text>
+<rect x="650" y="506" width="378.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="506" width="364.0" height="12" fill="#f778ba"/>
+<text x="1032.0" y="516" font-size="11" fill="#8b949e">п 26 (обе волны 27)</text>
+<rect x="1250" y="482" width="0.0" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.0" y1="480" x2="1250.0" y2="496" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="492" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="498" width="0.0" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.0" y1="496" x2="1250.0" y2="512" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="508" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="514" width="8.6" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1250.0" y1="512" x2="1250.0" y2="528" stroke="#ffffff" stroke-width="2"/>
+<text x="1262.6" y="524" font-size="11" fill="#8b949e">2,2 % / 0,0 %</text>
+<text x="40" y="564" font-size="14" fill="#c9d1d9" font-weight="bold">КФХ</text>
+<text x="40" y="582" font-size="12" fill="#8b949e">n = 131</text>
+<rect x="225" y="546" width="59.0" height="12" fill="#58a6ff"/>
+<text x="288.0" y="556" font-size="11" fill="#8b949e">21,5</text>
+<rect x="225" y="562" width="51.4" height="12" fill="#3fb950"/>
+<text x="280.4" y="572" font-size="11" fill="#8b949e">18,7</text>
+<rect x="225" y="578" width="100.2" height="12" fill="#d29922"/>
+<text x="329.2" y="588" font-size="11" fill="#8b949e">36,5</text>
+<rect x="650" y="548" width="70.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="548" width="70.0" height="12" fill="#a371f7"/>
+<text x="724.0" y="558" font-size="11" fill="#8b949e">ф 5 (обе волны 5)</text>
+<rect x="650" y="570" width="364.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="570" width="364.0" height="12" fill="#f778ba"/>
+<text x="1018.0" y="580" font-size="11" fill="#8b949e">п 26 (обе волны 26)</text>
+<rect x="1250" y="546" width="0.0" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.0" y1="544" x2="1250.0" y2="560" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="556" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="562" width="0.0" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.0" y1="560" x2="1250.0" y2="576" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="572" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="578" width="23.8" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1250.0" y1="576" x2="1250.0" y2="592" stroke="#ffffff" stroke-width="2"/>
+<text x="1277.8" y="588" font-size="11" fill="#8b949e">6,1 % / 0,0 %</text>
+<rect x="30" y="606" width="1740" height="64" fill="#161b22"/>
+<text x="40" y="628" font-size="14" fill="#c9d1d9" font-weight="bold">ТОО, упрощённая</text>
+<text x="40" y="646" font-size="12" fill="#8b949e">n = 156</text>
+<rect x="225" y="610" width="59.0" height="12" fill="#58a6ff"/>
+<text x="288.0" y="620" font-size="11" fill="#8b949e">21,5</text>
+<rect x="225" y="626" width="45.7" height="12" fill="#3fb950"/>
+<text x="274.7" y="636" font-size="11" fill="#8b949e">16,6</text>
+<rect x="225" y="642" width="108.5" height="12" fill="#d29922"/>
+<text x="337.5" y="652" font-size="11" fill="#8b949e">39,5</text>
+<rect x="650" y="612" width="98.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="612" width="84.0" height="12" fill="#a371f7"/>
+<text x="752.0" y="622" font-size="11" fill="#8b949e">ф 6 (обе волны 7)</text>
+<rect x="650" y="634" width="224.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="634" width="196.0" height="12" fill="#f778ba"/>
+<text x="878.0" y="644" font-size="11" fill="#8b949e">п 14 (обе волны 16)</text>
+<rect x="1250" y="610" width="0.0" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.0" y1="608" x2="1250.0" y2="624" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="620" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="626" width="0.0" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.0" y1="624" x2="1250.0" y2="640" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="636" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<rect x="1250" y="642" width="0.0" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1250.0" y1="640" x2="1250.0" y2="656" stroke="#ffffff" stroke-width="2"/>
+<text x="1254.0" y="652" font-size="11" fill="#8b949e">0,0 % / 0,0 %</text>
+<text x="40" y="692" font-size="14" fill="#c9d1d9" font-weight="bold">самозанятый</text>
+<text x="40" y="710" font-size="12" fill="#8b949e">n = 212</text>
+<rect x="225" y="674" width="8.2" height="12" fill="#58a6ff"/>
+<text x="237.2" y="684" font-size="11" fill="#8b949e">3,0</text>
+<rect x="225" y="690" width="8.2" height="12" fill="#3fb950"/>
+<text x="237.2" y="700" font-size="11" fill="#8b949e">3,0</text>
+<rect x="225" y="706" width="8.2" height="12" fill="#d29922"/>
+<text x="237.2" y="716" font-size="11" fill="#8b949e">3,0</text>
+<rect x="650" y="676" width="168.0" height="12" fill="#d2b8ff"/>
+<rect x="650" y="676" width="168.0" height="12" fill="#a371f7"/>
+<text x="822.0" y="686" font-size="11" fill="#8b949e">ф 12 (обе волны 12)</text>
+<rect x="650" y="698" width="168.0" height="12" fill="#ffb3d9"/>
+<rect x="650" y="698" width="168.0" height="12" fill="#f778ba"/>
+<text x="822.0" y="708" font-size="11" fill="#8b949e">п 12 (обе волны 12)</text>
+<rect x="1250" y="674" width="26.4" height="12" fill="#58a6ff" fill-opacity="0.9"/>
+<line x1="1250.0" y1="672" x2="1250.0" y2="688" stroke="#ffffff" stroke-width="2"/>
+<text x="1280.4" y="684" font-size="11" fill="#8b949e">6,8 % / 0,0 %</text>
+<rect x="1250" y="690" width="26.4" height="12" fill="#3fb950" fill-opacity="0.9"/>
+<line x1="1250.0" y1="688" x2="1250.0" y2="704" stroke="#ffffff" stroke-width="2"/>
+<text x="1280.4" y="700" font-size="11" fill="#8b949e">6,8 % / 0,0 %</text>
+<rect x="1250" y="706" width="26.4" height="12" fill="#d29922" fill-opacity="0.9"/>
+<line x1="1250.0" y1="704" x2="1250.0" y2="720" stroke="#ffffff" stroke-width="2"/>
+<text x="1280.4" y="716" font-size="11" fill="#8b949e">6,8 % / 0,0 %</text>
+<text x="40" y="780" font-size="13" fill="#8b949e">Строка: вид субъекта синтетической популяции (первая волна кодекса: ИПН, КПН, НДС, соцплатежи, спецрежимы; ККМ и ЭСФ в расчёт не входят). Часы: формы по приказу МФ № 695, платёж 0,25 ч.</text>
+<text x="40" y="800" font-size="13" fill="#8b949e">C: стоимость часа МЗП/168 = 506 тг (нижняя оценка, белая метка) и в 3 раза выше (верхняя оценка, полоса); в доле участвуют субъекты с налогом больше 0 (знаменатель определён).</text>
+<text x="40" y="820" font-size="13" fill="#c9d1d9">Читать: больше всего часов: ТОО общ., крупное, 109 ч при S2. Затраты выше 10 % налога при верхней оценке часа (S2) чаще всего: самозанятый 6,8 %, КФХ 6,1 %, ТОО общ., малое 5,6 %; при нижней оценке не ноль только: ТОО общ., малое до 1,2 %.</text>
+</svg>
