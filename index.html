@@ -49,7 +49,7 @@ function show(){
 function translate(n){
  lang=n;t=strings[n];document.documentElement.lang=lang?'en':'ru';document.title=t[0]+' · MIND';
  for(const [i,id] of ['title','desc','export'].entries())$(id).textContent=t[i];
- $('faculty').textContent=lang?'Aslan Tukiyev · Professor, Maqsut Narikbayev University · Candidate of Legal Sciences, Docent':'Аслан Тукиев · профессор Maqsut Narikbayev University · кандидат юридических наук, доцент';
+ $('faculty').textContent=lang?'Aslan Tukiyev · Professor, Maqsut Narikbayev University · PhD in Law':'Аслан Тукиев · профессор Maqsut Narikbayev University · кандидат юридических наук, доцент';
  $('q').placeholder=t[3];$('q').setAttribute('aria-label',t[3]);$('filter').setAttribute('aria-label',t[4]);$('footer').textContent=t[20];
  $('ru').setAttribute('aria-pressed',n===0);$('en').setAttribute('aria-pressed',n===1);
  const before=$('filter').value||'0';$('filter').replaceChildren(...t.slice(5,10).map((v,i)=>{let op=make('option',v);op.value=i;return op}));$('filter').value=before;show();

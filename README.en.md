@@ -2,7 +2,7 @@
 
 **Aslan Tukiyev**<br>
 Professor, Department of Public Law, Maqsut Narikbayev University<br>
-Candidate of Legal Sciences, academic title of Docent (Associate Professor)
+PhD in Law
 
 *The Tax Code of the Republic of Kazakhstan as an Executable Model. Formal Verification of 7,938 Provisions and Applied Studies of the Tax Burden.* Revision 5, December 2026.
 
