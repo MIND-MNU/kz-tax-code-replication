@@ -1,0 +1,25 @@
+kind,component,k,income,marginal_before,marginal_after
+too_general_large,tax:ИПН с дивидендов,9.14,131424525199,0.0004,0.00114
+too_general_large,tax:ОПВР (работодатель),0.29,4169924760,0.0,0.00474
+too_general_large,tax:ОПВР (работодатель),0.3,4313715269,0.00474,0.00706
+too_general_large,tax:ОПВР (работодатель),14.17,203751151210,0.00706,0.0033
+too_general_large,tax:ОПВР (работодатель),14.18,203894941719,0.0033,0.0
+too_general_large,tax:СО (работодатель),0.32,4601296287,0.0,0.00475
+too_general_large,tax:СО (работодатель),0.33,4745086796,0.00475,0.00908
+too_general_large,tax:СО (работодатель),2.21,31777702482,0.00908,0.00308
+too_general_large,tax:СО (работодатель),2.22,31921492991,0.00308,0.0
+too_general_large,tax:ООСМС (работодатель),11.34,163058437172,0.00605,0.00105
+too_general_large,tax:ООСМС (работодатель),11.35,163202227681,0.00105,0.0
+too_general_large,tax:СН (работодатель),14.17,203751151210,0.0109,0.01154
+too_general_large,tax:СН (работодатель),14.18,203894941719,0.01154,0.01211
+too_general_large,total,0.29,4169924760,0.01898,0.02372
+too_general_large,total,0.3,4313715269,0.02372,0.02605
+too_general_large,total,0.32,4601296287,0.02605,0.0308
+too_general_large,total,0.33,4745086796,0.0308,0.03513
+too_general_large,total,2.21,31777702482,0.03513,0.02913
+too_general_large,total,2.22,31921492991,0.02913,0.02605
+too_general_large,total,9.14,131424525199,0.02631,0.02705
+too_general_large,total,11.34,163058437172,0.02705,0.02205
+too_general_large,total,11.35,163202227681,0.02205,0.02099
+too_general_large,total,14.17,203751151210,0.02099,0.01788
+too_general_large,total,14.18,203894941719,0.01788,0.01514

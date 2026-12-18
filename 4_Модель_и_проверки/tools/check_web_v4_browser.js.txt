@@ -1,0 +1,47 @@
+// Т-27: браузерная проверка docs/v4/web/index.html (без сети: страница открывается как file://).
+// Замеры при ширине 390 px и 1280 px: горизонтальная прокрутка, загрузка всех рисунков, внешние запросы.
+// Рисунки загружаются лениво (loading="lazy"), поэтому каждый рисунок сначала прокручивается в область видимости.
+//
+// Запуск: node tools/check_web_v4_browser.js            (JSON в stdout)
+// Нужен Chromium из окружения (playwright уже установлен в облаке, см. README_REPRODUCE_v4.md).
+const path = require('path');
+const { chromium } = require('playwright');
+
+const PAGE = path.resolve(__dirname, '..', 'docs', 'v4', 'web', 'index.html');
+
+(async () => {
+  const browser = await chromium.launch();
+  const out = {};
+  for (const width of [390, 1280]) {
+    const ctx = await browser.newContext({ viewport: { width, height: 844 }, deviceScaleFactor: 1 });
+    const page = await ctx.newPage();
+    const external = [];
+    page.on('request', (r) => { if (!r.url().startsWith('file://')) external.push(r.url()); });
+    await page.goto('file://' + PAGE, { waitUntil: 'load' });
+    const count = await page.locator('img').count();
+    for (let i = 0; i < count; i++) {
+      await page.locator('img').nth(i).scrollIntoViewIfNeeded();
+      await page.waitForTimeout(150);
+    }
+    await page.waitForTimeout(1000);
+    out[width] = await page.evaluate(() => {
+      const imgs = [...document.images];
+      const bad = imgs.filter((i) => !(i.complete && i.naturalWidth > 0)).map((i) => i.getAttribute('src'));
+      const main = document.querySelector('main').getBoundingClientRect();
+      return {
+        viewport: window.innerWidth,
+        scrollWidth: document.documentElement.scrollWidth,
+        horizontalScroll: document.documentElement.scrollWidth > window.innerWidth,
+        images: imgs.length,
+        imagesLoaded: imgs.length - bad.length,
+        imagesNotLoaded: bad,
+        gutterLeftPx: Math.round(parseFloat(getComputedStyle(document.querySelector('main')).paddingLeft)),
+        mainLeft: Math.round(main.left),
+      };
+    });
+    out[width].externalRequests = external;
+    await ctx.close();
+  }
+  console.log(JSON.stringify(out, null, 2));
+  await browser.close();
+})().catch((e) => { console.error('ОШИБКА: ' + e.message); process.exit(1); });

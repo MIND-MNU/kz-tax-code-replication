@@ -1,0 +1,143 @@
+модуль,функция,переключатель,умолчание,значения в тестах,альтернативная ветка,файлы,мутация
+nk/admin/audit_proc.py,vat_refund_amount,reading,A,B,да,test_audit_proc.py;test_obryvy_z3.py,падает
+nk/admin/info.py,notary_reports_contract,reading,A,B,да,test_admin_info.py,падает
+nk/admin/measures.py,property_restriction_amount,reading,A,B,да,test_admin_info.py,падает
+nk/admin/np_invoice.py,paper_entry_deadline,reading,A,A;B,да,test_properties_divergence_v3q.py,падает
+nk/admin/obligation.py,penalty_accrues,reading,A,B,да,test_admin_info.py,падает
+nk/admin/trust.py,manager_individual_options,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/admin/vat_refund.py,overpaid_amount_p3,reading,B,A;B;rd,да,test_admin_info.py;test_properties_hypothesis_v3s.py,падает
+nk/analysis/forma_150.py,carry_out_form,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/analysis/forma_150.py,three_years,reading,,,нет,,"не применима (позиционные вызовы, по имени)"
+nk/analysis/formy.py,property_rate_individual_business,variant,A,,да,test_consistency_variants_v3_part3.py;test_formy_v3.py;test_properties_switches_v3p.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/formy.py,group_disposal_deduction,variant,A,,да,test_consistency_variants_v3_part3.py;test_formy_v3.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/formy.py,fx_income_ipn,variant,form_270_09,form_270_09;law_270_09,да,test_properties_switches_v3p.py,падает
+nk/analysis/gorizont.py,immigrant_person_side,opv_reading,A,,да,test_consistency_variants_v3_part4.py;test_gorizont.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/gorizont.py,status_property_pairs,reading,A,,да,test_gorizont.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/koap_sostavy.py,fine,variant,A,,да,test_koap_sostavy.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/koap_sostavy.py,table,variant,A,,да,test_applied_impvat.py;test_koap_sostavy.py;test_koap_table_variant_b_v3.py;test_ne_ranee.py;test_opredelennost.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/poisk_doli.py,dividend_vs_sale,reading,A,A;B,да,test_poisk_doli.py,падает
+nk/analysis/povedenie.py,mechanism,row_variant,,,нет,,"не применима (позиционные вызовы, по имени)"
+nk/analysis/sankcii_sochetaniya.py,fine_278_1,variant,A,A,да,test_consistency_variants_v3.py;test_consistency_variants_v3_part3.py;test_properties_switches_v3p.py;test_sankcii_sochetaniya.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/sankcii_sochetaniya.py,total_ratio,variant,A,A,да,test_properties_switches_v3p.py;test_sankcii_sochetaniya.py,"падает (позиционные вызовы, по имени)"
+nk/analysis/semya.py,exemption_benefit,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/analysis/semya_poln.py,adopter_vs_birth_parent,reading,A,A;B,да,test_semya_poln.py,падает
+nk/analysis/sroki.py,profile_self_employed,reading,None,A;B,да,test_properties_switches_v3p.py,падает
+nk/applied/arenda/model.py,burden,vat_reading,A,B,да,test_applied_arenda.py,падает
+nk/applied/arenda/potok.py,forms_for,reading,None,A;B,да,test_properties_switches_v3e.py,падает
+nk/applied/arenda/potok.py,admin,reading,None,A;B,да,test_applied_arenda.py,падает
+nk/applied/impvat/uproshchen.py,eligible,variant,A,v,да,test_applied_impvat_uproshchen.py,падает
+nk/applied/zerno/refund_speed.py,refund_per_t,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/applied/zerno/refund_speed.py,scenario,reading,A,,да,test_applied_zerno.py;test_koap_table_variant_b_v3.py;test_properties_hypothesis_v3u.py,"падает (позиционные вызовы, по имени)"
+nk/applied/zerno/run_vozvrat.py,add,rule,,,нет,,не проверялась
+nk/applied/zerno/scenarios.py,avg_refund_per_t,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/applied/zerno/scenarios.py,vat80_gain_per_t,variant,None,,да,test_applied_zerno.py;test_properties_hypothesis_v3u.py;test_properties_switches_v3e.py;test_properties_switches_v3p.py;test_zerno_run_variants_v3.py,"падает (позиционные вызовы, по имени)"
+nk/applied/zerno/scenarios.py,measure_set,reading,A,reading,да,test_properties_switches_v3e.py,падает
+nk/applied/zerno/scenarios.py,measure_set,d_variant,None,control;full,да,test_properties_switches_v3e.py,падает
+nk/applied/zerno/scenarios.py,run,reading,A,A;B,да,test_zerno_run_variants_v3.py,падает
+nk/applied/zerno/scenarios.py,run,d_variant,None,control;full,да,test_zerno_run_variants_v3.py,падает
+nk/compare.py,worker_form_ep,variant,A,A;C,да,test_properties_switches_v3p.py,падает
+nk/core/calendar.py,non_working_days,reading,two,,да,test_calendar_v3_92.py;test_properties_calendar_readings_v3.py;test_properties_switches_v3c.py,"падает (позиционные вызовы, по имени)"
+nk/core/calendar.py,is_workday,reading,two,,да,test_properties_calendar_readings_v3.py;test_properties_divergence_v3q.py;test_properties_switches_v3c.py;test_properties_switches_v3d.py;test_properties_switches_v3k.py,"падает (позиционные вызовы, по имени)"
+nk/core/calendar.py,next_workday,reading,two,,да,test_calendar_v3_92.py;test_e4_21_srok_perenos.py;test_properties_calendar_readings_v3.py;test_properties_switches_v3c.py,"падает (позиционные вызовы, по имени)"
+nk/core/calendar.py,add_workdays,reading,two,,да,test_admin_info.py;test_calendar_v3_92.py;test_e4_14_pack2.py;test_properties_divergence_v3q.py;test_subsoil_bonus.py,"падает (позиционные вызовы, по имени)"
+nk/eaeu/vat.py,import_date_by_transport,mode,,,нет,,"не применима (позиционные вызовы, по имени)"
+nk/eaeu/vat.py,import_base,gap_reading,A,A;B;C;reading,да,test_eaeu_vat.py;test_properties_eaeu_minprice_grid_v3.py;test_yadro_p06.py,падает
+nk/eaeu/vat.py,tolling_work_rate,reading,A,A;B;rd,да,test_eaeu_vat.py;test_properties_hypothesis_v3s.py,падает
+nk/eaeu/vat_docs.py,leasing_invoice_amounts,reading,A,B,да,test_eaeu_vat_docs.py,падает
+nk/excise/tax.py,import_alcohol_cigar_adv,reading,A,B;C,да,test_excise.py;test_k3_ispolnitel5.py;test_properties_excise_v3.py,падает
+nk/excise/tax.py,is_payer,assembly_reading,A,A;B,да,test_excise.py,падает
+nk/excise/tax.py,fuel_sale_sphere,reading,A,B,да,test_excise.py,падает
+nk/fees/gosposhlina_667.py,notary_real_estate_fee,mortgage_reading,A,B,да,test_gosposhlina_667.py,падает
+nk/fees/plata_eco.py,table_key,cat23_reading,A,B,да,test_fees_eco.py,падает
+nk/fees/plata_eco.py,coefficient,table_reading,A,B,да,test_plata_eco.py,падает
+nk/fees/plata_eco.py,fee,cat23_reading,A,A;B,да,test_properties_divergence_v3q.py,падает
+nk/fees/plata_eco.py,fee,table_reading,A,B,да,test_e4_25_n2_2_19.py;test_fees_eco.py,падает
+nk/fees/plata_misc.py,ad_fee_for_days,reading,A,A;B,да,test_obryvy_z3.py;test_plata_misc.py;test_properties_hypothesis_v3r.py,падает
+nk/fees/plata_misc.py,mining_fee_with_faulty_meter,reading,A,B,да,test_plata_misc.py,падает
+nk/fees/plata_misc.py,mining_payers_for_object,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/fees/plata_misc.py,mining_rate,reading,A,B;r,да,test_plata_misc.py;test_properties_hypothesis_v3r.py,падает
+nk/fees/plata_misc.py,mining_fee,reading,A,A;B,да,test_properties_divergence_v3q.py,падает
+nk/fees/plata_prirodnye.py,fish_installments,reading,A,B;C,да,test_fees_prirodnye.py,падает
+nk/ipn/agent_source.py,dr_dividend_withheld,rate_variant,p1,p3,да,test_opred_model_v3.py,падает
+nk/ipn/agent_source.py,dr_remit_deadline,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/ipn/asset_declaration.py,cash_to_report,cap_reading,min,all,да,test_asset_declaration.py,падает
+nk/ipn/gains.py,vehicle_gain_taxable,mode,calendar,calendar;days,да,test_properties_divergence_v3q.py,падает
+nk/ipn/gains.py,ddu_assignment_exempt,mode,calendar,calendar;days;mode,да,test_properties_divergence_v3q.py;test_properties_switches_v3d.py,падает
+nk/ipn/gains.py,housing_exempt_ddu,mode,calendar,calendar;days;mode,да,test_properties_divergence_v3q.py;test_properties_switches_v3d.py,падает
+nk/ipn/ip_income.py,claim_assignment_gain,variant,A,B,да,test_ipn_other.py;test_properties_nds_kpn.py,падает
+nk/ipn/non_income.py,per_diem_taxable,reading,A,A;B;rd,да,test_mutants_v3_ipn2.py;test_non_income.py;test_nonres_679_682.py;test_properties_hypothesis_v3r.py,падает
+nk/ipn/property.py,held_at_least,mode,calendar,calendar;days,да,test_mutants_v3_ipn3.py;test_properties_divergence_v3q.py,падает
+nk/ipn/property.py,real_estate_gain,mode,calendar,calendar;days,да,test_properties_divergence_v3q.py,падает
+nk/ipn/property.py,real_estate_gain,parking_land_variant,A,A;B,да,test_ipn_property.py;test_properties_switches_v3b.py,падает
+nk/ipn/property.py,vehicle_gain,mode,calendar,calendar;days,да,test_properties_divergence_v3q.py,падает
+nk/ipn/reductions.py,cfc_ipn,reading,A,A;B;X,да,test_consistency_variants_v3_part2.py;test_vetvi_formul_t6.py,падает
+nk/ipn/reductions.py,social_deduction_full,adoption_reading,A,A;B,да,test_mutants_v3_ipn2.py;test_properties_hypothesis_v3r.py;test_semya_poln.py,падает
+nk/ipn/self_declared.py,cfc_foreign_credit,reading,A,B,да,test_self_declared.py,падает
+nk/kpn/deduct_general.py,membership_fees_deduction,reading,A,B;rd,да,test_kpn_deduct_general.py;test_mutants_v3_b105.py;test_properties_hypothesis_v3r.py,падает
+nk/kpn/deduct_interest.py,doubtful_claim_start,assignee_reading,latest,case;latest,да,test_opred_model_v3.py;test_properties_hypothesis_v3s.py,падает
+nk/kpn/deductions.py,purchase_deduction,cash_variant,B,A;B,да,test_consistency_variants_v3.py;test_kpn_deductions.py,падает
+nk/kpn/fixed_assets.py,initial_cost_trust_return,reading,A,A;B;rd,да,test_properties_divergence_v3q.py;test_properties_switches_v3p.py,падает
+nk/kpn/fixed_assets.py,transition_initial_cost,reading,A,A;B;rd,да,test_properties_divergence_v3q.py;test_properties_switches_v3p.py,падает
+nk/kpn/fx_gain.py,fx_gain_tenge,variant,sale_day,period_end;sale_day;x,да,test_properties_switches_v3p.py,падает
+nk/kpn/gains.py,disposal_result,reading,B,A;B,да,test_kpn_gains.py;test_properties_v3_wave2.py,падает
+nk/kpn/rates.py,social_org_kpn,reading,A,B;X,да,test_kpn_rates.py;test_mutants_v3_kpn2.py;test_properties_hypothesis_v3r.py;test_vetvi_formul_t6.py,падает
+nk/kpn/reduction_337.py,disabled_workers_reduction,variant,A,B;C,да,test_razvilki_manual_v3.py,падает
+nk/kpn/reduction_337.py,exempt_income_reduction,reading,A,A;B;rd,да,test_properties_divergence_v3q.py;test_properties_switches_v3p.py,падает
+nk/kpn/reduction_337.py,sunset_active,reading,A,A;B;C,да,test_properties_switches_v3p.py;test_yadro_p06.py,падает
+nk/kpn2/cfc_reductions.py,group_dividends_reduction,reading,B,A;B;rd,да,test_properties_divergence_v3q.py;test_properties_switches_v3p.py,падает
+nk/kpn2/cfc_statement.py,recognised_as_holder,reading,B,,да,test_kpn2_cfc_statement.py;test_properties_hypothesis_v3t.py,"падает (позиционные вызовы, по имени)"
+nk/kpn2/cfc_status.py,effective_rate,reading,A,B,да,test_kpn2_cfc_status.py,падает
+nk/kpn2/provisions.py,forgiveness_pp8_pp9,reading,A,B,да,test_kpn2_provisions.py,падает
+nk/kpn2/provisions.py,former_bank_forgiveness_not_income,reading,B,A;B,да,test_kpn2_provisions.py,падает
+nk/kpn2/subsoil.py,in_kind_tax_payment,reading,A,B;C,да,test_kpn2_subsoil.py,падает
+nk/kpn2/subsoil_balances.py,closing_balance,reading,A,A;B,да,test_kpn2_subsoil_balances.py;test_properties_hypothesis_v3t.py,падает
+nk/kpn2/subsoil_balances.py,balance_after_corrections,reading,A,B,да,test_kpn2_subsoil_balances.py,падает
+nk/kpn2/uranium.py,v2_2026,reading,None,A;B,да,test_kpn2_uranium.py;test_properties_divergence_v3q.py,падает
+nk/land/tax.py,base_rate,reading,A,reading,да,test_properties_switches_v3p.py,падает
+nk/land/tax.py,local_factor,reading_576,A,A;B;rd,да,test_land.py;test_properties_hypothesis_v3s.py,падает
+nk/land/tax.py,annual_tax,reading,A,B,да,test_land.py,падает
+nk/land/tax.py,local_decision_effective,reading,A,B,да,test_land.py,падает
+nk/nds/credit.py,credit_allowed_basic,special_reading,B,A;B;sr,да,test_nds_credit.py;test_properties_hypothesis_v3r.py,падает
+nk/nds/exempt_list.py,import_exempt_16,reading,A,A;B,да,test_mutants_v3_nds_exempt_list.py;test_nds_exempt_list.py;test_properties_hypothesis_v3r.py,падает
+nk/nds/invoice.py,paper_entry_deadline,reading,A,A;B,да,test_properties_divergence_v3q.py,падает
+nk/nds/payment.py,excess_written_off_on_deregistration,reading,A,A;B;C,да,test_nds_payment.py;test_properties_switches_v3m.py,падает
+nk/nds/registration_window.py,turnover_before_registration,reading,A,A;B;rd;reading,да,test_m1_part50_nds_unknown.py;test_properties_registration_window_v3.py;test_properties_switches_v3d.py,падает
+nk/nds/turnover.py,lease_payment_date,reading,A,B,да,test_nds_turnover.py,падает
+nk/nds/zero_rate.py,intl_carrier_leg_is_international,transit_reading,A,A;B,да,test_properties_switches_v3m.py,падает
+nk/nds/zero_rate.py,aircraft_fuel_is_zero_rate,reading,A,A;B;reading,да,test_nds_zero_rate.py;test_properties_switches_v3i.py,падает
+nk/nds/zero_rate.py,refined_gold_is_zero_rate,reading,A,A;B,да,test_nds_zero_rate.py;test_properties_switches_v3m.py,падает
+nk/nonres/exemptions.py,director_compensation_limit,reading,A,A;B;rd,да,test_nonres_679_682.py;test_properties_hypothesis_v3r.py;test_razvilki_tablica_v3.py,падает
+nk/nonres/exemptions.py,director_compensation_limit,residence_reading,A,B;C;rr,да,test_nonres_679_682.py;test_properties_hypothesis_v3r.py,падает
+nk/nonres/exemptions.py,_p13,reading,A,A;B,да,test_consistency_variants_v3_part2.py,падает
+nk/nonres/individuals.py,foreign_staff_base,reading,A,B,да,test_nonres_individuals_692_697.py,падает
+nk/nonres/individuals.py,art693_taxable_income,reading,A,B,да,test_nonres_individuals_692_697.py,падает
+nk/nonres/individuals.py,art693_per_person,reading,A,B,да,test_nonres_individuals_692_697.py,падает
+nk/nonres/pe.py,similar_contracts,reading,A,B,да,test_nonres_pe.py,падает
+nk/nonres/pe.py,dependent_agent,reading,A,A;B;C;r,да,test_nonres_pe.py;test_properties_hypothesis_v3r.py,падает
+nk/nonres/treaty_refund.py,filed_late_p9_pp1,reading,A,A;B,да,test_nonres_treaty_refund.py;test_properties_hypothesis_v3s.py,падает
+nk/nonres/withholding.py,_voluntary_event,reading,,,нет,,"не применима (позиционные вызовы, по имени)"
+nk/nonres/withholding.py,resident_voluntary_payment,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/nonres/withholding.py,resident_voluntary_report_deadline,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/prefs/invest.py,capped_end_year,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/prefs/invest.py,payable,reading,A,A;B;rd,да,test_prefs_invest.py;test_properties_hypothesis_v3s.py,падает
+nk/prefs/invest.py,solid_annul_from,reading,A,A;B,да,test_prefs_invest.py;test_properties_hypothesis_v3s.py,падает
+nk/property/individual.py,shared_object_tax,reading,A,B,да,test_property_individual.py,падает
+nk/property/individual.py,tax_with_exemption,reading,A,A;B;C;D;r;reading,да,test_consistency_variants_v3.py;test_mutants_v3_b105_individual_tablicy.py;test_mutants_v3_b105_transport_individual_rest.py;test_properties_switches_v3g.py;test_property_individual.py,падает
+nk/property/legal.py,rate,p7_reading,A,A;B;C,да,test_mutants_v3_b105_prop_land_transport.py;test_property_legal.py,падает
+nk/regimes/core.py,unified_payment,variant,A,A;B;C;v,да,test_properties_nds_kpn.py;test_properties_regimes_v3.py;test_regimes.py,падает
+nk/regimes/simplified_multirate.py,simplified_multi_rate,variant,A,A;B;variant,да,test_properties_switches_v3d.py,падает
+nk/social/rules.py,so_subject,reading,A,B,да,test_properties_hypothesis_v3r.py;test_social_rules.py,падает
+nk/social/sn.py,is_payer,reading,A,B,да,test_sn.py,падает
+nk/subsoil/historic.py,start_of_payment,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/subsoil/historic.py,schedule,small_old_reading,A,A;B;reading,да,test_properties_switches_v3o.py;test_subsoil_bonus.py,падает
+nk/subsoil/ndpi_hc.py,oil_rate_2027,mode,ceil,,да,test_consistency_variants_v3.py;test_ndpi_hc.py;test_obryvy_z3.py;test_properties_divergence_v3q.py;test_properties_subsoil_v3.py;test_properties_switches_v3c.py,"падает (позиционные вызовы, по имени)"
+nk/subsoil/ndpi_hc.py,ndpi_oil,mode,ceil,ceil;floor,да,test_properties_divergence_v3q.py,падает
+nk/subsoil/ndpi_hc.py,ndpi_gas,own_needs_reading,A,A;B;C,да,test_properties_switches_v3p.py;test_yadro_p39_ndpi_hc.py,падает
+nk/subsoil/ndpi_min.py,water_tax,no_separate_reading,A,A;B;reading,да,test_k3_ispolnitel5.py;test_ndpi_min.py;test_properties_switches_v3m.py,падает
+nk/subsoil/rent_export.py,period_of_obligation,reading,A,B;C,да,test_rent_export.py,падает
+nk/transition.py,pension_recalc_window,reading,A,,да,test_consistency_variants_v3.py;test_properties_hypothesis_v3r.py;test_transition.py,"падает (позиционные вызовы, по имени)"
+nk/transport/tax.py,annual_tax,coef_on_surcharge,True,False;True;coef_on_surcharge,да,test_properties_switches_v3g.py;test_properties_transport_grid_v3.py;test_transport.py,падает
+nk/transport/tax.py,stolen_year_share,reading,A,A;B,да,test_properties_switches_v3p.py,падает
+nk/transport/tax.py,org_tax,truck_reading,A,B,да,test_mutants_v3_b105_transport_individual_rest.py;test_transport.py,падает
+nk/transport/tax.py,org_tax,coef_on_surcharge,True,False;True,да,test_properties_divergence_v3q.py,падает
+nk/transport/tax.py,person_tax,coef_on_surcharge,True,False;True,да,test_properties_divergence_v3q.py,падает

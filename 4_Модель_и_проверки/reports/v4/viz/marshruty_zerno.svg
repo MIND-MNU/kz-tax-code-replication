@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 612" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="612" fill="#0d1117"/>
+<text x="40" y="38" font-size="22" fill="#c9d1d9" font-weight="bold">Маршруты экспорта зерна: стоимость тонны у покупателя и узкие места</text>
+<text x="40" y="64" font-size="14" fill="#8b949e">Маршрутов 6, из них с минимальной субсидией больше 0: 3; с загрузкой 90 % и выше: 0. Цены и тарифы приняты по допущениям.</text>
+<text x="330" y="96" font-size="13" fill="#c9d1d9">A: долл. за тонну: цена у элеватора + перевозка; красное: разрыв до конкурента</text>
+<text x="870" y="96" font-size="13" fill="#c9d1d9">B: загрузка (база / предел), т</text>
+<text x="40" y="140" font-size="13" fill="#c9d1d9">Китай, Достык и Алтынколь</text>
+<text x="40" y="158" font-size="11" fill="#8b949e">вне действующей программы</text>
+<rect x="330.0" y="126" width="323.0" height="26" fill="#58a6ff"/>
+<rect x="653.0" y="126" width="85.0" height="26" fill="#3fb950"/>
+<line x1="738.0" x2="738.0" y1="120" y2="158" stroke="#d29922" stroke-width="3"/>
+<text x="330.0" y="172" font-size="11" fill="#8b949e">190 + 50, конкурент 240; мин. субсидия 0 тг/т</text>
+<rect x="870" y="132" width="260" height="14" fill="#21262d"/>
+<rect x="870" y="132" width="60.7" height="14" fill="#58a6ff"/>
+<text x="870" y="160" font-size="11" fill="#c9d1d9">23 % (700 тыс. из 3 000 тыс.)</text>
+<text x="40" y="202" font-size="13" fill="#c9d1d9">Узбекистан, Сарыагаш</text>
+<text x="40" y="220" font-size="11" fill="#8b949e">вне действующей программы</text>
+<rect x="330.0" y="188" width="323.0" height="26" fill="#58a6ff"/>
+<rect x="653.0" y="188" width="42.5" height="26" fill="#3fb950"/>
+<line x1="695.5" x2="695.5" y1="182" y2="220" stroke="#d29922" stroke-width="3"/>
+<text x="330.0" y="234" font-size="11" fill="#8b949e">190 + 25, конкурент 215; мин. субсидия 0 тг/т</text>
+<rect x="870" y="194" width="260" height="14" fill="#21262d"/>
+<rect x="870" y="194" width="174.5" height="14" fill="#58a6ff"/>
+<text x="870" y="222" font-size="11" fill="#c9d1d9">67 % (3 300 тыс. из 4 917 тыс.)</text>
+<text x="40" y="264" font-size="13" fill="#c9d1d9">Афганистан, Термез-Хайратон</text>
+<text x="40" y="282" font-size="11" fill="#8b949e">вне действующей программы</text>
+<rect x="330.0" y="250" width="323.0" height="26" fill="#58a6ff"/>
+<rect x="653.0" y="250" width="119.0" height="26" fill="#3fb950"/>
+<rect x="772.0" y="250" width="17.0" height="26" fill="#f85149"/>
+<line x1="755.0" x2="755.0" y1="244" y2="282" stroke="#d29922" stroke-width="3"/>
+<text x="330.0" y="296" font-size="11" fill="#8b949e">190 + 70, конкурент 250; мин. субсидия 4 569 тг/т</text>
+<rect x="870" y="256" width="260" height="14" fill="#21262d"/>
+<rect x="870" y="256" width="169.0" height="14" fill="#58a6ff"/>
+<text x="870" y="284" font-size="11" fill="#c9d1d9">65 % (1 300 тыс. из 2 000 тыс.)</text>
+<text x="40" y="320" font-size="13" fill="#c9d1d9">Иран через Туркменистан,</text>
+<text x="40" y="336" font-size="13" fill="#c9d1d9">Болашак-Серхетяка</text>
+<text x="40" y="352" font-size="11" fill="#8b949e">в программе субсидий</text>
+<rect x="330.0" y="312" width="323.0" height="26" fill="#58a6ff"/>
+<rect x="653.0" y="312" width="127.5" height="26" fill="#3fb950"/>
+<rect x="780.5" y="312" width="34.0" height="26" fill="#f85149"/>
+<line x1="746.5" x2="746.5" y1="306" y2="344" stroke="#d29922" stroke-width="3"/>
+<text x="330.0" y="358" font-size="11" fill="#8b949e">190 + 75, конкурент 245; мин. субсидия 9 139 тг/т</text>
+<rect x="870" y="318" width="260" height="14" fill="#21262d"/>
+<rect x="870" y="318" width="104.0" height="14" fill="#58a6ff"/>
+<text x="870" y="346" font-size="11" fill="#c9d1d9">40 % (600 тыс. из 1 500 тыс.)</text>
+<text x="40" y="388" font-size="13" fill="#c9d1d9">Иран, Каспий Актау и Курык</text>
+<text x="40" y="406" font-size="11" fill="#8b949e">вне действующей программы</text>
+<rect x="330.0" y="374" width="323.0" height="26" fill="#58a6ff"/>
+<rect x="653.0" y="374" width="93.5" height="26" fill="#3fb950"/>
+<line x1="746.5" x2="746.5" y1="368" y2="406" stroke="#d29922" stroke-width="3"/>
+<text x="330.0" y="420" font-size="11" fill="#8b949e">190 + 55, конкурент 245; мин. субсидия 0 тг/т</text>
+<rect x="870" y="380" width="260" height="14" fill="#21262d"/>
+<rect x="870" y="380" width="86.7" height="14" fill="#58a6ff"/>
+<text x="870" y="408" font-size="11" fill="#c9d1d9">33 % (400 тыс. из 1 200 тыс.)</text>
+<text x="40" y="450" font-size="13" fill="#c9d1d9">Чёрное море через Россию</text>
+<text x="40" y="468" font-size="11" fill="#8b949e">в программе субсидий</text>
+<rect x="330.0" y="436" width="323.0" height="26" fill="#58a6ff"/>
+<rect x="653.0" y="436" width="153.0" height="26" fill="#3fb950"/>
+<rect x="806.0" y="436" width="42.5" height="26" fill="#f85149"/>
+<line x1="763.5" x2="763.5" y1="430" y2="468" stroke="#d29922" stroke-width="3"/>
+<text x="330.0" y="482" font-size="11" fill="#8b949e">190 + 90, конкурент 255; мин. субсидия 11 423 тг/т</text>
+<rect x="870" y="442" width="260" height="14" fill="#21262d"/>
+<rect x="870" y="442" width="65.0" height="14" fill="#58a6ff"/>
+<text x="870" y="470" font-size="11" fill="#c9d1d9">25 % (500 тыс. из 2 000 тыс.)</text>
+<text x="40" y="502" font-size="13" fill="#c9d1d9">Читать: синее и зелёное: цена у элеватора и перевозка до покупателя; жёлтая черта: цена конкурента у покупателя; красное: на сколько РК дороже (минимальная ставка субсидии).</text>
+<text x="40" y="524" font-size="13" fill="#c9d1d9">Справа красная полоса: рост ограничен пропускной способностью или спросом, субсидия там оплачивает уже идущие тонны. Граничные очереди (Алтынколь) в предел не входят.</text>
+</svg>

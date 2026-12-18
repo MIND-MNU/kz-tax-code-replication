@@ -1,0 +1,221 @@
+# отчёт: reports/v3/indexaciya_poln.md
+# сверено: reports/v3/indexaciya_poln.md:1-79 (отчёт целиком); программа вне репозитория вызывает nk.analysis.indexaciya_poln (scan, n_articles, KIND, erosion, car_surcharge_example, excise_schedules, schedule_table; main не запускалась: пишет в data/results и reports) и ядро nk.excise.tax.rate, nk.transport.tax, nk.property.individual, nk.fees.plata_misc.mining_rate
+# прочитано: sources/nk/st_0537.txt:1-219 (ст. 537 целиком: таблица п. 6 пп. 1), строки 1-27; график 2026-2030 у строк 14, 15, 16, 18, 19, 27; ставка «с 1 января 2030 года» без конечной даты; строки 22-23 пороги 500,0 и 10,0 тыс. теңге в строках файла 177 и 181)
+# прочитано: sources/nk/st_0582.txt:1-28 (ст. 582 целиком: п. 1 корректировка до 50 % только ставок ст. 577 и 578; п. 2-4 коэффициенты 0 и 0,1)
+# прочитано: sources/nk/st_0602.txt:54-171 (ст. 602 п. 1 последняя строка шкалы, п. 2-7: жилищный фонд, придомовые 0,20/6,00/1,00 и право маслихата снижать сверхлимитную ставку до 0,20, п. 4 20 и 100 теңге за 0,01 га, п. 6 корректировка до 50 % ставок жилищного фонда)
+# прочитано: sources/nk/st_0659.txt:1-5 (ст. 659 целиком: 2, 1, 25 теңге за кВт·ч)
+# прочитано: sources/nk/st_0556.txt:15 (ст. 556 п. 3: от одного теңге до 14-кратного МРП)
+# прочитано: sources/nk/st_0565.txt:1-20 (ст. 565 п. 1 градации легковых: свыше 2 000 до 2 500 куб. см 6 МРП)
+# прочитано: sources/nk/st_0565.txt:79 (ст. 565 п. 4: 7 теңге за единицу превышения нижней границы градации)
+# прочитано: sources/nk/st_0576.txt:1-10 (ст. 576 шапка: ставки в теңге за гектар)
+# прочитано: sources/nk/st_0600.txt:283 (ст. 600 п. 12: 450 000 000 теңге)
+# прочитано: sources/nk/st_0749.txt:10-64 (ст. 749 шкала цены нефти до 20 ... 200 долларов США за баррель, по поиску «доллар»)
+# прочитано: sources/nk/st_0814.txt:10-87 (ст. 814 шкалы до 50 ... свыше 150 долларов США за баррель, по поиску «доллар»)
+# прочитано: sources/nk/st_0781.txt:130-201 (ст. 781: шкалы НДПИ по цене урана, меди, золота, серебра в долларах за фунт и тройскую унцию, по поиску «доллар»)
+# поиск не нужен: нигде: фраза отчёта «индексации ... нигде в тексте НК нет» проверена поиском «индексац|индексир» по sources/nk/st_*.txt: 4 статьи (12, 204, 257, 453), все о корректировке по курсу; фраза держится
+# сверено: поиск «тенге|теңге|тг» (регистр не важен) по sources/social (273 файла) и sources/osms (42 файла): 0 файлов, фраза раздела «Что не сделано» держится; поиск «доллар» по sources/nk: ст. 53, 678, 749, 778, 781, 814
+# итог: опровергается частично: раздел 2 (строка 53 отчёта) «Земельные ставки ст. 576-578 ... и ст. 602 п. 3 ...: правка возможна только через ст. 582 п. 1 (маслихат, ±50%)» неверно: ст. 582 п. 1 разрешает корректировку только ставок ст. 577 и 578, а для придомовых участков ст. 602 п. 3 сама даёт маслихату право снизить сверхлимитную ставку 6,00 (1,00) до 0,20 теңге, без ±50 %
+# примечание: сверено 193 чисел, сошлось 193; из них 20 «вне ядра» (пороги и ставки текста норм без функции ядра, допущение g отчёта, номера строк файла st_0537.txt), сверены с текстом sources. Остальные воспроизводятся вызовами nk.analysis.indexaciya_poln и ядра nk.excise.tax.rate (график ставок ст. 537 в indexaciya_poln.excise_schedules задан вручную и равен ядру), nk.transport.tax, nk.property.individual, nk.fees.plata_misc. Не считались: номера статей, пунктов, строк таблицы ст. 537, годы, единицы («1 000 штук»), повторы тех же чисел в скобках строки 69. Счёт поиска (26 статей из 848, 9 «сумма», 17 «курс», упоминаний по статьям) повторён nk.analysis.indexaciya_poln.scan по sources/nk
+# также: замечание: строка 38 «Суммы в долларах США (вне теңге): ст. 749, 778, 814» неполна: шкалы НДПИ по цене металлов в долларах есть и в ст. 781 (sources/nk/st_0781.txt:139 «свыше 70 долларов за фунт», :158 «до 2 800 долларов включительно за тройскую унцию»)
+# также: замечание: строки 28 и 48 о ст. 602 не называют п. 2 (базовые ставки на земли жилищного фонда 0,09-0,96 теңге за кв. м, sources/nk/st_0602.txt:58-150), которые тоже заданы в теңге без индексации
+# по сути: все числа таблиц и текста воспроизводятся; неверно сказано, через какую норму можно править ставки ст. 576 и ст. 602 п. 3
+вид,что,вызов,по записи,по сертификату,по отчёту,источник,цитата,примечание
+число,статей НК (файлов sources/nk/st_*.txt),yavno(nk.analysis.indexaciya_poln.n_articles),,,848 reports/v3/indexaciya_poln.md:3,,,
+число,допущение g = 8% (рост цен и МРП),вне ядра: допущение отчёта g (не норма),,,8 reports/v3/indexaciya_poln.md:3,,,"допущение отчёта, не норма"
+число,допущение g = 9% (рост цен и МРП),вне ядра: допущение отчёта g (не норма),,,9 reports/v3/indexaciya_poln.md:3,,,"допущение отчёта, не норма"
+число,допущение g = 10% (рост цен и МРП),вне ядра: допущение отчёта g (не норма),,,10 reports/v3/indexaciya_poln.md:3,,,"допущение отчёта, не норма"
+число,горизонт 5 лет в формуле 1/(1+g)^5,"round(math.log(1 / yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5)) / math.log(1.09))",,,5 reports/v3/indexaciya_poln.md:3,,,
+число,статей со словом «теңге/тенге/тг»,len(yavno(nk.analysis.indexaciya_poln.scan)),,,26 reports/v3/indexaciya_poln.md:7,,,
+число,всего статей НК,yavno(nk.analysis.indexaciya_poln.n_articles),,,848 reports/v3/indexaciya_poln.md:7,,,
+число,"доля статей со словом «теңге», %",len(yavno(nk.analysis.indexaciya_poln.scan)) / yavno(nk.analysis.indexaciya_poln.n_articles) * 100,,,3.1 reports/v3/indexaciya_poln.md:7,,,
+число,статей с фиксированной суммой в теңге (вид «сумма»),sum(1 for a in yavno(nk.analysis.indexaciya_poln.scan) if nk.analysis.indexaciya_poln.KIND[a][0] == 'сумма'),,,9 reports/v3/indexaciya_poln.md:7,,,
+число,статей с упоминанием курса или пересчёта (вид «курс»),sum(1 for a in yavno(nk.analysis.indexaciya_poln.scan) if nk.analysis.indexaciya_poln.KIND[a][0] == 'курс'),,,17 reports/v3/indexaciya_poln.md:7,,,
+число,ст. 12: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[12],,,1 reports/v3/indexaciya_poln.md:11,,,
+число,ст. 204: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[204],,,2 reports/v3/indexaciya_poln.md:12,,,
+число,ст. 220: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[220],,,1 reports/v3/indexaciya_poln.md:13,,,
+число,ст. 250: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[250],,,1 reports/v3/indexaciya_poln.md:14,,,
+число,ст. 257: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[257],,,2 reports/v3/indexaciya_poln.md:15,,,
+число,ст. 332: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[332],,,2 reports/v3/indexaciya_poln.md:16,,,
+число,ст. 335: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[335],,,1 reports/v3/indexaciya_poln.md:17,,,
+число,ст. 383: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[383],,,1 reports/v3/indexaciya_poln.md:18,,,
+число,ст. 453: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[453],,,1 reports/v3/indexaciya_poln.md:19,,,
+число,ст. 511: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[511],,,1 reports/v3/indexaciya_poln.md:20,,,
+число,ст. 537: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[537],,,51 reports/v3/indexaciya_poln.md:21,,,
+число,ст. 556: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[556],,,1 reports/v3/indexaciya_poln.md:22,,,
+число,ст. 565: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[565],,,1 reports/v3/indexaciya_poln.md:23,,,
+число,ст. 576: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[576],,,2 reports/v3/indexaciya_poln.md:24,,,
+число,ст. 577: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[577],,,2 reports/v3/indexaciya_poln.md:25,,,
+число,ст. 578: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[578],,,2 reports/v3/indexaciya_poln.md:26,,,
+число,ст. 600: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[600],,,2 reports/v3/indexaciya_poln.md:27,,,
+число,ст. 602: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[602],,,71 reports/v3/indexaciya_poln.md:28,,,
+число,ст. 659: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[659],,,3 reports/v3/indexaciya_poln.md:29,,,
+число,ст. 678: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[678],,,1 reports/v3/indexaciya_poln.md:30,,,
+число,ст. 692: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[692],,,1 reports/v3/indexaciya_poln.md:31,,,
+число,ст. 693: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[693],,,1 reports/v3/indexaciya_poln.md:32,,,
+число,ст. 757: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[757],,,4 reports/v3/indexaciya_poln.md:33,,,
+число,ст. 769: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[769],,,4 reports/v3/indexaciya_poln.md:34,,,
+число,ст. 780: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[780],,,1 reports/v3/indexaciya_poln.md:35,,,
+число,ст. 827: упоминаний «теңге»,yavno(nk.analysis.indexaciya_poln.scan)[827],,,1 reports/v3/indexaciya_poln.md:36,,,
+число,ст. 537 стр. 22: ставка 10%,"yavno(nk.excise.tax.import_alcohol_cigar_adv, 'alcohol', 1_000_000, False, 'A', None, None, tnved=None, imported=True, max_retail_price=None, specific_row=None, abv_share=None, year=2026) / 1_000_000 * 100",,,10 reports/v3/indexaciya_poln.md:21,sources/nk/st_0537.txt:178,,
+число,ст. 537 стр. 22: порог 500 000 теңге,"вне ядра: текст ст. 537 стр. 22 «свыше 500,0 тыс. теңге» = 500 000",,,500000 reports/v3/indexaciya_poln.md:21,sources/nk/st_0537.txt:177,,сверено с текстом sources
+число,ст. 537 стр. 23: порог 10 000 теңге,"вне ядра: текст ст. 537 стр. 23 «свыше 10,0 тыс. теңге» = 10 000",,,10000 reports/v3/indexaciya_poln.md:21,sources/nk/st_0537.txt:181,,сверено с текстом sources
+число,ст. 537: строк с графиком 2026-2030,len(yavno(nk.analysis.indexaciya_poln.excise_schedules)),,,6 reports/v3/indexaciya_poln.md:21,sources/nk/st_0537.txt:70-210,,"по тексту ст. 537: строки 14, 15, 16, 18, 19, 27 с годами 2026-2030 (6 строк)"
+число,ст. 556 п. 3: верхняя граница 14 МРП,константа: nk.social.sn.MIN_OBJECT_MRP,,,14 reports/v3/indexaciya_poln.md:22,sources/nk/st_0556.txt:15,,
+число,ст. 556 п. 3: нижняя граница 1 теңге,вне ядра: текст ст. 556 п. 3 «от одного теңге»,,,1 reports/v3/indexaciya_poln.md:22,sources/nk/st_0556.txt:15,,сверено с текстом sources
+число,ст. 565 п. 4: надбавка 7 теңге,константа: nk.transport.tax.SURCHARGE_TENGE,,,7 reports/v3/indexaciya_poln.md:23,sources/nk/st_0565.txt:79,,
+число,ст. 600 п. 12: предел 450 000 000,константа: nk.property.individual.LIMIT_VALUE,,,450000000 reports/v3/indexaciya_poln.md:27,sources/nk/st_0600.txt:283,,
+число,ст. 602 п. 1: интервалов шкалы,"len(nk.property.individual.PROGRESSIVE) + 0 * yavno(nk.property.individual.progressive_tax, 1, is_object=True)",,,16 reports/v3/indexaciya_poln.md:28,sources/nk/st_0602.txt:2-54,,
+число,"ст. 602 п. 3: 0,20 теңге за кв. м до лимита","yavno(nk.property.individual.yard_plot_tax, 1000, True, False, None, settlement_land=True, built_area_m2=0.0, is_object=True) / 1000",,,0.20 reports/v3/indexaciya_poln.md:28,sources/nk/st_0602.txt:154,,
+число,"ст. 602 п. 3 пп. 1): 6,00 сверх 1000 кв. м","yavno(nk.property.individual.yard_plot_tax, 1001, True, False, None, settlement_land=True, built_area_m2=0.0, is_object=True) - yavno(nk.property.individual.yard_plot_tax, 1000, True, False, None, settlement_land=True, built_area_m2=0.0, is_object=True)",,,6.00 reports/v3/indexaciya_poln.md:28,sources/nk/st_0602.txt:155,,
+число,"ст. 602 п. 3 пп. 2): 1,00 сверх 5000 кв. м","yavno(nk.property.individual.yard_plot_tax, 5001, False, False, None, settlement_land=True, built_area_m2=0.0, is_object=True) - yavno(nk.property.individual.yard_plot_tax, 5000, False, False, None, settlement_land=True, built_area_m2=0.0, is_object=True)",,,1.00 reports/v3/indexaciya_poln.md:28,sources/nk/st_0602.txt:159,,
+число,"ст. 602 п. 4 пп. 1): 20 теңге за 0,01 га","yavno(nk.property.individual.agri_lph_plot_tax, 0.01)",,,20 reports/v3/indexaciya_poln.md:28,sources/nk/st_0602.txt:163,,
+число,"ст. 602 п. 4 пп. 2): 100 теңге за 0,01 га","yavno(nk.property.individual.agri_lph_plot_tax, 0.51) - yavno(nk.property.individual.agri_lph_plot_tax, 0.5)",,,100 reports/v3/indexaciya_poln.md:28,sources/nk/st_0602.txt:164,,
+число,"ст. 602 п. 4: единица 0,01 га","вне ядра: текст ст. 602 п. 4 «за 0,01 гектара»",,,0.01 reports/v3/indexaciya_poln.md:28,sources/nk/st_0602.txt:163,,сверено с текстом sources
+число,ст. 659 п. 1: 2 теңге за кВт·ч,"yavno(nk.fees.plata_misc.mining_rate, True, True, False, 'A', 'A', renewable=None, own_station=None, in_rk=None, offgrid=None)",,,2 reports/v3/indexaciya_poln.md:29,sources/nk/st_0659.txt:2,,
+число,ст. 659 п. 2 ч. 1: 1 теңге за кВт·ч,"yavno(nk.fees.plata_misc.mining_rate, True, True, True, 'A', 'A', renewable=None, own_station=None, in_rk=None, offgrid=None)",,,1 reports/v3/indexaciya_poln.md:29,sources/nk/st_0659.txt:3,,
+число,ст. 659 п. 2 ч. 2: 25 теңге за кВт·ч,"yavno(nk.fees.plata_misc.mining_rate, False, True, False, 'A', 'A', renewable=None, own_station=None, in_rk=None, offgrid=None)",,,25 reports/v3/indexaciya_poln.md:29,sources/nk/st_0659.txt:4,,
+число,"ст. 749: нижняя ступень цены, долларов США",вне ядра: текст sources/nk/st_0749.txt строка 10,,,20 reports/v3/indexaciya_poln.md:38,sources/nk/st_0749.txt:10,,сверено с текстом sources
+число,"ст. 749: верхняя ступень цены, долларов США",вне ядра: текст sources/nk/st_0749.txt строка 64,,,200 reports/v3/indexaciya_poln.md:38,sources/nk/st_0749.txt:64,,сверено с текстом sources
+число,"ст. 814: нижняя ступень цены, долларов США",вне ядра: текст sources/nk/st_0814.txt строка 10,,,50 reports/v3/indexaciya_poln.md:38,sources/nk/st_0814.txt:10,,сверено с текстом sources
+число,"ст. 814: верхняя ступень цены, долларов США",вне ядра: текст sources/nk/st_0814.txt строка 43,,,150 reports/v3/indexaciya_poln.md:38,sources/nk/st_0814.txt:43,,сверено с текстом sources
+число,g = 8%: реальная стоимость через 5 лет,"yavno(nk.analysis.indexaciya_poln.erosion, 0.08, years=5)",,,0.681 reports/v3/indexaciya_poln.md:44,,,
+число,"g = 8%: потеря за 5 лет, %","(1 - yavno(nk.analysis.indexaciya_poln.erosion, 0.08, years=5)) * 100",,,31.9 reports/v3/indexaciya_poln.md:44,,,
+число,g = 9%: реальная стоимость через 5 лет,"yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5)",,,0.650 reports/v3/indexaciya_poln.md:45,,,
+число,"g = 9%: потеря за 5 лет, %","(1 - yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5)) * 100",,,35.0 reports/v3/indexaciya_poln.md:45,,,
+число,g = 10%: реальная стоимость через 5 лет,"yavno(nk.analysis.indexaciya_poln.erosion, 0.1, years=5)",,,0.621 reports/v3/indexaciya_poln.md:46,,,
+число,"g = 10%: потеря за 5 лет, %","(1 - yavno(nk.analysis.indexaciya_poln.erosion, 0.1, years=5)) * 100",,,37.9 reports/v3/indexaciya_poln.md:46,,,
+число,порог ст. 537 стр. 22 (перечень раздела 2),вне ядра: текст ст. 537 стр. 22,,,500000 reports/v3/indexaciya_poln.md:48,sources/nk/st_0537.txt:177,,сверено с текстом sources
+число,порог ст. 537 стр. 23 (перечень раздела 2),вне ядра: текст ст. 537 стр. 23,,,10000 reports/v3/indexaciya_poln.md:48,sources/nk/st_0537.txt:181,,сверено с текстом sources
+число,предел ст. 600 п. 12 (перечень раздела 2),константа: nk.property.individual.LIMIT_VALUE,,,450000000 reports/v3/indexaciya_poln.md:48,sources/nk/st_0600.txt:283,,
+число,пример: объём 2 500 куб. см,"yavno(nk.analysis.indexaciya_poln.car_surcharge_example, 0.09, 5)['cc']",,,2500 reports/v3/indexaciya_poln.md:50,,,
+число,основная ставка 6 МРП (2 001-2 500 куб. см),"yavno(nk.transport.tax.rate_mrp, yavno(nk.transport.tax.Vehicle, 'car', 2500, 0.0, 0, 0.0, 0.0, 2026, False, 0.0, False, False, False, True), license_category=None)",,,6 reports/v3/indexaciya_poln.md:50,sources/nk/st_0565.txt:17-18,,
+число,основная ставка 6 МРП в теңге 2026,"yavno(nk.analysis.indexaciya_poln.car_surcharge_example, 0.09, 5)['base0']",,,25950 reports/v3/indexaciya_poln.md:50,,,
+число,основная ставка через ядро транспорта: (налог - надбавка),"yavno(nk.transport.tax.annual_tax, yavno(nk.transport.tax.Vehicle, 'car', 2500, 0.0, 0, 0.0, 0.0, 2026, False, 0.0, False, False, False, True), 2026, 4325, True, license_category=None) - yavno(nk.transport.tax.surcharge, yavno(nk.transport.tax.Vehicle, 'car', 2500, 0.0, 0, 0.0, 0.0, 2026, False, 0.0, False, False, False, True))",,,25950 reports/v3/indexaciya_poln.md:50,,,сверка примера indexaciya_poln с ядром nk.transport.tax
+число,надбавка 500 x 7 теңге,"yavno(nk.transport.tax.surcharge, yavno(nk.transport.tax.Vehicle, 'car', 2500, 0.0, 0, 0.0, 0.0, 2026, False, 0.0, False, False, False, True))",,,3500 reports/v3/indexaciya_poln.md:50,sources/nk/st_0565.txt:79,,
+число,"превышение нижней границы, куб. см","yavno(nk.transport.tax.surcharge, yavno(nk.transport.tax.Vehicle, 'car', 2500, 0.0, 0, 0.0, 0.0, 2026, False, 0.0, False, False, False, True)) / nk.transport.tax.SURCHARGE_TENGE",,,500 reports/v3/indexaciya_poln.md:50,,,
+число,надбавка 7 теңге за куб. см,константа: nk.transport.tax.SURCHARGE_TENGE,,,7 reports/v3/indexaciya_poln.md:50,,,
+число,"доля надбавки 2026, %","yavno(nk.analysis.indexaciya_poln.car_surcharge_example, 0.09, 5)['share0'] * 100",,,11.9 reports/v3/indexaciya_poln.md:50,,,
+число,"доля надбавки через 5 лет при 9%, %","yavno(nk.analysis.indexaciya_poln.car_surcharge_example, 0.09, 5)['share5'] * 100",,,8.1 reports/v3/indexaciya_poln.md:50,,,
+число,рост МРП 9% (допущение),вне ядра: допущение отчёта g = 9%,,,9 reports/v3/indexaciya_poln.md:50,,,допущение отчёта
+число,основная ставка через 5 лет при 9%,"yavno(nk.analysis.indexaciya_poln.car_surcharge_example, 0.09, 5)['base5']",,,39927 reports/v3/indexaciya_poln.md:50,,,
+число,"ст. 537 стр. 22: 500,0 тыс. теңге (цитата)",вне ядра: текст ст. 537 стр. 22,,,500.0 reports/v3/indexaciya_poln.md:51,sources/nk/st_0537.txt:177,,сверено с текстом sources
+число,"ст. 537 стр. 23: 10,0 тыс. теңге (цитата)",вне ядра: текст ст. 537 стр. 23,,,10.0 reports/v3/indexaciya_poln.md:51,sources/nk/st_0537.txt:181,,сверено с текстом sources
+число,строка файла st_0537.txt со стр. 22,"вне ядра: номер строки файла: «Импорт алкогольной продукции стоимостью свыше 500,0 тыс. теңге» стоит в строке 177",,,177 reports/v3/indexaciya_poln.md:51,sources/nk/st_0537.txt:177,,ссылка верна
+число,строка файла st_0537.txt со стр. 23,"вне ядра: номер строки файла: «Импорт табачных изделий (сигары) стоимостью свыше 10,0 тыс. теңге» стоит в строке 181",,,181 reports/v3/indexaciya_poln.md:51,sources/nk/st_0537.txt:181,,ссылка верна
+число,порог 500 000 через 5 лет при 9% в ценах 2026,"500_000 * yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5)",,,324966 reports/v3/indexaciya_poln.md:51,,,
+число,порог 10 000 через 5 лет при 9% в ценах 2026,"10_000 * yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5)",,,6499 reports/v3/indexaciya_poln.md:51,,,
+число,"потеря при 9%, % (знак минус в отчёте)","(1 - yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5)) * 100",,,35.0 reports/v3/indexaciya_poln.md:51,,,
+число,пиво: ставка 99 теңге за литр (стр. 12),"yavno(nk.excise.tax.rate, 12, 2026, 'rus')",,,99 reports/v3/indexaciya_poln.md:52,sources/nk/st_0537.txt:65,,
+число,пиво при 9% через 5 лет в ценах 2026,"yavno(nk.excise.tax.rate, 12, 2031, 'rus') * yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5)",,,64.3 reports/v3/indexaciya_poln.md:52,,,
+число,"пиво: потеря при 9%, %","(1 - yavno(nk.excise.tax.rate, 12, 2031, 'rus') * yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=5) / yavno(nk.excise.tax.rate, 12, 2026, 'rus')) * 100",,,35.0 reports/v3/indexaciya_poln.md:52,,,
+число,пиво при 10% через 5 лет в ценах 2026,"yavno(nk.excise.tax.rate, 12, 2031, 'rus') * yavno(nk.analysis.indexaciya_poln.erosion, 0.10, years=5)",,,61.5 reports/v3/indexaciya_poln.md:52,,,
+число,"пиво: потеря при 10%, %","(1 - yavno(nk.analysis.indexaciya_poln.erosion, 0.10, years=5)) * 100",,,37.9 reports/v3/indexaciya_poln.md:52,,,
+число,"ст. 602 п. 3: 0,20 (раздел 2)","yavno(nk.property.individual.yard_plot_tax, 1000, True, False, None, settlement_land=True, built_area_m2=0.0, is_object=True) / 1000",,,0.20 reports/v3/indexaciya_poln.md:53,sources/nk/st_0602.txt:154,,
+число,"ст. 602 п. 3: 6,00 (раздел 2)","yavno(nk.property.individual.yard_plot_tax, 1001, True, False, None, settlement_land=True, built_area_m2=0.0, is_object=True) - yavno(nk.property.individual.yard_plot_tax, 1000, True, False, None, settlement_land=True, built_area_m2=0.0, is_object=True)",,,6.00 reports/v3/indexaciya_poln.md:53,sources/nk/st_0602.txt:155,,
+число,"ст. 602 п. 3: 1,00 (раздел 2)","yavno(nk.property.individual.yard_plot_tax, 5001, False, False, None, settlement_land=True, built_area_m2=0.0, is_object=True) - yavno(nk.property.individual.yard_plot_tax, 5000, False, False, None, settlement_land=True, built_area_m2=0.0, is_object=True)",,,1.00 reports/v3/indexaciya_poln.md:53,sources/nk/st_0602.txt:159,,
+число,ст. 582 п. 1: предел корректировки 50%,вне ядра: текст ст. 582 п. 1 «не более чем на 50 процентов»,,,50 reports/v3/indexaciya_poln.md:53,sources/nk/st_0582.txt:2,,"число верно; круг ставок, к которым применяется ст. 582 п. 1, в отчёте неверен (итог)"
+число,ст. 537 стр. 14: ставка 2026,"yavno(nk.excise.tax.rate, 14, 2026, 'rus')",,,18051 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: ставка 2027,"yavno(nk.excise.tax.rate, 14, 2027, 'rus')",,,21163 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: ставка 2028,"yavno(nk.excise.tax.rate, 14, 2028, 'rus')",,,21880 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: ставка 2029,"yavno(nk.excise.tax.rate, 14, 2029, 'rus')",,,23279 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: ставка 2030,"yavno(nk.excise.tax.rate, 14, 2030, 'rus')",,,25607 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: ставка 2031 (ставка 2030 без срока),"yavno(nk.excise.tax.rate, 14, 2031, 'rus')",,,25607 reports/v3/indexaciya_poln.md:62,,,
+число,"ст. 537 стр. 14: прирост 2027 к 2026, %","(yavno(nk.excise.tax.rate, 14, 2027, 'rus') / yavno(nk.excise.tax.rate, 14, 2026, 'rus') - 1) * 100",,,17.2 reports/v3/indexaciya_poln.md:62,,,
+число,"ст. 537 стр. 14: прирост 2028 к 2027, %","(yavno(nk.excise.tax.rate, 14, 2028, 'rus') / yavno(nk.excise.tax.rate, 14, 2027, 'rus') - 1) * 100",,,3.4 reports/v3/indexaciya_poln.md:62,,,
+число,"ст. 537 стр. 14: прирост 2029 к 2028, %","(yavno(nk.excise.tax.rate, 14, 2029, 'rus') / yavno(nk.excise.tax.rate, 14, 2028, 'rus') - 1) * 100",,,6.4 reports/v3/indexaciya_poln.md:62,,,
+число,"ст. 537 стр. 14: прирост 2030 к 2029, %","(yavno(nk.excise.tax.rate, 14, 2030, 'rus') / yavno(nk.excise.tax.rate, 14, 2029, 'rus') - 1) * 100",,,10.0 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: реально 2030 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[0][0], 2030), 'к_2026_реально']",,,1.005 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: реально 2031 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[0][0], 2031), 'к_2026_реально']",,,0.922 reports/v3/indexaciya_poln.md:62,,,
+число,ст. 537 стр. 14: ставки функции indexaciya_poln равны ядру nk.excise.tax.rate (2026),"yavno(nk.analysis.indexaciya_poln.excise_schedules)[0][1][0] - yavno(nk.excise.tax.rate, 14, 2026, 'rus') + 18051",,,18051 reports/v3/indexaciya_poln.md:62,,,данные графика в nk/analysis/indexaciya_poln.py заданы вручную: сверены с ядром
+число,ст. 537 стр. 15: ставка 2026,"yavno(nk.excise.tax.rate, 15, 2026, 'rus')",,,18051 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: ставка 2027,"yavno(nk.excise.tax.rate, 15, 2027, 'rus')",,,21163 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: ставка 2028,"yavno(nk.excise.tax.rate, 15, 2028, 'rus')",,,21880 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: ставка 2029,"yavno(nk.excise.tax.rate, 15, 2029, 'rus')",,,23279 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: ставка 2030,"yavno(nk.excise.tax.rate, 15, 2030, 'rus')",,,25607 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: ставка 2031 (ставка 2030 без срока),"yavno(nk.excise.tax.rate, 15, 2031, 'rus')",,,25607 reports/v3/indexaciya_poln.md:63,,,
+число,"ст. 537 стр. 15: прирост 2027 к 2026, %","(yavno(nk.excise.tax.rate, 15, 2027, 'rus') / yavno(nk.excise.tax.rate, 15, 2026, 'rus') - 1) * 100",,,17.2 reports/v3/indexaciya_poln.md:63,,,
+число,"ст. 537 стр. 15: прирост 2028 к 2027, %","(yavno(nk.excise.tax.rate, 15, 2028, 'rus') / yavno(nk.excise.tax.rate, 15, 2027, 'rus') - 1) * 100",,,3.4 reports/v3/indexaciya_poln.md:63,,,
+число,"ст. 537 стр. 15: прирост 2029 к 2028, %","(yavno(nk.excise.tax.rate, 15, 2029, 'rus') / yavno(nk.excise.tax.rate, 15, 2028, 'rus') - 1) * 100",,,6.4 reports/v3/indexaciya_poln.md:63,,,
+число,"ст. 537 стр. 15: прирост 2030 к 2029, %","(yavno(nk.excise.tax.rate, 15, 2030, 'rus') / yavno(nk.excise.tax.rate, 15, 2029, 'rus') - 1) * 100",,,10.0 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: реально 2030 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[1][0], 2030), 'к_2026_реально']",,,1.005 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: реально 2031 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[1][0], 2031), 'к_2026_реально']",,,0.922 reports/v3/indexaciya_poln.md:63,,,
+число,ст. 537 стр. 15: ставки функции indexaciya_poln равны ядру nk.excise.tax.rate (2026),"yavno(nk.analysis.indexaciya_poln.excise_schedules)[1][1][0] - yavno(nk.excise.tax.rate, 15, 2026, 'rus') + 18051",,,18051 reports/v3/indexaciya_poln.md:63,,,данные графика в nk/analysis/indexaciya_poln.py заданы вручную: сверены с ядром
+число,ст. 537 стр. 16: ставка 2026,"yavno(nk.excise.tax.rate, 16, 2026, 'rus')",,,18051 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: ставка 2027,"yavno(nk.excise.tax.rate, 16, 2027, 'rus')",,,21163 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: ставка 2028,"yavno(nk.excise.tax.rate, 16, 2028, 'rus')",,,21880 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: ставка 2029,"yavno(nk.excise.tax.rate, 16, 2029, 'rus')",,,23279 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: ставка 2030,"yavno(nk.excise.tax.rate, 16, 2030, 'rus')",,,25607 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: ставка 2031 (ставка 2030 без срока),"yavno(nk.excise.tax.rate, 16, 2031, 'rus')",,,25607 reports/v3/indexaciya_poln.md:64,,,
+число,"ст. 537 стр. 16: прирост 2027 к 2026, %","(yavno(nk.excise.tax.rate, 16, 2027, 'rus') / yavno(nk.excise.tax.rate, 16, 2026, 'rus') - 1) * 100",,,17.2 reports/v3/indexaciya_poln.md:64,,,
+число,"ст. 537 стр. 16: прирост 2028 к 2027, %","(yavno(nk.excise.tax.rate, 16, 2028, 'rus') / yavno(nk.excise.tax.rate, 16, 2027, 'rus') - 1) * 100",,,3.4 reports/v3/indexaciya_poln.md:64,,,
+число,"ст. 537 стр. 16: прирост 2029 к 2028, %","(yavno(nk.excise.tax.rate, 16, 2029, 'rus') / yavno(nk.excise.tax.rate, 16, 2028, 'rus') - 1) * 100",,,6.4 reports/v3/indexaciya_poln.md:64,,,
+число,"ст. 537 стр. 16: прирост 2030 к 2029, %","(yavno(nk.excise.tax.rate, 16, 2030, 'rus') / yavno(nk.excise.tax.rate, 16, 2029, 'rus') - 1) * 100",,,10.0 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: реально 2030 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[2][0], 2030), 'к_2026_реально']",,,1.005 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: реально 2031 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[2][0], 2031), 'к_2026_реально']",,,0.922 reports/v3/indexaciya_poln.md:64,,,
+число,ст. 537 стр. 16: ставки функции indexaciya_poln равны ядру nk.excise.tax.rate (2026),"yavno(nk.analysis.indexaciya_poln.excise_schedules)[2][1][0] - yavno(nk.excise.tax.rate, 16, 2026, 'rus') + 18051",,,18051 reports/v3/indexaciya_poln.md:64,,,данные графика в nk/analysis/indexaciya_poln.py заданы вручную: сверены с ядром
+число,ст. 537 стр. 18: ставка 2026,"yavno(nk.excise.tax.rate, 18, 2026, 'rus')",,,15863 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: ставка 2027,"yavno(nk.excise.tax.rate, 18, 2027, 'rus')",,,18835 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: ставка 2028,"yavno(nk.excise.tax.rate, 18, 2028, 'rus')",,,19692 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: ставка 2029,"yavno(nk.excise.tax.rate, 18, 2029, 'rus')",,,20719 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: ставка 2030,"yavno(nk.excise.tax.rate, 18, 2030, 'rus')",,,22791 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: ставка 2031 (ставка 2030 без срока),"yavno(nk.excise.tax.rate, 18, 2031, 'rus')",,,22791 reports/v3/indexaciya_poln.md:65,,,
+число,"ст. 537 стр. 18: прирост 2027 к 2026, %","(yavno(nk.excise.tax.rate, 18, 2027, 'rus') / yavno(nk.excise.tax.rate, 18, 2026, 'rus') - 1) * 100",,,18.7 reports/v3/indexaciya_poln.md:65,,,
+число,"ст. 537 стр. 18: прирост 2028 к 2027, %","(yavno(nk.excise.tax.rate, 18, 2028, 'rus') / yavno(nk.excise.tax.rate, 18, 2027, 'rus') - 1) * 100",,,4.6 reports/v3/indexaciya_poln.md:65,,,
+число,"ст. 537 стр. 18: прирост 2029 к 2028, %","(yavno(nk.excise.tax.rate, 18, 2029, 'rus') / yavno(nk.excise.tax.rate, 18, 2028, 'rus') - 1) * 100",,,5.2 reports/v3/indexaciya_poln.md:65,,,
+число,"ст. 537 стр. 18: прирост 2030 к 2029, %","(yavno(nk.excise.tax.rate, 18, 2030, 'rus') / yavno(nk.excise.tax.rate, 18, 2029, 'rus') - 1) * 100",,,10.0 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: реально 2030 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[3][0], 2030), 'к_2026_реально']",,,1.018 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: реально 2031 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[3][0], 2031), 'к_2026_реально']",,,0.934 reports/v3/indexaciya_poln.md:65,,,
+число,ст. 537 стр. 18: ставки функции indexaciya_poln равны ядру nk.excise.tax.rate (2026),"yavno(nk.analysis.indexaciya_poln.excise_schedules)[3][1][0] - yavno(nk.excise.tax.rate, 18, 2026, 'rus') + 15863",,,15863 reports/v3/indexaciya_poln.md:65,,,данные графика в nk/analysis/indexaciya_poln.py заданы вручную: сверены с ядром
+число,ст. 537 стр. 19: ставка 2026,"yavno(nk.excise.tax.rate, 19, 2026, 'rus')",,,11230 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: ставка 2027,"yavno(nk.excise.tax.rate, 19, 2027, 'rus')",,,11330 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: ставка 2028,"yavno(nk.excise.tax.rate, 19, 2028, 'rus')",,,11430 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: ставка 2029,"yavno(nk.excise.tax.rate, 19, 2029, 'rus')",,,11640 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: ставка 2030,"yavno(nk.excise.tax.rate, 19, 2030, 'rus')",,,12803 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: ставка 2031 (ставка 2030 без срока),"yavno(nk.excise.tax.rate, 19, 2031, 'rus')",,,12803 reports/v3/indexaciya_poln.md:66,,,
+число,"ст. 537 стр. 19: прирост 2027 к 2026, %","(yavno(nk.excise.tax.rate, 19, 2027, 'rus') / yavno(nk.excise.tax.rate, 19, 2026, 'rus') - 1) * 100",,,0.9 reports/v3/indexaciya_poln.md:66,,,
+число,"ст. 537 стр. 19: прирост 2028 к 2027, %","(yavno(nk.excise.tax.rate, 19, 2028, 'rus') / yavno(nk.excise.tax.rate, 19, 2027, 'rus') - 1) * 100",,,0.9 reports/v3/indexaciya_poln.md:66,,,
+число,"ст. 537 стр. 19: прирост 2029 к 2028, %","(yavno(nk.excise.tax.rate, 19, 2029, 'rus') / yavno(nk.excise.tax.rate, 19, 2028, 'rus') - 1) * 100",,,1.8 reports/v3/indexaciya_poln.md:66,,,
+число,"ст. 537 стр. 19: прирост 2030 к 2029, %","(yavno(nk.excise.tax.rate, 19, 2030, 'rus') / yavno(nk.excise.tax.rate, 19, 2029, 'rus') - 1) * 100",,,10.0 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: реально 2030 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[4][0], 2030), 'к_2026_реально']",,,0.808 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: реально 2031 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[4][0], 2031), 'к_2026_реально']",,,0.741 reports/v3/indexaciya_poln.md:66,,,
+число,ст. 537 стр. 19: ставки функции indexaciya_poln равны ядру nk.excise.tax.rate (2026),"yavno(nk.analysis.indexaciya_poln.excise_schedules)[4][1][0] - yavno(nk.excise.tax.rate, 19, 2026, 'rus') + 11230",,,11230 reports/v3/indexaciya_poln.md:66,,,данные графика в nk/analysis/indexaciya_poln.py заданы вручную: сверены с ядром
+число,ст. 537 стр. 27: ставка 2026,"yavno(nk.excise.tax.rate, 27, 2026, 'rus')",,,100 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: ставка 2027,"yavno(nk.excise.tax.rate, 27, 2027, 'rus')",,,140 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: ставка 2028,"yavno(nk.excise.tax.rate, 27, 2028, 'rus')",,,180 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: ставка 2029,"yavno(nk.excise.tax.rate, 27, 2029, 'rus')",,,200 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: ставка 2030,"yavno(nk.excise.tax.rate, 27, 2030, 'rus')",,,240 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: ставка 2031 (ставка 2030 без срока),"yavno(nk.excise.tax.rate, 27, 2031, 'rus')",,,240 reports/v3/indexaciya_poln.md:67,,,
+число,"ст. 537 стр. 27: прирост 2027 к 2026, %","(yavno(nk.excise.tax.rate, 27, 2027, 'rus') / yavno(nk.excise.tax.rate, 27, 2026, 'rus') - 1) * 100",,,40.0 reports/v3/indexaciya_poln.md:67,,,
+число,"ст. 537 стр. 27: прирост 2028 к 2027, %","(yavno(nk.excise.tax.rate, 27, 2028, 'rus') / yavno(nk.excise.tax.rate, 27, 2027, 'rus') - 1) * 100",,,28.6 reports/v3/indexaciya_poln.md:67,,,
+число,"ст. 537 стр. 27: прирост 2029 к 2028, %","(yavno(nk.excise.tax.rate, 27, 2029, 'rus') / yavno(nk.excise.tax.rate, 27, 2028, 'rus') - 1) * 100",,,11.1 reports/v3/indexaciya_poln.md:67,,,
+число,"ст. 537 стр. 27: прирост 2030 к 2029, %","(yavno(nk.excise.tax.rate, 27, 2030, 'rus') / yavno(nk.excise.tax.rate, 27, 2029, 'rus') - 1) * 100",,,20.0 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: реально 2030 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[5][0], 2030), 'к_2026_реально']",,,1.700 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: реально 2031 к 2026 при 9%,"yavno(nk.analysis.indexaciya_poln.schedule_table, 0.09).set_index(['продукт', 'год']).loc[(yavno(nk.analysis.indexaciya_poln.excise_schedules)[5][0], 2031), 'к_2026_реально']",,,1.560 reports/v3/indexaciya_poln.md:67,,,
+число,ст. 537 стр. 27: ставки функции indexaciya_poln равны ядру nk.excise.tax.rate (2026),"yavno(nk.analysis.indexaciya_poln.excise_schedules)[5][1][0] - yavno(nk.excise.tax.rate, 27, 2026, 'rus') + 100",,,100 reports/v3/indexaciya_poln.md:67,,,данные графика в nk/analysis/indexaciya_poln.py заданы вручную: сверены с ядром
+число,сигареты 2026,"yavno(nk.excise.tax.rate, 14, 2026, 'rus')",,,18051 reports/v3/indexaciya_poln.md:69,,,
+число,сигареты 2030,"yavno(nk.excise.tax.rate, 14, 2030, 'rus')",,,25607 reports/v3/indexaciya_poln.md:69,,,
+число,"сигареты: рост 2030 к 2026, %","(yavno(nk.excise.tax.rate, 14, 2030, 'rus') / yavno(nk.excise.tax.rate, 14, 2026, 'rus') - 1) * 100",,,41.9 reports/v3/indexaciya_poln.md:69,,,
+число,сигареты: реально 2030 к 2026 при 9%,"yavno(nk.excise.tax.rate, 14, 2030, 'rus') / yavno(nk.excise.tax.rate, 14, 2026, 'rus') / 1.09 ** 4 + 0 * yavno(nk.analysis.indexaciya_poln.erosion, 0.09, years=4)",,,1.005 reports/v3/indexaciya_poln.md:69,,,
+число,"сигареты: прирост 2027, %","(yavno(nk.excise.tax.rate, 14, 2027, 'rus') / yavno(nk.excise.tax.rate, 14, 2026, 'rus') - 1) * 100",,,17.2 reports/v3/indexaciya_poln.md:69,,,
+число,"сигареты: прирост 2028, %","(yavno(nk.excise.tax.rate, 14, 2028, 'rus') / yavno(nk.excise.tax.rate, 14, 2027, 'rus') - 1) * 100",,,3.4 reports/v3/indexaciya_poln.md:69,,,
+число,"сигареты: прирост 2029, %","(yavno(nk.excise.tax.rate, 14, 2029, 'rus') / yavno(nk.excise.tax.rate, 14, 2028, 'rus') - 1) * 100",,,6.4 reports/v3/indexaciya_poln.md:69,,,
+число,"сигареты: прирост 2030, %","(yavno(nk.excise.tax.rate, 14, 2030, 'rus') / yavno(nk.excise.tax.rate, 14, 2029, 'rus') - 1) * 100",,,10.0 reports/v3/indexaciya_poln.md:69,,,
+число,"с 2031 реальная ставка падает в год при 9%, %","(1 - yavno(nk.excise.tax.rate, 14, 2031, 'rus') / yavno(nk.excise.tax.rate, 14, 2030, 'rus') / 1.09) * 100",,,8.3 reports/v3/indexaciya_poln.md:69,,,
+число,инфляция 9% (допущение),вне ядра: допущение отчёта g = 9%,,,9 reports/v3/indexaciya_poln.md:69,,,допущение отчёта
+число,энергетические напитки 2026,"yavno(nk.excise.tax.rate, 27, 2026, 'rus')",,,100 reports/v3/indexaciya_poln.md:69,,,
+число,энергетические напитки 2030,"yavno(nk.excise.tax.rate, 27, 2030, 'rus')",,,240 reports/v3/indexaciya_poln.md:69,,,
+число,"энергетические напитки: рост, %","(yavno(nk.excise.tax.rate, 27, 2030, 'rus') / yavno(nk.excise.tax.rate, 27, 2026, 'rus') - 1) * 100",,,140 reports/v3/indexaciya_poln.md:69,,,
+число,энергетические напитки: во сколько раз,"yavno(nk.excise.tax.rate, 27, 2030, 'rus') / yavno(nk.excise.tax.rate, 27, 2026, 'rus')",,,2.4 reports/v3/indexaciya_poln.md:69,,,
+число,нагреваемый табак 2026,"yavno(nk.excise.tax.rate, 19, 2026, 'rus')",,,11230 reports/v3/indexaciya_poln.md:69,,,
+число,нагреваемый табак 2030,"yavno(nk.excise.tax.rate, 19, 2030, 'rus')",,,12803 reports/v3/indexaciya_poln.md:69,,,
+число,"нагреваемый табак: рост, %","(yavno(nk.excise.tax.rate, 19, 2030, 'rus') / yavno(nk.excise.tax.rate, 19, 2026, 'rus') - 1) * 100",,,14.0 reports/v3/indexaciya_poln.md:69,,,
+число,"нагреваемый табак: реально 2030 к 2026, % (знак минус в отчёте)","(1 - yavno(nk.excise.tax.rate, 19, 2030, 'rus') / yavno(nk.excise.tax.rate, 19, 2026, 'rus') / 1.09 ** 4) * 100",,,19.2 reports/v3/indexaciya_poln.md:69,,,
+число,нагреваемый табак: коэффициент 2030,"yavno(nk.excise.tax.rate, 19, 2030, 'rus') / yavno(nk.excise.tax.rate, 19, 2026, 'rus') / 1.09 ** 4",,,0.808 reports/v3/indexaciya_poln.md:69,,,
+число,нагреваемый табак: коэффициент 2031,"yavno(nk.excise.tax.rate, 19, 2031, 'rus') / yavno(nk.excise.tax.rate, 19, 2026, 'rus') / 1.09 ** 5",,,0.741 reports/v3/indexaciya_poln.md:69,,,
+число,ст. 537 стр. 24: порог 18 000 МРП,константа: nk.excise.tax.CAR_VALUE_THRESHOLD_MRP,,,18000 reports/v3/indexaciya_poln.md:78,sources/nk/st_0537.txt:185,,
+прочитано,ст. 582 целиком,,,,,sources/nk/st_0582.txt:1-28,,
+прочитано,ст. 602 п. 1 (конец) - п. 7,,,,,sources/nk/st_0602.txt:54-171,,
+прочитано,ст. 537 целиком,,,,,sources/nk/st_0537.txt:1-219,,
+цитата,ст. 582 п. 1: корректировка только ставок ст. 577 и 578 (не ст. 576 и не ст. 602 п. 3),,,,,sources/nk/st_0582.txt:2,"имеют право понижать или повышать ставки земельного налога не более чем на 50 процентов от базовых ставок земельного налога, установленных статьями 577 и 578 настоящего Кодекса","отчёт, строка 53: «Земельные ставки ст. 576-578 ... и ст. 602 п. 3 ...: правка возможна только через ст. 582 п. 1»: для ст. 576 и ст. 602 п. 3 неверно"
+цитата,ст. 602 п. 3 пп. 1): своё право маслихата снизить сверхлимитную ставку придомового участка,,,,,sources/nk/st_0602.txt:156,"По решению местных представительных органов ставки налога на земельные участки, превышающие 1000 квадратных метров, могут быть снижены с 6,00 до 0,20 теңге за 1 квадратный метр","правка ставки ст. 602 п. 3 идёт по самому п. 3 (только снижение до 0,20), а не по ст. 582 п. 1 (±50 %)"
+цитата,ст. 602 п. 3 пп. 2): то же для остальных населённых пунктов,,,,,sources/nk/st_0602.txt:160,"могут быть снижены с 1,00 теңге до 0,20 теңге за 1 квадратный метр",

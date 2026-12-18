@@ -1,0 +1,423 @@
+№,находка,реестр,исполнитель,файл сертификата,статус
+1,Н-1,docs/nahodki.md,1,lean/Certificates/nahodki/N_1.lean,готово
+2,Н-2,docs/nahodki.md,1,lean/Certificates/nahodki/N_2.lean,готово
+3,Н-3,docs/nahodki.md,1,lean/Certificates/nahodki/N_3.lean,готово
+4,Н-5,docs/nahodki.md,1,lean/Certificates/nahodki/N_5.lean,готово
+5,Н-6,docs/nahodki.md,1,lean/Certificates/nahodki/N_6.lean,готово
+6,Н-7,docs/nahodki.md,1,lean/Certificates/nahodki/N_7.lean,готово
+7,Н-8,docs/nahodki.md,1,lean/Certificates/nahodki/N_8.lean,готово
+8,Н-9,docs/nahodki.md,1,lean/Certificates/nahodki/N_9.lean,готово
+9,Н-10,docs/nahodki.md,1,lean/Certificates/nahodki/N_10.lean,готово
+10,Н-11,docs/nahodki.md,1,lean/Certificates/nahodki/N_11.lean,готово
+11,Н-12,docs/nahodki.md,1,lean/Certificates/nahodki/N_12.lean,готово
+12,Н-13,docs/nahodki.md,1,lean/Certificates/nahodki/N_13.lean,готово
+13,Н-14,docs/nahodki.md,1,lean/Certificates/nahodki/N_14.lean,готово
+14,Н-15,docs/nahodki.md,1,lean/Certificates/nahodki/N_15.lean,готово
+15,Н-16,docs/nahodki.md,1,lean/Certificates/nahodki/N_16.lean,готово
+16,Н-17,docs/nahodki.md,1,lean/Certificates/nahodki/N_17.lean,готово
+17,Н-18,docs/nahodki.md,1,lean/Certificates/nahodki/N_18.lean,готово
+18,Н-19,docs/nahodki.md,1,lean/Certificates/nahodki/N_19.lean,готово
+19,Н-20,docs/nahodki.md,1,lean/Certificates/nahodki/N_20.lean,готово
+20,Н-21,docs/nahodki.md,1,lean/Certificates/nahodki/N_21.lean,готово
+21,Н-22,docs/nahodki.md,1,lean/Certificates/nahodki/N_22.lean,готово
+22,Н-23,docs/nahodki.md,1,lean/Certificates/nahodki/N_23.lean,готово
+23,Н-24,docs/nahodki.md,1,lean/Certificates/nahodki/N_24.lean,готово
+24,Н-25,docs/nahodki.md,1,lean/Certificates/nahodki/N_25.lean,готово
+25,Н-26,docs/nahodki.md,1,lean/Certificates/nahodki/N_26.lean,готово
+26,Н-27,docs/nahodki.md,1,lean/Certificates/nahodki/N_27.lean,готово
+27,Н-28,docs/nahodki.md,1,lean/Certificates/nahodki/N_28.lean,готово
+28,Н-31,docs/nahodki.md,1,lean/Certificates/nahodki/N_31.lean,готово
+29,Н-32,docs/nahodki.md,1,lean/Certificates/nahodki/N_32.lean,готово
+30,Н-33,docs/nahodki.md,1,lean/Certificates/nahodki/N_33.lean,готово
+31,Н-34,docs/nahodki.md,1,lean/Certificates/nahodki/N_34.lean,готово
+32,Н-35,docs/nahodki.md,1,lean/Certificates/nahodki/N_35.lean,готово
+33,Н-36,docs/nahodki.md,1,lean/Certificates/nahodki/N_36.lean,готово
+34,Н-37,docs/nahodki.md,1,lean/Certificates/nahodki/N_37.lean,готово
+35,Н-40,docs/nahodki.md,1,lean/Certificates/nahodki/N_40.lean,готово
+36,Н2-1,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_1.lean,готово
+37,Н2-2,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_2.lean,готово
+38,Н2-3,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_3.lean,готово
+39,Н2-5,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_5.lean,готово
+40,Н2-6,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_6.lean,готово
+41,Н2-4-1,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_4_1.lean,готово
+42,Н2-4-3,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_4_3.lean,готово
+43,Н2-4-4,docs/v2/nahodki.md,1,lean/Certificates/nahodki/N2_4_4.lean,готово
+44,Н2-4-5,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_5.lean,готово
+45,Н2-4-6,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_6.lean,готово
+46,Н2.3-1,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_1.lean,готово
+47,Н2.3-2,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_2.lean,готово
+48,Н2.3-3,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_3.lean,готово
+49,Н2-4-7,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_7.lean,готово
+50,Н2-4-8,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_8.lean,готово
+51,Н2-4-9,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_9.lean,готово
+52,Н2-7,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_7.lean,готово
+53,Н2-8,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_8.lean,готово
+54,Н2.3-5,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_5.lean,готово
+55,Н2.3-6,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_6.lean,готово
+56,Н2-4-10,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_10.lean,готово
+57,Н2-4-12,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_12.lean,готово
+58,Н2-9,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_9.lean,готово
+59,Н2-10,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_10.lean,готово
+60,Н2-11,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_11.lean,готово
+61,Н2-12,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_12.lean,готово
+62,Н2.3-7,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_7.lean,готово
+63,Н2.3-8,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_8.lean,готово
+64,Н2.3-9,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_9.lean,готово
+65,Н2-4-13,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_13.lean,готово
+66,Н2-4-14,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_14.lean,готово
+67,Н2-4-15,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_15.lean,готово
+68,Н2-15,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_15.lean,готово
+69,Н2-4-16,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_16.lean,готово
+70,Н2-4-17,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_17.lean,готово
+71,Н2-4-18,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_18.lean,готово
+72,Н2-16,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_16.lean,готово
+73,Н2.1-1,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_1_1.lean,готово
+74,Н2.1-2,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_1_2.lean,готово
+75,Н2.3-11,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_11.lean,готово
+76,Н2.3-12,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_12.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 8)"
+77,Н2.1-4,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_1_4.lean,готово
+78,Н2-4-19,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_19.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 8)"
+79,Н2-4-20,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_20.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+80,Н2-4-22,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_22.lean,готово
+81,Н2-4-23,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_23.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+82,Н2-4-24,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_4_24.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+83,Н2-17,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_17.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+84,Н2-18,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_18.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+85,Н2-19,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_19.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+86,Н2.3-13,docs/v2/nahodki.md,2,lean/Certificates/nahodki/N2_3_13.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+87,Н2-4-26,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_26.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+88,Н2-4-27,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_27.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+89,Н2-4-28,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_28.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+90,Н2-4-30,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_30.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+91,Н2-4-31,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_31.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+92,Н2-20,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_20.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+93,Н2.3-14,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_14.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+94,Н2.3-15,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_15.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+95,Н2-4-32,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_32.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed); Е4-21, 10.12.2026: срок с переносом по ст. 64 п. 2 (12.04.2027), пересобран через lean1.sh без ошибок"
+96,Н2-4-33,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_33.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+97,Н2-4-34,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_34.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+98,Н2-4-35,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_35.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+99,Н2.3-16,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_16.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+100,Н2.1-5,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_1_5.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+101,Н2-4-36,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_36.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+102,Н2-4-37,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_37.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+103,Н2-4-38,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_38.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+104,Н2.3-17,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_17.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+105,Н2.3-18,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_18.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+106,Н2.3-19,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_19.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+107,Н2-4-40,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_40.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+108,Н2.3-21,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_21.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+109,Н2-4-42,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_42.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+110,Н2-4-43,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_43.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+111,Н2.3-22,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_22.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+112,Н2.3-23,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_23.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+113,Н2.3-24,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_24.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+114,Н2.3-25,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_25.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+115,Н2.3-26,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_26.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+116,Н2.3-27,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_27.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+117,Н2-4-44,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_44.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+118,Н2-4-46,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_46.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+119,Н2-4-47,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_47.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+120,Н2-4-48,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_4_48.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+121,Н2-Б2-7,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_Б2_7.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+122,Н2-2-1,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_2_1.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+123,Н2-2-2,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_2_2.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+124,Н2-2-3,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_2_3.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+125,Н2-2-4,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_2_4.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+126,Н2-2-5,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_2_5.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+127,Н2-2-6,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_2_6.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+128,Н2-2-7,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_2_7.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+129,Н2.3-28,docs/v2/nahodki.md,3,lean/Certificates/nahodki/N2_3_28.lean,"готово (Lean 4.36 в облаке, 08.12.2026: компилируется без ошибок, tests/test_sertifikaty.py 386 passed)"
+130,Н2.3-29,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_29.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+131,Н2.3-30,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_30.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+132,Н2.3-31,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_31.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+133,Н2-4-49,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_4_49.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+134,Н2-4-50,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_4_50.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+135,Н2-4-51,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_4_51.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+136,Н2-4-52,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_4_52.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+137,Н2-4-53,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_4_53.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+138,Н2-2-8,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_8.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+139,Н2-2-9,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_9.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+140,Н2-2-10,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_10.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+141,Н2-2-11,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_11.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+142,Н2-2-12,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_12.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+143,Н2-2-13,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_13.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+144,Н2-2-15,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_15.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+145,Н2-2-16,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_16.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+146,Н2-2-17,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_17.lean,"не подтверждается: пример посчитан от рыночной стоимости жилья 236 009 302 тг, по НК ст. 600 п. 1 налог домохозяйства 809 260,03 тг, а не 1 398 665 тг; 1 813 788 тг доход одного члена; находка снята по Е4-26 (10.12.2026), файл сертификата удалён"
+147,Н2-2-18,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_18.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+148,Н2-Б2-17,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_Б2_17.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+149,Н2-Б2-19,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_Б2_19.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+150,Н2.1-7,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_1_7.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+151,Н2-4-54,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_4_54.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+152,Н2.3-32,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_32.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+153,Н2-2-19,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_2_19.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+154,Н2-Б2-47,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_Б2_47.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+155,Н2.3-33,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_33.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+156,Н2.3-34,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_34.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+157,Н2.3-36,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_36.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+158,Н2.3-37,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_3_37.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+159,Н2.5-2,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_5_2.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+160,Н2-4-Б53,docs/v2/nahodki.md,4,lean/Certificates/nahodki/N2_4_Б53.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+161,Н3.4-1,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_4_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+162,Н3.4-2,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_4_2.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+163,Н3.4-3,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_4_3.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+164,Н3.4-4,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_4_4.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+165,Н3.2-1,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_2_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+166,Н3.2-2,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_2_2.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+167,Н3.2-3,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_2_3.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 8)"
+168,Н3.2-4,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_2_4.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 8)"
+169,Н3.4-5,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_4_5.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+170,Н3.4-6,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_4_6.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+171,Н3.6-1,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_6_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+172,Н3.6-2,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_2.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+173,Н3.6-3,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_3.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+174,Н3.5-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+175,Н3.5-2,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_2.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+176,Н3.5-3,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_3.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+177,Н3.5-4,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_4.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+178,Н3.5-5,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_5.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+179,Н3.4-7,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_7.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+180,Н3.4-8,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_8.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+181,Н3.4-9,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_9.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+182,Н3.6-4,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_4.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+183,Н3.6-5,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_5.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+184,Н3.6-6,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_6.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+185,Н3.4-10,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_10.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+186,Н3.5-6,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_6.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+187,Н3.5-7,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_7.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+188,Н3.2-5,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_2_5.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+189,Н3.2-6,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_2_6.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+190,Н3.2-7,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_2_7.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+191,Н3.2-8,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_2_8.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+192,Н3.6-7,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_7.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+193,Н3.6-8,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_8.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+194,Н3.6-9,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_9.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+195,Н3.6-10,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_10.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+196,Н3.4-11,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_11.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+197,Н3.4-12,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_12.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+198,Н3.2-9,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_2_9.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+199,Н3.2-10,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_2_10.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+200,Н3.2-11,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_2_11.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+201,Н3.5-8,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_8.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+202,Н3.3-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_3_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+203,Н3.8-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_8_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+204,Н3.8-2,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_8_2.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+205,Н3.6-11,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_6_11.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+206,Н3.5-9,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_9.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+207,Н3.8-3...Н3.8-5,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_8_3_5.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+208,Н3.5-11,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_11.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+209,Н3.7-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_7_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+210,Н3.5-12,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_12.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+211,Н3.5-13,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_13.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+212,Н3.4-13,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_13.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+213,Н3.4-14,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_4_14.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+214,Н3.1-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_1_1.lean,"готово (Lean 4.36 в облаке, 07.12.2026)"
+215,Н3.1-2,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_1_2.lean,готово
+216,Н3.1-3,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_1_3.lean,готово
+217,Н3.2-13,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_2_13.lean,готово (ставки ОПВ, ОПВР, ВОСМС, ООСМС и потолок ОПВ выписаны 07.12.2026, исполнитель 7; потолки ВОСМС и ООСМС выписаны 08.12.2026, исполнитель 6; Lean 4.36 компилируется в облаке, 08.12.2026)
+218,Н3.6-12,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_12.lean,готово
+219,Н3.6-13,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_13.lean,готово (частично: шесть прямых отсылок ст. 286; компонента 136 статей по графу в Lean не воспроизводится)
+220,Н3.7-3,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_3.lean,готово
+221,Н3.7-5,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_5.lean,готово
+222,Н3.7-6,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_6.lean,готово
+223,Н3.7-7,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_7.lean,готово
+224,Н3.8-6,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_8_6.lean,"готово (образец, компиляция на Mac 07.12.2026)"
+225,Н3.8-7,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_8_7.lean,готово
+226,Н3.8-8,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_8_8.lean,готово
+227,Н3.8-9,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_8_9.lean,готово
+228,Н3.3-2,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_3_2.lean,готово
+229,Н3.6-14,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_14.lean,готово
+230,Н3.6-15,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_15.lean,готово
+231,Н3.6-16,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_16.lean,готово
+232,Н3.6-17,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_17.lean,готово
+233,Н3.7-8,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_8.lean,готово
+234,Н3.7-9,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_9.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 8)"
+235,Н3.7-10,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_10.lean,готово
+236,Н3.7-11,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_11.lean,готово
+237,Н3.7-12,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_12.lean,готово
+238,Н3.7-13,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_13.lean,готово
+239,Н3.7-14,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_14.lean,готово
+240,Н3.7-15,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_15.lean,готово
+241,Н3.7-16,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_16.lean,готово
+242,Н3.7-17,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_17.lean,готово
+243,Н3.8-10,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_8_10.lean,готово
+244,Н3.6-18,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_18.lean,готово
+245,Н3.4-21,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_4_21.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 8)"
+246,Н3.7-19,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_19.lean,готово
+247,Н3.7-20,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_20.lean,готово
+248,Н3.7-21,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_21.lean,готово
+249,Н3.7-22,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_22.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 8)"
+250,Н3.7-23,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_23.lean,готово
+251,Н3.7-24,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_24.lean,готово
+252,Н3.7-25,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_25.lean,готово
+253,Н3.7-26,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_7_26.lean,готово
+254,Н3.6-19,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_19.lean,готово
+255,Н3.6-20,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_20.lean,готово
+256,Н3.6-21,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_21.lean,готово
+257,Н3.6-22,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_6_22.lean,готово
+258,Н3.6-23,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_23.lean,готово
+259,Н3.6-24,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_24.lean,готово
+260,Н3.7-27,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_27.lean,готово
+261,Н3.7-28,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_28.lean,готово
+262,Н3.6-25,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_25.lean,готово
+263,Н3.2-14,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_2_14.lean,готово
+264,Н3.2-15,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_2_15.lean,готово
+265,Н3.6-27,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_27.lean,готово
+266,Н3.6-29,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_29.lean,готово
+267,Н3.6-31,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_31.lean,готово
+268,Н3.6-32,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_32.lean,готово
+269,Н3.6-33,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_33.lean,готово
+270,Н3.6-34,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_34.lean,готово
+271,Н3.6-35,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_35.lean,готово
+272,Н3.6-36,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_36.lean,готово
+273,Н3.6-37,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_37.lean,готово
+274,Н3.6-38,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_38.lean,готово
+275,Н3.6-39,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_39.lean,готово
+276,Н3.6-40,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_6_40.lean,готово
+277,Н3.5-17,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_5_17.lean,готово
+278,Н3.4-30,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_4_30.lean,готово
+279,Н3.2-25,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_2_25.lean,готово
+280,Н3.2-26,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_2_26.lean,готово
+281,Н3.2-27,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_2_27.lean,готово
+282,Н3.2-28,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_2_28.lean,готово
+283,Н3.7-31,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_31.lean,готово
+284,Н3.7-32,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_32.lean,готово
+285,Н3.7-33,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_33.lean,готово
+286,Н3.7-34,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_34.lean,готово
+287,Н3.7-35,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_35.lean,готово
+288,Н3.7-36,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_36.lean,готово
+289,Н3.7-37,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_37.lean,готово
+290,Н3.7-38,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_38.lean,готово
+291,Н3.7-39,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_39.lean,готово
+292,Н3.7-40,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_40.lean,готово
+293,Н3.7-41,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_41.lean,готово
+294,Н3.7-42,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_42.lean,готово
+295,Н3.7-43,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_43.lean,готово
+296,Н3.7-44,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_44.lean,готово
+297,Н3.7-45,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_7_45.lean,готово
+298,Н3.5-18,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_5_18.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+299,Н3.5-19,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_5_19.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+300,Н3.5-20,docs/v3/nahodki.md,7,lean/Certificates/nahodki/N3_5_20.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+301,Н3.5-21,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_21.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+302,Н3.5-22,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_22.lean,готово
+303,Н3.7-46,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_7_46.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+304,Н3.7-47,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_7_47.lean,"готово (Lean 4.36 в облаке, 07.12.2026, сделал исполнитель 5)"
+305,Н3.5-23,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_23.lean,готово
+306,Н3.5-24,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_24.lean,готово
+307,Н3.5-25,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_25.lean,готово
+308,Н3.7-48,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_7_48.lean,готово
+309,Н3.7-49,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_7_49.lean,готово
+310,Н3.7-50,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_7_50.lean,готово
+311,Н3.5-27,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_27.lean,готово
+312,Н3.5-28,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_28.lean,готово
+313,Н3.5-29,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_29.lean,готово
+314,Н3.5-30,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_30.lean,готово
+315,Н3.5-31,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_31.lean,готово
+316,Н3.5-32,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_32.lean,готово
+317,Н3.5-33,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_33.lean,готово
+318,Н3.5-34,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_34.lean,готово
+319,Н3.5-37,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_37.lean,готово
+320,Н3.6-41,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_6_41.lean,готово
+321,Н3.5-38,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_38.lean,готово
+322,Н3.5-39,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_39.lean,готово
+323,Н3.5-40,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_40.lean,готово
+324,Н3.5-42,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_42.lean,готово
+325,Н3.2-29,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_2_29.lean,готово
+326,Н3.2-30,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_2_30.lean,готово
+327,Н3.2-32,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_2_32.lean,готово
+328,Н3.5-43,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_43.lean,готово
+329,Н3.8-12,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_8_12.lean,готово
+330,Н3.8-13,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_8_13.lean,готово
+331,Н3.5-45,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_45.lean,готово
+332,Н3.5-46,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_46.lean,готово
+333,Н3.6-42,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_6_42.lean,готово
+334,Н3.8-14,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_8_14.lean,готово
+335,Н3.8-15,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_8_15.lean,готово
+336,Н3.5-48,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_48.lean,готово
+337,Н3.5-49,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_49.lean,готово
+338,Н3.6-43,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_6_43.lean,готово
+339,Н3.5-50,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_50.lean,готово
+340,Н3.5-52,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_52.lean,готово
+341,Н3.2-42,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_2_42.lean,готово
+342,Н3.5-53,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_53.lean,готово
+343,Н3.5-56,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_5_56.lean,готово (Lean 4.36 в облаке, 08.12.2026)
+344,Н3.5-57,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_57.lean,готово (Lean 4.36 в облаке, 08.12.2026)
+345,Н3.5-58,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_58.lean,готово (Lean 4.36 в облаке, 08.12.2026)
+346,Н3.5-59,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_59.lean,готово (Lean 4.36 в облаке, 08.12.2026)
+347,Н3.1-5,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_1_5.lean,"готово (Lean 4.36 в облаке, 08.12.2026)"
+348,Н3.5-60,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_60.lean,"готово (Lean 4.36 в облаке, 08.12.2026)"
+349,Н3.5-61,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_5_61.lean,"готово (Lean 4.36 в облаке, 08.12.2026)"
+350,Н3.5-62,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_5_62.lean,"готово (Lean 4.36 в облаке, 08.12.2026)"
+351,Н3.5-63,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_5_63.lean,"готово (Lean 4.36 в облаке, 08.12.2026)"
+352,Н3.5-64,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_5_64.lean,"готово (Lean 4.36 в облаке, 08.12.2026)"
+353,Н3.5-65,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_65.lean,"готово (Lean 4.36 в облаке, 08.12.2026)"
+354,Н3.9-78,docs/v3/nahodki.md,3,lean/Certificates/nahodki/N3_9_78.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+355,Н3.9-RK460-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_9_RK460_1.lean,"написан (Lean в запуске 09.12.2026 не установлен, компиляция не проверена)"
+356,Н3.9-RK92-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_9_RK92_1.lean,"написан (Lean в запуске 09.12.2026 не установлен, компиляция не проверена)"
+357,Н3.9-RK76-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_9_RK76_1.lean,"написан (Lean в запуске 09.12.2026 не установлен, компиляция не проверена)"
+358,Н3.9-RK81-1,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_9_RK81_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+359,Н3.9-RK133-1,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_RK133_1.lean,готово
+360,Н3.9-RK264-1,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_RK264_1.lean,"написан (Lean в запуске 09.12.2026 не установлен, компиляция не проверена)"
+361,Н3.9-93,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_93.lean,"готово (Lean 4.36 в облаке, 09.12.2026); Е4-21, 10.12.2026: срок с переносом по ст. 64 п. 2 (12.04.2027), пересобран через lean1.sh без ошибок"
+362,Н3.9-RK65-1,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_9_RK65_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+363,Н3.9-RK121-1,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_9_RK121_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+364,Н3.9-RK129-1,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_9_RK129_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+365,Н3.9-RK693-1,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_RK693_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+366,Н3.9-8,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_8.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+367,Н3.9-781-1,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_781_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+368,Н3.9-96,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_96.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+369,Н3.9-34-1,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_9_34_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+370,Н3.9-104,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_104.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+371,Н3.9-112,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_112.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+372,Н3.9-120,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_120.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+373,Н3.9-128,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_128.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+374,Н3.9-88,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_88.lean,"готово (компиляция на Mac)"
+375,Н3.9-144,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_144.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+376,Н3.9-168,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_168.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+377,Н3.9-184,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_184.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+378,Н3.9-122-1,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_122_1.lean,готово
+379,Н3.9-137-1,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_137_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+380,Н3.9-125-1,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_125_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+381,Н3.9-A58,docs/v3/nahodki.md,3,lean/Certificates/nahodki/N3_9_A58.lean,"готово, правка Б4-14: компиляция на Mac (Lean в облаке не ставится, 09.12.2026)"
+382,Н3.9-A74,docs/v3/nahodki.md,3,lean/Certificates/nahodki/N3_9_A74.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+383,Н3.9-A130,docs/v3/nahodki.md,3,lean/Certificates/nahodki/N3_9_A130.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+384,Н3.9-RK393-1,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_9_RK393_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+385,Н3.9-50-1,docs/v3/nahodki.md,2,lean/Certificates/nahodki/N3_9_50_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+386,Н3.9-177-1,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_9_177_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+387,Н3.9-A77,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_A77.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+388,Н3.9-A117,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_A117.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+389,Н3.9-171-1,docs/v3/nahodki.md,14,lean/Certificates/nahodki/N3_9_171_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+390,Н3.9-177-2,docs/v3/nahodki.md,14,lean/Certificates/nahodki/N3_9_177_2.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+392,Н3.9-196-1,docs/v3/nahodki.md,14,lean/Certificates/nahodki/N3_9_196_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+393,Н3.9-107-1,docs/v3/nahodki.md,12,lean/Certificates/nahodki/N3_9_107_1.lean,"готово (написан без Lean в облаке, проверяет владелец, 09.12.2026)"
+394,Н3.9-117-1,docs/v3/nahodki.md,12,lean/Certificates/nahodki/N3_9_117_1.lean,"готово (написан без Lean в облаке, проверяет владелец, 09.12.2026)"
+395,Н3.9-83-1,docs/v3/nahodki.md,4,lean/Certificates/nahodki/N3_9_83_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+397,Н3.9-214-1,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_9_214_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+398,Н3.9-214-2,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_9_214_2.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+399,Н3.9-209-1,docs/v3/nahodki.md,3,lean/Certificates/nahodki/N3_9_209_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+400,Н3.9-104-1,docs/v3/nahodki.md,12,lean/Certificates/nahodki/N3_9_104_1.lean,"готово (написан без Lean в облаке, проверяет владелец, 09.12.2026)"
+402,Н3.9-77,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_77.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+403,Н3.9-87-1,docs/v3/nahodki.md,3,lean/Certificates/nahodki/N3_9_87_1.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+404,Н3.9-125,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_125.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+405,Н3.9-149,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_149.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+406,Н3.9-197,docs/v3/nahodki.md,6,lean/Certificates/nahodki/N3_9_197.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+407,Н3.9-36-3,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_9_36_3.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+408,Н3.9-124,docs/v3/nahodki.md,5,lean/Certificates/nahodki/N3_9_124.lean,"готово (Lean 4.36 в облаке, 09.12.2026)"
+409,Н3.9-269-1,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_269_1.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+410,Н3.5-66,docs/v3/nahodki.md,19,lean/Certificates/nahodki/N3_5_66.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+411,Н3.5-67,docs/v3/nahodki.md,19,lean/Certificates/nahodki/N3_5_67.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+412,Н3.9-RK348-1,docs/v3/nahodki.md,15,lean/Certificates/nahodki/N3_9_RK348_1.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+413,Н3.5-68,docs/v3/nahodki.md,18,lean/Certificates/nahodki/N3_5_68.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+414,Н3.5-69,docs/v3/nahodki.md,18,lean/Certificates/nahodki/N3_5_69.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+415,Н3.5-70,docs/v3/nahodki.md,18,lean/Certificates/nahodki/N3_5_70.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+416,Н3.5-71,docs/v3/nahodki.md,18,lean/Certificates/nahodki/N3_5_71.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+417,Н3.9-335-3,docs/v3/nahodki.md,1,lean/Certificates/nahodki/N3_9_335_3.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+418,Н-42,docs/nahodki.md,1,lean/Certificates/nahodki/N_42.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+419,Н3.5-54,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_54.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+420,Н3.5-55,docs/v3/nahodki.md,8,lean/Certificates/nahodki/N3_5_55.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+421,Н3.9-RK622-1,docs/v3/nahodki.md,11,lean/Certificates/nahodki/N3_9_RK622_1.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+422,Н3.9-RK639-1,docs/v3/nahodki.md,11,lean/Certificates/nahodki/N3_9_RK639_1.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+423,Н3.9-RK646-1,docs/v3/nahodki.md,11,lean/Certificates/nahodki/N3_9_RK646_1.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+424,Н3.9-RK679-1,docs/v3/nahodki.md,11,lean/Certificates/nahodki/N3_9_RK679_1.lean,"готово (Lean 4.36, локально, 10.12.2026)"
+425,Н3.9-95-1,docs/v3/nahodki.md,13,lean/Certificates/nahodki/N3_9_95_1.lean,"готово (Lean 4.36, локально, 10.12.2026)"

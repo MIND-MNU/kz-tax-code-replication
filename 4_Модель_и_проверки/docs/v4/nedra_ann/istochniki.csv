@@ -1,0 +1,6 @@
+показатель,значение,единица,период,url,дата обращения,примечание
+"Цена Brent, среднегодовая","69,14",долл. США за баррель,2025,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=A,10.12.2026,"EIA, Europe Brent Spot Price FOB; ориентир сетки цен 40-150"
+"Цена Brent, среднегодовая","80,52",долл. США за баррель,2024,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=A,10.12.2026,"EIA, тот же ряд"
+"Цена Brent, среднегодовая","100,93",долл. США за баррель,2022,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=A,10.12.2026,"EIA, тот же ряд; максимум 2020-2025"
+"Цена Brent, среднегодовая","41,96",долл. США за баррель,2020,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=A,10.12.2026,"EIA, тот же ряд; минимум 2020-2025"
+"Цена Brent, среднегодовая","111,63",долл. США за баррель,2012,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=A,10.12.2026,"EIA, тот же ряд; максимум 2010-2025"

@@ -1,0 +1,20 @@
+V, T = "nk/eaeu/vat_docs.py", "tests/test_eaeu_vat_docs.py"
+RULES = {
+ ("527", "1"): ("отсылка", "параграф 1 главы 20: nk/admin/np_invoice.py, nk/nds/invoice.py", ""),
+ ("527", "2"): ("код", f"{V} export_invoice_deadline; {T}", ""),
+ ("527", "3"): ("код", f"{V} tolling_invoice_date; {T}", ""),
+ ("527", "4"): ("код", f"{V} invoice_required_fields_eaeu; {T}", ""),
+ ("527", "5"): ("код", f"{V} leasing_invoice_amounts; {T}", ""),
+ ("527", "6"): ("код", f"{V} importer_resale_invoice_deadline; nk/nds/invoice.py invoice_deadline; {T}", ""),
+ ("528", "1"): ("код", f"{V} import_vat_payer; {T}", ""),
+ ("528", "2"): ("код", f"{V} import_vat_payer (third_state_owner); {T}", ""),
+ ("528", "3"): ("код", f"{V} import_vat_payer (commission_third_state); {T}", ""),
+ ("528", "4"): ("код", f"{V} import_vat_payer (fair_*), fair_notice_deadline; {T}", "порядок контроля: уполномоченный орган"),
+ ("528", "5"): ("код", f"{V} import_vat_payer (non_eaeu_contract); {T}", ""),
+ ("529", "1"): ("код", f"{V} commission_import_credit; {T}", ""),
+ ("529", "2"): ("код", f"{V} commission_turnover; {T}", ""),
+ ("529", "3"): ("код", f"{V} commission_turnover; {T}", ""),
+ ("529", "4"): ("код", f"{V} commission_invoice_supplier_status, commission_import_credit; {T}", ""),
+ ("529", "5"): ("код", f"{V} commission_import_date; {T}", ""),
+ ("529", "6"): ("код", f"{V} commission_turnover; {T}", ""),
+}

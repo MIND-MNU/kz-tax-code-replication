@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1030" width="1800" height="1030" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1800" height="1030" fill="#0d1117"/>
+<text x="40" y="46" font-size="26" fill="#c9d1d9" font-weight="bold">Что решают маслихаты: коридоры решений в Налоговом кодексе и цена одной квартиры по категориям</text>
+<text x="40" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">16</text>
+<text x="40" y="128" font-size="14" fill="#8b949e">норм с решением маслихата</text>
+<text x="384" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">13</text>
+<text x="384" y="128" font-size="14" fill="#8b949e">с пределом в НК</text>
+<text x="728" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">3</text>
+<text x="728" y="128" font-size="14" fill="#8b949e">без числового предела в НК</text>
+<text x="1072" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">30</text>
+<text x="1072" y="128" font-size="14" fill="#8b949e">макс. разброс множителя, раз</text>
+<text x="1416" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">29</text>
+<text x="1416" y="128" font-size="14" fill="#8b949e">квартира 60 кв. м: село и Алматы, раз</text>
+<text x="40" y="170" font-size="14" fill="#ffa657">Здесь только пределы, которые даёт сам кодекс; найденные решения маслихатов по регионам сведены отдельно, на карте решений.</text>
+<text x="40" y="210" font-size="15" fill="#c9d1d9" font-weight="bold">Коридор решения маслихата: множитель к базовой ставке (логарифмическая ось)</text>
+<line x1="547.0" y1="230" x2="547.0" y2="876" stroke="#30363d"/>
+<text x="547.0" y="226" font-size="11" fill="#8b949e" text-anchor="middle">x1/30</text>
+<line x1="650.2" y1="230" x2="650.2" y2="876" stroke="#30363d"/>
+<text x="650.2" y="226" font-size="11" fill="#8b949e" text-anchor="middle">x0,1</text>
+<line x1="801.4" y1="230" x2="801.4" y2="876" stroke="#30363d"/>
+<text x="801.4" y="226" font-size="11" fill="#8b949e" text-anchor="middle">x0,5</text>
+<line x1="866.6" y1="230" x2="866.6" y2="876" stroke="#8b949e"/>
+<text x="866.6" y="226" font-size="11" fill="#8b949e" text-anchor="middle">x1</text>
+<line x1="931.7" y1="230" x2="931.7" y2="876" stroke="#30363d"/>
+<text x="931.7" y="226" font-size="11" fill="#8b949e" text-anchor="middle">x2</text>
+<line x1="1082.9" y1="230" x2="1082.9" y2="876" stroke="#30363d"/>
+<text x="1082.9" y="226" font-size="11" fill="#8b949e" text-anchor="middle">x10</text>
+<rect x="30" y="234" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="254" font-size="11" fill="#c9d1d9">ст. 579 п. 2: земли промышленности в черте населённого пункта: снижение ба…</text>
+<rect x="833.0" y="246" width="33.5" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="872.6" y="256" font-size="11" fill="#8b949e">x0,7-x1</text>
+<text x="40" y="294" font-size="11" fill="#c9d1d9">ст. 581 п. 1: АЗС: ставки (базовая x10) можно уменьшать, но не ниже ставок…</text>
+<rect x="650.2" y="286" width="216.3" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="872.6" y="296" font-size="11" fill="#8b949e">x0,1-x1</text>
+<rect x="30" y="314" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="334" font-size="11" fill="#c9d1d9">ст. 581 п. 2: казино: то же; базовые ставки земель населённого пункта «уст…</text>
+<rect x="650.2" y="326" width="216.3" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="872.6" y="336" font-size="11" fill="#8b949e">x0,1-x1</text>
+<text x="40" y="374" font-size="11" fill="#c9d1d9">ст. 581 п. 3: паркинги: повышение базовых ставок не более чем в десять раз…</text>
+<rect x="866.6" y="366" width="216.3" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="1088.9" y="376" font-size="11" fill="#8b949e">x1-x10</text>
+<rect x="30" y="394" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="414" font-size="11" fill="#c9d1d9">ст. 582 п. 1: земельный налог: понижение или повышение ставок на 50% на ос…</text>
+<rect x="801.4" y="406" width="103.2" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="910.6" y="416" font-size="11" fill="#8b949e">x0,5-x1,5</text>
+<text x="40" y="454" font-size="11" fill="#c9d1d9">ст. 600 п. 8: налог на имущество физлиц: коэффициент роскоши жилищ (равен …</text>
+<rect x="866.6" y="446" width="38.1" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="910.6" y="456" font-size="11" fill="#8b949e">x1-x1,5</text>
+<rect x="30" y="474" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="494" font-size="11" fill="#c9d1d9">ст. 602 п. 3: придомовой участок: ставка на площадь свыше 1 000 (города) и…</text>
+<rect x="547.0" y="486" width="319.5" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="872.6" y="496" font-size="11" fill="#8b949e">x1/30-x1</text>
+<text x="40" y="534" font-size="11" fill="#c9d1d9">ст. 602 п. 6: жилая земля: понижение или повышение базовых ставок на 50% н…</text>
+<rect x="801.4" y="526" width="103.2" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="910.6" y="536" font-size="11" fill="#8b949e">x0,5-x1,5</text>
+<rect x="30" y="554" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="574" font-size="11" fill="#c9d1d9">ст. 628 п. 1: ставки платы за воду поверхностных водных объектов устанавли…</text>
+<rect x="520.0" y="566" width="580.0" height="12" fill="#161b22" stroke="#ff6b81" stroke-dasharray="4 3"/>
+<text x="810.0" y="576" font-size="11" fill="#ff6b81" text-anchor="middle">пределов в НК нет</text>
+<text x="40" y="614" font-size="11" fill="#c9d1d9">ст. 630 п. 1: ставки платы за лесные и растительные ресурсы (кроме древеси…</text>
+<rect x="520.0" y="606" width="580.0" height="12" fill="#0d1117" stroke="#ff6b81" stroke-dasharray="4 3"/>
+<text x="810.0" y="616" font-size="11" fill="#ff6b81" text-anchor="middle">пределов в НК нет</text>
+<rect x="30" y="634" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="654" font-size="11" fill="#c9d1d9">ст. 633 п. 3: иные виды лесопользования: ставки платы устанавливаются масл…</text>
+<rect x="520.0" y="646" width="580.0" height="12" fill="#161b22" stroke="#ff6b81" stroke-dasharray="4 3"/>
+<text x="810.0" y="656" font-size="11" fill="#ff6b81" text-anchor="middle">пределов в НК нет</text>
+<text x="40" y="694" font-size="11" fill="#c9d1d9">ст. 653 п. 2: реклама: при ненаправлении уведомления ставки платы (ст. 655…</text>
+<rect x="866.6" y="686" width="168.3" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="1040.9" y="696" font-size="11" fill="#8b949e">x1-x6 (x2)</text>
+<rect x="30" y="714" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="734" font-size="11" fill="#c9d1d9">ст. 655 п. 2 (примечания к таблице): реклама, области: понижение базовых с…</text>
+<rect x="801.4" y="726" width="130.2" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="937.7" y="736" font-size="11" fill="#8b949e">x0,5-x2</text>
+<text x="40" y="774" font-size="11" fill="#c9d1d9">ст. 655 п. 2 (примечания к таблице): реклама, столица и города республикан…</text>
+<rect x="801.4" y="766" width="168.3" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="975.8" y="776" font-size="11" fill="#8b949e">x0,5-x3</text>
+<rect x="30" y="794" width="1080" height="40" fill="#161b22"/>
+<text x="40" y="814" font-size="11" fill="#c9d1d9">ст. 715 таблица: упрощённая декларация: ставка 4% с правом понижения или п…</text>
+<rect x="801.4" y="806" width="103.2" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="910.6" y="816" font-size="11" fill="#8b949e">x0,5-x1,5</text>
+<text x="40" y="854" font-size="11" fill="#c9d1d9">ст. 726 ч. 2: ставка упрощёнки: понижение или повышение не более чем на 50…</text>
+<rect x="801.4" y="846" width="103.2" height="12" fill="#58a6ff" fill-opacity="0.85"/>
+<text x="910.6" y="856" font-size="11" fill="#8b949e">x0,5-x1,5</text>
+<text x="1180" y="210" font-size="15" fill="#c9d1d9" font-weight="bold">Налог на квартиру 60 кв. м по категории пункта, тг в год</text>
+<text x="1180" y="246" font-size="11" fill="#8b949e">Алматы (стр. 1)</text>
+<rect x="1410" y="238" width="147.1" height="11" fill="#3fb950"/>
+<line x1="1670.0" y1="235" x2="1670.0" y2="251" stroke="#ffffff" stroke-width="2"/>
+<text x="1676.0" y="247" font-size="11" fill="#8b949e">2 568 / 4 540</text>
+<text x="1180" y="280" font-size="11" fill="#8b949e">Астана (стр. 3)</text>
+<rect x="1410" y="272" width="147.1" height="11" fill="#3fb950"/>
+<line x1="1670.0" y1="269" x2="1670.0" y2="285" stroke="#ffffff" stroke-width="2"/>
+<text x="1676.0" y="281" font-size="11" fill="#8b949e">2 568 / 4 540</text>
+<text x="1180" y="314" font-size="11" fill="#8b949e">областной центр (стр. 4-20)</text>
+<rect x="1410" y="306" width="74.5" height="11" fill="#3fb950"/>
+<line x1="1538.9" y1="303" x2="1538.9" y2="319" stroke="#ffffff" stroke-width="2"/>
+<text x="1544.9" y="315" font-size="11" fill="#8b949e">1 301 / 2 251</text>
+<text x="1180" y="348" font-size="11" fill="#8b949e">город областного значения (стр. 21)</text>
+<rect x="1410" y="340" width="22.7" height="11" fill="#3fb950"/>
+<line x1="1444.0" y1="337" x2="1444.0" y2="353" stroke="#ffffff" stroke-width="2"/>
+<text x="1450.0" y="349" font-size="11" fill="#8b949e">396 / 594</text>
+<text x="1180" y="382" font-size="11" fill="#8b949e">город районного значения (стр. 22)</text>
+<rect x="1410" y="374" width="11.3" height="11" fill="#3fb950"/>
+<line x1="1427.0" y1="371" x2="1427.0" y2="387" stroke="#ffffff" stroke-width="2"/>
+<text x="1433.0" y="383" font-size="11" fill="#8b949e">198 / 297</text>
+<text x="1180" y="416" font-size="11" fill="#8b949e">поселок (стр. 23)</text>
+<rect x="1410" y="408" width="7.9" height="11" fill="#3fb950"/>
+<line x1="1421.9" y1="405" x2="1421.9" y2="421" stroke="#ffffff" stroke-width="2"/>
+<text x="1427.9" y="417" font-size="11" fill="#8b949e">139 / 208</text>
+<text x="1180" y="450" font-size="11" fill="#8b949e">село (стр. 24)</text>
+<rect x="1410" y="442" width="5.1" height="11" fill="#3fb950"/>
+<line x1="1417.7" y1="439" x2="1417.7" y2="455" stroke="#ffffff" stroke-width="2"/>
+<text x="1423.7" y="451" font-size="11" fill="#8b949e">89 / 134</text>
+<text x="1180" y="538" font-size="15" fill="#c9d1d9" font-weight="bold">Земля под жильём: ставка, тг за кв. м, и коридор ±50 % маслихата</text>
+<text x="1180" y="564" font-size="11" fill="#8b949e">Алматы</text>
+<rect x="1496.7" y="556" width="173.3" height="11" fill="#ffa657" fill-opacity="0.35"/>
+<rect x="1410" y="556" width="173.3" height="11" fill="#ffa657"/>
+<text x="1676.0" y="565" font-size="11" fill="#8b949e">0,96 (0,48-1,44)</text>
+<text x="1180" y="598" font-size="11" fill="#8b949e">Астана</text>
+<rect x="1496.7" y="590" width="173.3" height="11" fill="#ffa657" fill-opacity="0.35"/>
+<rect x="1410" y="590" width="173.3" height="11" fill="#ffa657"/>
+<text x="1676.0" y="599" font-size="11" fill="#8b949e">0,96 (0,48-1,44)</text>
+<text x="1180" y="632" font-size="11" fill="#8b949e">областной центр</text>
+<rect x="1462.4" y="624" width="104.7" height="11" fill="#ffa657" fill-opacity="0.35"/>
+<rect x="1410" y="624" width="104.7" height="11" fill="#ffa657"/>
+<text x="1573.1" y="633" font-size="11" fill="#8b949e">0,58 (0,29-0,87)</text>
+<text x="1180" y="666" font-size="11" fill="#8b949e">Туркестан</text>
+<rect x="1445.2" y="658" width="70.4" height="11" fill="#ffa657" fill-opacity="0.35"/>
+<rect x="1410" y="658" width="70.4" height="11" fill="#ffa657"/>
+<text x="1521.6" y="667" font-size="11" fill="#8b949e">0,39 (0,195-0,585)</text>
+<text x="1180" y="700" font-size="11" fill="#8b949e">город обл. значения (стр. 22)</text>
+<rect x="1445.2" y="692" width="70.4" height="11" fill="#ffa657" fill-opacity="0.35"/>
+<rect x="1410" y="692" width="70.4" height="11" fill="#ffa657"/>
+<text x="1521.6" y="701" font-size="11" fill="#8b949e">0,39 (0,195-0,585)</text>
+<text x="1180" y="734" font-size="11" fill="#8b949e">посёлок (стр. 29)</text>
+<rect x="1421.7" y="726" width="23.5" height="11" fill="#ffa657" fill-opacity="0.35"/>
+<rect x="1410" y="726" width="23.5" height="11" fill="#ffa657"/>
+<text x="1451.2" y="735" font-size="11" fill="#8b949e">0,13 (0,065-0,195)</text>
+<text x="1180" y="768" font-size="11" fill="#8b949e">село (стр. 30)</text>
+<rect x="1418.1" y="760" width="16.3" height="11" fill="#ffa657" fill-opacity="0.35"/>
+<rect x="1410" y="760" width="16.2" height="11" fill="#ffa657"/>
+<text x="1440.4" y="769" font-size="11" fill="#8b949e">0,09 (0,045-0,135)</text>
+<text x="40" y="910" font-size="13" fill="#8b949e">Слева: строка это норма НК, где решение отдано маслихату; полоса: допустимый множитель к базовой ставке (от x мин до x макс), красный пунктир: числового предела в тексте НК нет (вода, лес: ставки целиком у маслихата).</text>
+<text x="40" y="930" font-size="13" fill="#8b949e">Ст. 653 п. 2 (метка x2): ставки ст. 655 с решением маслихата увеличиваются в два раза, полоса это коридор ст. 655, умноженный на 2. Справа «стр.»: номер строки таблицы ст. 600 п. 2 (квартира) и ст. 602 п. 2 (земля).</text>
+<text x="40" y="950" font-size="13" fill="#8b949e">Справа: различие по категориям пункта задаёт сам кодекс (ст. 600, 602), маслихат добавляет коридор ±50 % (оранжевая светлая полоса). Белая метка у квартиры: с коэффициентом роскоши до x1,5 (ст. 600 п. 8, максимум).</text>
+<text x="40" y="970" font-size="13" fill="#c9d1d9">Читать: одинаковые по закону субъекты платят в разных местах в разы разное: разницу по категориям пункта задаёт кодекс, маслихат сдвигает ставку в пределах полосы.</text>
+</svg>

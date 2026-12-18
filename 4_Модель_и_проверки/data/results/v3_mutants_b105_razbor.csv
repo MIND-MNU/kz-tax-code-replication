@@ -1,0 +1,292 @@
+модуль,место,строка,порча,итог прогона,разбор,довод или тест
+nk/kpn/deduct_interest.py,9,42,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,13,67,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,14,67,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,33,33,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,35,39,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,37,46,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,56,141,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,58,20,0 -> 1,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,60,21,Add -> Sub,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,69,142,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,70,21,Add -> Sub,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,72,47,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,75,87,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,76,123,Add -> Sub,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,77,39,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/deduct_interest.py,82,123,1 -> 2,выжил (до теста),убит тестом,tests/test_mutants_v3_b105.py
+nk/kpn/income_items.py,1,8,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,3,10,Sub -> Add,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,4,13,0.0 -> 0.001,выжил,эквивалентен,"параметр по умолчанию не используется в теле функции (wrongly_withheld_refunded_not_deducted, subsequent_costs): значение не влияет на результат"
+nk/kpn/income_items.py,16,56,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,22,84,0.0 -> 0.001,выжил,эквивалентен,"параметр по умолчанию не используется в теле функции (wrongly_withheld_refunded_not_deducted, subsequent_costs): значение не влияет на результат"
+nk/kpn/income_items.py,30,36,Add -> Sub,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,39,70,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,42,89,Gt -> GtE,выжил,эквивалентен,"при итоге ровно 0 оба варианта дают (0, 0): доход 0 и убыток -0 равны 0"
+nk/kpn/income_items.py,48,121,Gt -> GtE,выжил,эквивалентен,"при итоге ровно 0 оба варианта дают (0, 0): доход 0 и убыток -0 равны 0"
+nk/kpn/income_items.py,53,78,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,57,89,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,61,121,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/income_items.py,68,36,1 -> 2,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, income_items)"
+nk/kpn/deduct_general.py,10,58,Eq -> NotEq,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,12,74,4325 -> 4326,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,17,87,4325 -> 4326,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,27,132,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,32,32,Lt -> LtE,выжил,эквивалентен,"ст. 257 п. 11: при разнице 0 (и при 0 < разница < 1) обе ветки дают 0,0: max(-x, 0) = 0 при x >= 0, результат не меняется"
+nk/kpn/deduct_general.py,38,65,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,45,101,And -> Or,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,49,107,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,62,143,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,67,32,0 -> 1,выжил,эквивалентен,"ст. 257 п. 11: при разнице 0 (и при 0 < разница < 1) обе ветки дают 0,0: max(-x, 0) = 0 при x >= 0, результат не меняется"
+nk/kpn/deduct_general.py,68,32,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,71,96,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,74,100,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,76,101,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,81,98,min/max swap,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,82,98,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,90,98,min/max swap,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/deduct_general.py,91,98,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105.py (часть 3, deduct_general)"
+nk/kpn/fixed_assets.py,3,5,0.4 -> 0.44100000000000006,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,4,5,0.15 -> 0.166,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,5,6,0.0083 -> 0.01013,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,7,6,0.0333 -> 0.03763000000000001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,8,6,0.0125 -> 0.014750000000000003,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,9,10,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,10,10,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,11,10,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,12,10,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,13,11,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,14,11,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,15,11,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,17,18,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,19,23,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,22,35,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,27,55,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,45,158,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,51,183,2.0 -> 2.201,выжил,эквивалентен,"параметр life_years в is_fixed_asset не читается (срок службы ФА не определяет, ст. 275 п. 1), порча умолчания результата не меняет"
+nk/kpn/fixed_assets.py,56,15,Sub -> Add,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,57,15,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,63,38,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,91,169,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,101,15,Add -> Sub,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/kpn/fixed_assets.py,102,15,Add -> Sub,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/nds/turnover.py,2,4,1 -> 2,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,3,4,1 -> 2,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,4,4,3 -> 4,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,5,4,1 -> 2,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,6,4,1 -> 2,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,7,4,1 -> 2,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,8,4,1 -> 2,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,9,5,2 -> 3,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,10,5,4 -> 5,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,11,5,5 -> 6,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,12,5,6 -> 7,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,13,5,7 -> 8,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,14,8,0 -> 1,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,15,8,1 -> 2,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,16,8,2 -> 3,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,17,8,3 -> 4,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,18,8,4 -> 5,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,19,8,5 -> 6,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,20,9,6 -> 7,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,21,9,7 -> 8,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,22,9,8 -> 9,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,23,9,9 -> 10,выжил,эквивалентен,"числа 0-9 в GOODS_SALE_KINDS и SERVICE_KINDS служебные метки, читается только вхождение ключа (kind in ...), значения нигде не используются (grep по nk/ и tests/)"
+nk/nds/turnover.py,27,30,2026 -> 2027,выжил,эквивалентен,"умолчание года 2026 -> 2027: пп. 3) п. 3 ст. 454 действует до 01.01.2029 (ст. 848 п. 2 пп. 3)), результат при 2026 и 2027 один"
+nk/nds/turnover.py,62,57,33 -> 34,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/nds/turnover.py,63,63,0.0 -> 0.001,выжил,эквивалентен,"умолчание 0.0 -> 0.001 стоит у unit_value и container_months, сравниваются с верхними пределами 5 МРП и 6 месяцев (<=), ноль и 0,001 по одну сторону"
+nk/nds/turnover.py,65,63,0.0 -> 0.001,выжил,эквивалентен,"умолчание 0.0 -> 0.001 стоит у unit_value и container_months, сравниваются с верхними пределами 5 МРП и 6 месяцев (<=), ноль и 0,001 по одну сторону"
+nk/nds/turnover.py,66,64,0.0 -> 0.001,выжил (до теста),убит тестом,tests/test_mutants_v3_b105_fa_nds.py
+nk/property/legal.py,35,283,0.0 -> 0.001,выжил,эквивалентен,"эквивалентен: начальное значение суммы 0,001 при округлении итога до 2 знаков не меняет результат"
+nk/property/legal.py,38,11,5 -> 6,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,39,11,25 -> 26,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,40,11,8 -> 9,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,41,11,25 -> 26,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,59,217,2 -> 3,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,63,256,0 -> 1,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,66,287,2 -> 3,выжил,эквивалентен,"эквивалентен: слагаемые progressive_tax уже округлены до 2 знаков, округление суммы до 3 знаков даёт то же"
+nk/property/legal.py,75,153,1.0 -> 1.101,выжил,эквивалентен,"эквивалентен: доля 1,0 и 1,101 одинаково проходят условие «доля не меньше 1» в network_in_base"
+nk/land/tax.py,11,151,Gt -> GtE,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/land/tax.py,37,348,Or -> And,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/land/tax.py,50,129,Mult -> Div,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/land/tax.py,59,159,Lt -> LtE,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/land/tax.py,78,273,Or -> And,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/transport/tax.py,2,8,1500 -> 1501,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/transport/tax.py,7,27,0 -> 1,выжил,эквивалентен,"эквивалентен: 0 и 1 куб. см в одной градации (до 1100), надбавки нет (до 1500)"
+nk/transport/tax.py,8,28,0.0 -> 0.001,выжил,эквивалентен,"эквивалентен: грузоподъёмность 0 и 0,001 т в одной градации (до 1 т)"
+nk/transport/tax.py,9,29,0 -> 1,выжил,эквивалентен,эквивалентен: 0 и 1 место в одной градации (до 12 мест)
+nk/transport/tax.py,10,30,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/transport/tax.py,11,31,0.0 -> 0.001,выжил,эквивалентен,"эквивалентен: 0 и 0,001 л. с. в одной градации (до 160 л. с.)"
+nk/transport/tax.py,12,32,2026 -> 2027,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/transport/tax.py,13,34,0.0 -> 0.001,выжил,эквивалентен,"эквивалентен: порог карьерного самосвала 40 т, 0 и 0,001 т ниже порога"
+nk/transport/tax.py,15,47,And -> Or,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/transport/tax.py,41,207,Gt -> GtE,выжил,эквивалентен,"эквивалентен: при x = 1 дробная часть 0, результат x в обеих ветках"
+nk/transport/tax.py,42,223,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/transport/tax.py,56,16,0 -> 1,выжил,эквивалентен,эквивалентен: нижняя граница первой градации читается только при надбавке (свыше 1500 куб. см)
+nk/property/legal.py,76,153,0.0 -> 0.001,выжил,эквивалентен,"доля 0,001 меньше 1: ветка «не учтён» даёт 0,0 как и при 0,0"
+nk/property/legal.py,82,235,2 -> 3,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,83,235,5 -> 6,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,84,235,8 -> 9,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,89,246,2 -> 3,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,92,124,1.0 -> 1.101,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,93,176,And -> Or,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/property/legal.py,102,246,0.0 -> 0.001,выжил,эквивалентен,"отрицательный платёж заменяется 0,001, после округления до 2 знаков 0,0"
+nk/property/legal.py,107,124,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_prop_land_transport.py
+nk/land/tax.py,82,276,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,85,337,LtE -> Lt,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,86,348,LtE -> Lt,выжил,эквивалентен,"эквивалентен: границу 1 декабря даёт второй член «или (месяц, день) == (12, 1)»"
+nk/land/tax.py,90,65,0.39 -> 0.43000000000000005,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,94,125,Mult -> Div,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,108,248,Mult -> Div,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,121,337,1.0 -> 1.101,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,125,357,min/max swap,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,128,65,4 -> 5,выжил,эквивалентен,"эквивалентен: ставки таблицы ст. 577 с двумя знаками, 85 процентов дают не более 4 знаков (tests/test_mutants_v3_b105_prop_land_transport.py::test_cr_577_okruglenie_stavki_centra_ekvivalentno)"
+nk/land/tax.py,130,67,4 -> 5,выжил,эквивалентен,эквивалентен: то же для 75 процентов (тот же тест)
+nk/land/tax.py,146,348,12 -> 13,выжил,эквивалентен,"эквивалентен: второй член с (13, 1) не нужен, равенство (12, 1) уже входит в первый член «<= (12, 1)»"
+nk/land/tax.py,157,111,27 -> 28,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,158,111,28 -> 29,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,159,111,29 -> 30,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,160,111,30 -> 31,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,163,136,27 -> 28,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,164,136,28 -> 29,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,165,136,29 -> 30,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/land/tax.py,168,276,Mult -> Div,выжил,убит тестом,"tests/test_mutants_v3_b105_prop_land_transport.py (часть 8; перепрогон 173 мест land/tax 09.12.2026: выжило 4, все эквивалентны)"
+nk/property/individual.py,1,6,450000000 -> 450000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,4,7,0.65 -> 0.7160000000000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,13,11,1 -> 2,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,14,11,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,17,11,5 -> 6,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,18,11,6 -> 7,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,19,11,0.7 -> 0.771,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,20,11,0.8 -> 0.8810000000000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,23,11,3.3 -> 3.631,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,24,11,6.6 -> 7.261,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,26,12,1.0 -> 1.101,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,27,12,0.9 -> 0.9910000000000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,31,14,1.0 -> 1.101,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,32,14,1.05 -> 1.1560000000000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,33,14,1.0 -> 1.101,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,34,14,1.05 -> 1.1560000000000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,36,15,0.6 -> 0.661,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,37,15,0.7 -> 0.771,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,38,15,1.0 -> 1.101,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,39,15,0.6 -> 0.661,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,40,15,0.75 -> 0.8260000000000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,41,15,0.85 -> 0.936,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,42,16,0.75 -> 0.8260000000000001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,43,16,0.95 -> 1.0459999999999998,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,44,16,0.6 -> 0.661,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,47,17,0.98 -> 1.079,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,48,17,0.95 -> 1.0459999999999998,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,68,177,Gt -> GtE,выжил,эквивалентен,"abs(local_adj) > 0.5 + 1e-12: граница на 1e-12 выше 0,5, ровно 0,5 допускается при любом знаке сравнения; практически эквивалентен (часть 9)"
+nk/property/individual.py,75,252,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_individual_tablicy.py (часть 9: таблицы ст. 600 по тексту; округление чтения Б 8 373 110: 1 879,55 против 1 879,56)"
+nk/property/individual.py,77,317,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/property/individual.py,153,58,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/property/individual.py,165,128,Mult -> Div,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/property/individual.py,168,133,2 -> 3,выжил,убит тестом,tests/test_mutants_v3_b105_transport_individual_rest.py (часть 15: ст. 565 п. 4 при 2600 куб. см 700 тг; ст. 563 п. 3 пп. 2) 1000 га и 100 кВт 10 единиц; ст. 600 п. 3 округление до тиына; перепрогон на HEAD: убит)
+nk/property/individual.py,169,146,Gt -> GtE,выжил,эквивалентен,"допуск 1e-9 в проверке суммы долей: строгое или нестрогое сравнение различается только при |сумма - 1| ровно 1e-9, число из текста нормы не затронуто (ст. 600 п. 10 требует сумму долей 1)"
+nk/property/individual.py,175,192,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/property/individual.py,181,199,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,59,16,1100 -> 1101,выжил,эквивалентен,"нижняя граница 1100 градации 1101-1500 в CAR_GRADES используется только в надбавке ст. 565 п. 4, а она начисляется свыше 1500 куб. см (CAR_SURCHARGE_FROM_CC): для градации 1101-1500 нижняя граница не читается, результат тот же"
+nk/transport/tax.py,68,16,2500 -> 2501,выжил,убит тестом,tests/test_mutants_v3_b105_transport_individual_rest.py (часть 15: ст. 565 п. 4 при 2600 куб. см 700 тг; ст. 563 п. 3 пп. 2) 1000 га и 100 кВт 10 единиц; ст. 600 п. 3 округление до тиына; перепрогон на HEAD: убит)
+nk/transport/tax.py,71,16,3000 -> 3001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,115,117,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,117,125,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,118,129,LtE -> Lt,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,120,136,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,130,157,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,136,183,1000.0 -> 1100.001,выжил,убит тестом,tests/test_mutants_v3_b105_transport_individual_rest.py (часть 15: ст. 565 п. 4 при 2600 куб. см 700 тг; ст. 563 п. 3 пп. 2) 1000 га и 100 кВт 10 единиц; ст. 600 п. 3 округление до тиына; перепрогон на HEAD: убит)
+nk/transport/tax.py,137,185,Lt -> LtE,выжил,эквивалентен,"units < 1 и units <= 1: при units = 1 ветка else даёт round_units(1.0) = 1.0, как и ветка «менее одной единицы» (1.0), результат тот же"
+nk/transport/tax.py,139,193,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,140,195,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,142,197,Gt -> GtE,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,147,215,1 -> 2,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,148,215,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,151,270,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,154,284,Gt -> GtE,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,159,292,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,165,316,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/transport/tax.py,173,82,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (часть 11: граничные и округляющие нормы ст. 563, 565, 566, 597, 600, 602; перепрогон на HEAD: убит)"
+nk/property/individual.py,171,170,LtE -> Lt,выжил,эквивалентен,шкала ст. 602 п. 1 непрерывна на каждой границе строки (test_st602_p1_scale_is_continuous_at_every_boundary): <= или < при value == hi даёт то же число
+nk/property/individual.py,183,205,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,185,212,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,188,222,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,192,254,LtE -> Lt,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,208,310,0.06 -> 0.067,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,210,310,0.1 -> 0.11100000000000002,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,212,310,0.18 -> 0.199,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,214,310,0.12 -> 0.133,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,216,310,0.1 -> 0.11100000000000002,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,220,310,0.29 -> 0.32,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,221,316,Mult -> Div,выжил,эквивалентен,"(h+1)/0,6180339887 = (h+1) x 1,6180339887 = (h+1) x 0,6180339887 + (h+1): дробная часть та же (1/ф = ф - 1)"
+nk/property/individual.py,223,320,Lt -> LtE,выжил,эквивалентен,"u == acc только при точном совпадении иррационального u с суммой долей, на практике не бывает"
+nk/property/individual.py,224,322,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,226,63,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,235,146,1e-09 -> 0.0010000011,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,237,151,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,238,177,0.5 -> 0.551,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,239,177,1e-12 -> 0.0010000000011,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,245,187,LtE -> Lt,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,258,230,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,259,246,0.0 -> 0.001,выжил,эквивалентен,"used 0,001 у переданных в аренду уменьшает налог меньше чем на 0,00003, после округления до тиын числа те же"
+nk/property/individual.py,260,254,0 -> 1,выжил,эквивалентен,"объект до 1 тенге: налог 0,05 % = 0,0005 округляется до 0,00, пропуск или расчёт дают 0"
+nk/property/individual.py,262,274,2 -> 3,выжил,эквивалентен,"сумма налогов, уже округлённых до тиын, не имеет третьего знака, round 3 то же"
+nk/property/individual.py,269,10,21 -> 22,выжил,эквивалентен,"range(4, 21) -> range(4, 22): строка 21 перекрывается явной записью 21: 12_000 в том же словаре"
+nk/property/individual.py,273,30,1000 -> 1001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,283,171,2 -> 3,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,284,187,Sub -> Add,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,285,187,Add -> Sub,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,304,187,0.2 -> 0.22100000000000003,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,305,187,1e-12 -> 0.0010000000011,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/property/individual.py,306,187,1e-12 -> 0.0010000000011,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,199,234,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,208,314,2 -> 3,выжил,эквивалентен,"round(total, 2) при idx None: слагаемые уже округлены до тиын, сумма с двумя знаками не меняется от round 3"
+nk/transport/tax.py,237,240,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,243,257,Lt -> LtE,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,246,253,0 -> 1,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,248,256,0.0 -> 0.001,выжил,эквивалентен,"avg_kw == 0: units 0,0 или 0,001 оба меньше 1, ветка «один грузовой с наименьшей мощностью» та же"
+nk/transport/tax.py,249,257,1 -> 2,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,250,258,min/max swap,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,257,266,LtE -> Lt,выжил,эквивалентен,"u <= 0 и u < 0: при u = 0 цикл продолжается, следующий take = min(1.0, 0) = 0, exempt += 0,0, результат тот же"
+nk/transport/tax.py,259,242,LtE -> Lt,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,261,249,And -> Or,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,262,261,GtE -> Gt,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,263,261,Add -> Sub,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,268,248,LtE -> Lt,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,271,261,0.5 -> 0.551,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,272,261,1 -> 2,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/transport/tax.py,273,248,2500 -> 2501,выжил,убит тестом,"tests/test_mutants_v3_b105_transport_individual_rest.py (части 11-12: нормы ст. 563, 565, 566, 597, 600, 602-604; перепрогон на HEAD: убит)"
+nk/ipn/worker.py,6,44,LtE -> Lt,выжил,эквивалентен,"taxable = 0: обе ветки дают 0,0 (lo = 0, hi = 0)"
+nk/ipn/worker.py,10,77,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_worker_rest.py
+nk/ipn/worker.py,18,44,0 -> 1,выжил,убит тестом,tests/test_mutants_v3_b105_worker_rest.py
+nk/ipn/worker.py,40,82,min/max swap,выжил,убит тестом,tests/test_mutants_v3_b105_worker_rest.py
+nk/ipn/worker.py,50,82,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_worker_rest.py
+nk/ipn/worker.py,57,82,1 -> 2,выжил,убит тестом,tests/test_mutants_v3_b105_worker_rest.py
+nk/ipn/worker.py,61,86,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_worker_rest.py
+nk/nds/exempt_list.py,55,116,2026 -> 2027,выжил,эквивалентен,"умолчание year = 2026 или 2027 при проверке year >= 2029 (пп. 11) п. 1 ст. 479, до 01.01.2029): оба года ниже 2029, результат тот же"
+nk/admin/vat_refund.py,13,23,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,17,52,0.0 -> 0.001,выжил,эквивалентен,"project_cost = 0,0 или 0,001: обе величины ниже порога 150 000 000 МРП x МРП, график 'installments_20' тот же"
+nk/admin/vat_refund.py,38,194,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,39,194,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,40,194,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,44,213,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,49,237,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,50,237,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,63,91,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,74,141,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,104,28,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,110,103,0.0 -> 0.001,выжил,убит тестом,tests/test_mutants_v3_b105_vat_refund_rest.py
+nk/admin/vat_refund.py,116,140,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,124,203,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,125,203,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,128,228,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,136,27,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,143,94,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,150,198,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,151,229,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,152,243,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,153,264,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/admin/vat_refund.py,156,94,0.0 -> 0.001,выжил,убит тестом,"tests/test_mutants_v3_b105_vat_refund_rest.py (часть 15: отрицательные входы у нижней границы 0 по ст. 120 п. 3, ст. 121, ст. 122 п. 2, ст. 124 п. 3, ст. 125 п. 3, ст. 126 п. 1, 2, ст. 129 п. 2, ст. 131 п. 2; перепрогон на HEAD: убит)"
+nk/regimes/core.py,14,91,GtE -> Gt,выжил,эквивалентен,"довод: farm_adjustment_carryback при after == 0 возвращает (0.0, -0.0) вместо (0.0, 0.0), -0.0 == 0.0, значения равны; НК ст. 729 п. 5, при after == 0 перенос на прежний период равен нулю в обеих ветках"
+nk/regimes/core.py,26,109,0.0 -> 0.001,выжил,эквивалентен,"довод: параметр given_away не участвует в расчёте farm_income (НК ст. 729 п. 4: безвозмездно переданное для передающего доходом не является, параметр только для явности), умолчание ни на что не влияет"
+nk/regimes/rules.py,31,134,GtE -> Gt,выжил,эквивалентен,"довод: simplified_income_with_carryback при after == 0 возвращает (0.0, -0.0) вместо (0.0, 0.0), -0.0 == 0.0; НК ст. 724 п. 7, перенос при нулевом остатке равен нулю в обеих ветках"

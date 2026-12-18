@@ -1,0 +1,393 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" width="1800" height="1000" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1800" height="1000" fill="#0d1117"/>
+<text x="40" y="46" font-size="26" fill="#c9d1d9" font-weight="bold">Карта отсылок: НДС (раздел 7, главы 44-52)</text>
+<text x="40" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">87</text>
+<text x="40" y="128" font-size="14" fill="#8b949e">статей</text>
+<text x="327" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">895</text>
+<text x="327" y="128" font-size="14" fill="#8b949e">норм</text>
+<text x="613" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">145</text>
+<text x="613" y="128" font-size="14" fill="#8b949e">отсылок внутри</text>
+<text x="900" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">52</text>
+<text x="900" y="128" font-size="14" fill="#8b949e">отсылок наружу</text>
+<text x="1187" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">44</text>
+<text x="1187" y="128" font-size="14" fill="#8b949e">отсылок извне</text>
+<text x="1473" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">31</text>
+<text x="1473" y="128" font-size="14" fill="#8b949e">находок</text>
+<rect x="70.3" y="160" width="96.5" height="610" fill="#161b22"/>
+<text x="118.6" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 44</text>
+<text x="253.7" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 45</text>
+<rect x="340.6" y="160" width="115.8" height="610" fill="#161b22"/>
+<text x="398.5" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 46</text>
+<text x="524.0" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 47</text>
+<rect x="591.5" y="160" width="115.8" height="610" fill="#161b22"/>
+<text x="649.4" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 48</text>
+<text x="813.5" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 49</text>
+<rect x="919.7" y="160" width="212.3" height="610" fill="#161b22"/>
+<text x="1025.8" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 50</text>
+<text x="1218.8" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 51</text>
+<rect x="1305.7" y="160" width="444.0" height="610" fill="#161b22"/>
+<text x="1527.7" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 52</text>
+<line x1="60" y1="640" x2="1760" y2="640" stroke="#30363d"/>
+<g fill="none" stroke="#d29922">
+<path d="M 118.6 640 A 9.7 9.7 0 0 1 137.9 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 118.6 640 A 48.3 48.3 0 0 1 215.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 137.9 640 A 86.9 86.9 0 0 1 311.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 137.9 640 A 231.6 231.6 0 0 1 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 137.9 640 A 627.3 430.0 0 0 1 1392.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 157.2 640 A 270.2 270.2 0 0 1 697.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 176.5 640 A 212.3 212.3 0 0 1 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 195.8 640 A 38.6 38.6 0 0 0 118.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 195.8 640 A 86.9 86.9 0 0 1 369.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 215.1 640 A 19.3 19.3 0 0 0 176.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 215.1 640 A 193.0 193.0 0 0 1 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 215.1 640 A 617.7 430.0 0 0 1 1450.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 234.4 640 A 501.9 430.0 0 0 1 1238.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 330.9 640 A 106.2 106.2 0 0 0 118.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 330.9 640 A 57.9 57.9 0 0 0 215.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 330.9 640 A 135.1 135.1 0 0 1 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 350.2 640 A 9.7 9.7 0 0 1 369.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 350.2 640 A 19.3 19.3 0 0 1 388.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 369.5 640 A 96.5 96.5 0 0 0 176.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 369.5 640 A 86.9 86.9 0 0 0 195.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 369.5 640 A 19.3 19.3 0 0 0 330.9 640" stroke-width="2.10" opacity="0.22"/>
+<path d="M 369.5 640 A 115.8 115.8 0 0 1 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 388.8 640 A 86.9 86.9 0 0 0 215.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 408.1 640 A 106.2 106.2 0 0 0 195.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 466.0 640 A 67.6 67.6 0 0 1 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 524.0 640 A 318.5 318.5 0 0 1 1160.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 581.9 640 A 482.6 430.0 0 0 1 1547.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 601.2 640 A 19.3 19.3 0 0 0 562.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 601.2 640 A 48.3 48.3 0 0 1 697.7 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 601.2 640 A 492.2 430.0 0 0 1 1585.6 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 678.4 640 A 38.6 38.6 0 0 0 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 717.0 640 A 318.5 318.5 0 0 0 80.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 717.0 640 A 299.2 299.2 0 0 0 118.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 717.0 640 A 9.7 9.7 0 0 1 736.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 717.0 640 A 125.5 125.5 0 0 1 967.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 736.3 640 A 328.1 328.1 0 0 0 80.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 736.3 640 A 173.7 173.7 0 0 1 1083.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 736.3 640 A 472.9 430.0 0 0 1 1682.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 755.6 640 A 19.3 19.3 0 0 0 717.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 755.6 640 A 19.3 19.3 0 0 1 794.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 755.6 640 A 67.6 67.6 0 0 1 890.7 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 755.6 640 A 96.5 96.5 0 0 1 948.6 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 794.2 640 A 299.2 299.2 0 0 0 195.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 794.2 640 A 193.0 193.0 0 0 0 408.1 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 794.2 640 A 77.2 77.2 0 0 0 639.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 794.2 640 A 29.0 29.0 0 0 0 736.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 794.2 640 A 9.7 9.7 0 0 1 813.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 794.2 640 A 48.3 48.3 0 0 1 890.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 813.5 640 A 48.3 48.3 0 0 0 717.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 832.8 640 A 57.9 57.9 0 0 0 717.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 832.8 640 A 19.3 19.3 0 0 0 794.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 832.8 640 A 9.7 9.7 0 0 0 813.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 852.1 640 A 125.5 125.5 0 0 0 601.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 852.1 640 A 9.7 9.7 0 0 1 871.4 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 871.4 640 A 9.7 9.7 0 0 0 852.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 871.4 640 A 9.7 9.7 0 0 1 890.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 890.7 640 A 125.5 125.5 0 0 0 639.8 640" stroke-width="2.10" opacity="0.22"/>
+<path d="M 890.7 640 A 67.6 67.6 0 0 0 755.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 890.7 640 A 19.3 19.3 0 0 0 852.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 910.0 640 A 19.3 19.3 0 0 0 871.4 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 929.3 640 A 135.1 135.1 0 0 0 659.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 948.6 640 A 231.6 231.6 0 0 0 485.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 948.6 640 A 183.4 183.4 0 0 0 581.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 948.6 640 A 115.8 115.8 0 0 0 717.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 967.9 640 A 318.5 318.5 0 0 0 330.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 967.9 640 A 19.3 19.3 0 0 0 929.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 967.9 640 A 57.9 57.9 0 0 1 1083.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1006.5 640 A 144.8 144.8 0 0 0 717.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1025.8 640 A 106.2 106.2 0 0 1 1238.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1064.4 640 A 415.0 415.0 0 0 0 234.4 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1064.4 640 A 86.9 86.9 0 0 1 1238.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1083.7 640 A 67.6 67.6 0 0 0 948.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1083.7 640 A 9.7 9.7 0 0 1 1103.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1103.0 640 A 347.4 347.4 0 0 0 408.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1103.0 640 A 77.2 77.2 0 0 0 948.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1141.6 640 A 115.8 115.8 0 0 0 910.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1141.6 640 A 9.7 9.7 0 0 1 1160.9 640" stroke-width="1.89" opacity="0.22"/>
+<path d="M 1160.9 640 A 405.3 405.3 0 0 0 350.2 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1160.9 640 A 279.9 279.9 0 0 0 601.2 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 1160.9 640 A 231.6 231.6 0 0 0 697.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1199.5 640 A 559.8 430.0 0 0 0 80.0 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 1199.5 640 A 19.3 19.3 0 0 1 1238.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1238.1 640 A 106.2 106.2 0 0 0 1025.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1257.4 640 A 588.7 430.0 0 0 0 80.0 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 1276.7 640 A 598.4 430.0 0 0 0 80.0 640" stroke-width="1.89" opacity="0.22"/>
+<path d="M 1276.7 640 A 67.6 67.6 0 0 1 1411.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1276.7 640 A 202.7 202.7 0 0 1 1682.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1296.0 640 A 135.1 135.1 0 0 0 1025.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1315.3 640 A 77.2 77.2 0 0 0 1160.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1334.7 640 A 627.3 430.0 0 0 0 80.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1354.0 640 A 9.7 9.7 0 0 1 1373.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1373.3 640 A 598.4 430.0 0 0 0 176.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1373.3 640 A 444.0 430.0 0 0 0 485.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1373.3 640 A 9.7 9.7 0 0 1 1392.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1373.3 640 A 106.2 106.2 0 0 1 1585.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1392.6 640 A 540.5 430.0 0 0 0 311.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1411.9 640 A 48.3 48.3 0 0 0 1315.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1450.5 640 A 144.8 144.8 0 0 0 1160.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1450.5 640 A 67.6 67.6 0 0 0 1315.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1450.5 640 A 19.3 19.3 0 0 0 1411.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1450.5 640 A 115.8 115.8 0 0 1 1682.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1508.4 640 A 463.3 430.0 0 0 0 581.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1527.7 640 A 521.2 430.0 0 0 0 485.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1547.0 640 A 193.0 193.0 0 0 0 1160.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1547.0 640 A 9.7 9.7 0 0 1 1566.3 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1566.3 640 A 492.2 430.0 0 0 0 581.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1566.3 640 A 202.7 202.7 0 0 0 1160.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1566.3 640 A 29.0 29.0 0 0 0 1508.4 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1585.6 640 A 444.0 430.0 0 0 0 697.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1585.6 640 A 96.5 96.5 0 0 0 1392.6 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1604.9 640 A 77.2 77.2 0 0 0 1450.5 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1662.8 640 A 9.7 9.7 0 0 1 1682.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1682.1 640 A 202.7 202.7 0 0 0 1276.7 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1682.1 640 A 115.8 115.8 0 0 0 1450.5 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 1682.1 640 A 48.3 48.3 0 0 0 1585.6 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 1682.1 640 A 19.3 19.3 0 0 0 1643.5 640" stroke-width="1.63" opacity="0.22"/>
+<path d="M 1682.1 640 A 29.0 29.0 0 0 1 1740.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1701.4 640 A 270.2 270.2 0 0 0 1160.9 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1701.4 640 A 241.3 241.3 0 0 0 1218.8 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1701.4 640 A 96.5 96.5 0 0 0 1508.4 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1720.7 640 A 9.7 9.7 0 0 1 1740.0 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1740.0 640 A 29.0 29.0 0 0 0 1682.1 640" stroke-width="1.30" opacity="0.22"/>
+<path d="M 1740.0 640 A 9.7 9.7 0 0 0 1720.7 640" stroke-width="1.30" opacity="0.22"/>
+</g>
+<g stroke="#8b949e" stroke-width="1.2" opacity="0.65">
+<line x1="80.0" y1="644" x2="80.0" y2="658.6"/>
+<line x1="118.6" y1="644" x2="118.6" y2="658.6"/>
+<line x1="215.1" y1="644" x2="215.1" y2="667.1"/>
+<line x1="330.9" y1="644" x2="330.9" y2="667.1"/>
+<line x1="350.2" y1="644" x2="350.2" y2="658.6"/>
+<line x1="369.5" y1="644" x2="369.5" y2="667.1"/>
+<line x1="427.4" y1="644" x2="427.4" y2="658.6"/>
+<line x1="581.9" y1="644" x2="581.9" y2="658.6"/>
+<line x1="601.2" y1="644" x2="601.2" y2="710.0"/>
+<line x1="678.4" y1="644" x2="678.4" y2="667.1"/>
+<line x1="697.7" y1="644" x2="697.7" y2="658.6"/>
+<line x1="717.0" y1="644" x2="717.0" y2="667.1"/>
+<line x1="755.6" y1="644" x2="755.6" y2="667.1"/>
+<line x1="794.2" y1="644" x2="794.2" y2="658.6"/>
+<line x1="813.5" y1="644" x2="813.5" y2="667.1"/>
+<line x1="852.1" y1="644" x2="852.1" y2="667.1"/>
+<line x1="871.4" y1="644" x2="871.4" y2="658.6"/>
+<line x1="890.7" y1="644" x2="890.7" y2="667.1"/>
+<line x1="929.3" y1="644" x2="929.3" y2="667.1"/>
+<line x1="948.6" y1="644" x2="948.6" y2="675.7"/>
+<line x1="967.9" y1="644" x2="967.9" y2="675.7"/>
+<line x1="987.2" y1="644" x2="987.2" y2="658.6"/>
+<line x1="1103.0" y1="644" x2="1103.0" y2="667.1"/>
+<line x1="1199.5" y1="644" x2="1199.5" y2="658.6"/>
+<line x1="1218.8" y1="644" x2="1218.8" y2="658.6"/>
+<line x1="1296.0" y1="644" x2="1296.0" y2="658.6"/>
+<line x1="1547.0" y1="644" x2="1547.0" y2="675.7"/>
+<line x1="1624.2" y1="644" x2="1624.2" y2="658.6"/>
+<line x1="1662.8" y1="644" x2="1662.8" y2="658.6"/>
+</g>
+<g fill="#d29922" fill-opacity="0.9">
+<circle cx="80.0" cy="640" r="5.87"><title>ст. 447, входящих: 6</title></circle>
+<circle cx="99.3" cy="640" r="2.20"><title>ст. 448, входящих: 0</title></circle>
+<circle cx="118.6" cy="640" r="4.80"><title>ст. 449, входящих: 3</title></circle>
+<circle cx="137.9" cy="640" r="3.70"><title>ст. 450, входящих: 1</title></circle>
+<circle cx="157.2" cy="640" r="2.20"><title>ст. 451, входящих: 0</title></circle>
+<circle cx="176.5" cy="640" r="4.80"><title>ст. 452, входящих: 3</title></circle>
+<circle cx="195.8" cy="640" r="4.80"><title>ст. 453, входящих: 3</title></circle>
+<circle cx="215.1" cy="640" r="4.80"><title>ст. 454, входящих: 3</title></circle>
+<circle cx="234.4" cy="640" r="3.70"><title>ст. 455, входящих: 1</title></circle>
+<circle cx="253.7" cy="640" r="2.20"><title>ст. 456, входящих: 0</title></circle>
+<circle cx="273.0" cy="640" r="2.20"><title>ст. 457, входящих: 0</title></circle>
+<circle cx="292.3" cy="640" r="2.20"><title>ст. 458, входящих: 0</title></circle>
+<circle cx="311.6" cy="640" r="4.32"><title>ст. 459, входящих: 2</title></circle>
+<circle cx="330.9" cy="640" r="4.32"><title>ст. 460, входящих: 2</title></circle>
+<circle cx="350.2" cy="640" r="3.70"><title>ст. 461, входящих: 1</title></circle>
+<circle cx="369.5" cy="640" r="4.32"><title>ст. 462, входящих: 2</title></circle>
+<circle cx="388.8" cy="640" r="3.70"><title>ст. 463, входящих: 1</title></circle>
+<circle cx="408.1" cy="640" r="4.32"><title>ст. 464, входящих: 2</title></circle>
+<circle cx="427.4" cy="640" r="2.20"><title>ст. 465, входящих: 0</title></circle>
+<circle cx="446.7" cy="640" r="2.20"><title>ст. 466, входящих: 0</title></circle>
+<circle cx="466.0" cy="640" r="2.20"><title>ст. 467, входящих: 0</title></circle>
+<circle cx="485.3" cy="640" r="4.80"><title>ст. 468, входящих: 3</title></circle>
+<circle cx="504.7" cy="640" r="2.20"><title>ст. 469, входящих: 0</title></circle>
+<circle cx="524.0" cy="640" r="2.20"><title>ст. 470, входящих: 0</title></circle>
+<circle cx="543.3" cy="640" r="2.20"><title>ст. 471, входящих: 0</title></circle>
+<circle cx="562.6" cy="640" r="3.70"><title>ст. 472, входящих: 1</title></circle>
+<circle cx="581.9" cy="640" r="4.80"><title>ст. 473, входящих: 3</title></circle>
+<circle cx="601.2" cy="640" r="6.70"><title>ст. 474, входящих: 9</title></circle>
+<circle cx="620.5" cy="640" r="2.20"><title>ст. 475, входящих: 0</title></circle>
+<circle cx="639.8" cy="640" r="4.32"><title>ст. 476, входящих: 2</title></circle>
+<circle cx="659.1" cy="640" r="3.70"><title>ст. 477, входящих: 1</title></circle>
+<circle cx="678.4" cy="640" r="2.20"><title>ст. 478, входящих: 0</title></circle>
+<circle cx="697.7" cy="640" r="5.20"><title>ст. 479, входящих: 4</title></circle>
+<circle cx="717.0" cy="640" r="5.55"><title>ст. 480, входящих: 5</title></circle>
+<circle cx="736.3" cy="640" r="4.32"><title>ст. 481, входящих: 2</title></circle>
+<circle cx="755.6" cy="640" r="3.70"><title>ст. 482, входящих: 1</title></circle>
+<circle cx="774.9" cy="640" r="2.20"><title>ст. 483, входящих: 0</title></circle>
+<circle cx="794.2" cy="640" r="4.32"><title>ст. 484, входящих: 2</title></circle>
+<circle cx="813.5" cy="640" r="4.32"><title>ст. 485, входящих: 2</title></circle>
+<circle cx="832.8" cy="640" r="2.20"><title>ст. 486, входящих: 0</title></circle>
+<circle cx="852.1" cy="640" r="4.32"><title>ст. 487, входящих: 2</title></circle>
+<circle cx="871.4" cy="640" r="4.32"><title>ст. 488, входящих: 2</title></circle>
+<circle cx="890.7" cy="640" r="4.80"><title>ст. 489, входящих: 3</title></circle>
+<circle cx="910.0" cy="640" r="3.70"><title>ст. 490, входящих: 1</title></circle>
+<circle cx="929.3" cy="640" r="3.70"><title>ст. 491, входящих: 1</title></circle>
+<circle cx="948.6" cy="640" r="4.80"><title>ст. 492, входящих: 3</title></circle>
+<circle cx="967.9" cy="640" r="3.70"><title>ст. 493, входящих: 1</title></circle>
+<circle cx="987.2" cy="640" r="2.20"><title>ст. 494, входящих: 0</title></circle>
+<circle cx="1006.5" cy="640" r="2.20"><title>ст. 495, входящих: 0</title></circle>
+<circle cx="1025.8" cy="640" r="4.32"><title>ст. 496, входящих: 2</title></circle>
+<circle cx="1045.1" cy="640" r="2.20"><title>ст. 497, входящих: 0</title></circle>
+<circle cx="1064.4" cy="640" r="2.20"><title>ст. 498, входящих: 0</title></circle>
+<circle cx="1083.7" cy="640" r="4.32"><title>ст. 499, входящих: 2</title></circle>
+<circle cx="1103.0" cy="640" r="3.70"><title>ст. 500, входящих: 1</title></circle>
+<circle cx="1122.3" cy="640" r="2.20"><title>ст. 501, входящих: 0</title></circle>
+<circle cx="1141.6" cy="640" r="2.20"><title>ст. 502, входящих: 0</title></circle>
+<circle cx="1160.9" cy="640" r="6.17"><title>ст. 503, входящих: 7</title></circle>
+<circle cx="1180.2" cy="640" r="2.20"><title>ст. 504, входящих: 0</title></circle>
+<circle cx="1199.5" cy="640" r="2.20"><title>ст. 505, входящих: 0</title></circle>
+<circle cx="1218.8" cy="640" r="3.70"><title>ст. 506, входящих: 1</title></circle>
+<circle cx="1238.1" cy="640" r="5.20"><title>ст. 507, входящих: 4</title></circle>
+<circle cx="1257.4" cy="640" r="2.20"><title>ст. 508, входящих: 0</title></circle>
+<circle cx="1276.7" cy="640" r="3.70"><title>ст. 509, входящих: 1</title></circle>
+<circle cx="1296.0" cy="640" r="2.20"><title>ст. 510, входящих: 0</title></circle>
+<circle cx="1315.3" cy="640" r="4.32"><title>ст. 511, входящих: 2</title></circle>
+<circle cx="1334.7" cy="640" r="2.20"><title>ст. 512, входящих: 0</title></circle>
+<circle cx="1354.0" cy="640" r="2.20"><title>ст. 513, входящих: 0</title></circle>
+<circle cx="1373.3" cy="640" r="3.70"><title>ст. 514, входящих: 1</title></circle>
+<circle cx="1392.6" cy="640" r="4.80"><title>ст. 515, входящих: 3</title></circle>
+<circle cx="1411.9" cy="640" r="4.32"><title>ст. 516, входящих: 2</title></circle>
+<circle cx="1431.2" cy="640" r="2.20"><title>ст. 517, входящих: 0</title></circle>
+<circle cx="1450.5" cy="640" r="4.80"><title>ст. 518, входящих: 3</title></circle>
+<circle cx="1469.8" cy="640" r="2.20"><title>ст. 519, входящих: 0</title></circle>
+<circle cx="1489.1" cy="640" r="2.20"><title>ст. 520, входящих: 0</title></circle>
+<circle cx="1508.4" cy="640" r="4.32"><title>ст. 521, входящих: 2</title></circle>
+<circle cx="1527.7" cy="640" r="2.20"><title>ст. 522, входящих: 0</title></circle>
+<circle cx="1547.0" cy="640" r="3.70"><title>ст. 523, входящих: 1</title></circle>
+<circle cx="1566.3" cy="640" r="3.70"><title>ст. 524, входящих: 1</title></circle>
+<circle cx="1585.6" cy="640" r="4.80"><title>ст. 525, входящих: 3</title></circle>
+<circle cx="1604.9" cy="640" r="2.20"><title>ст. 526, входящих: 0</title></circle>
+<circle cx="1624.2" cy="640" r="2.20"><title>ст. 527, входящих: 0</title></circle>
+<circle cx="1643.5" cy="640" r="3.70"><title>ст. 528, входящих: 1</title></circle>
+<circle cx="1662.8" cy="640" r="2.20"><title>ст. 529, входящих: 0</title></circle>
+<circle cx="1682.1" cy="640" r="5.55"><title>ст. 530, входящих: 5</title></circle>
+<circle cx="1701.4" cy="640" r="2.20"><title>ст. 531, входящих: 0</title></circle>
+<circle cx="1720.7" cy="640" r="3.70"><title>ст. 532, входящих: 1</title></circle>
+<circle cx="1740.0" cy="640" r="4.32"><title>ст. 533, входящих: 2</title></circle>
+</g>
+<circle cx="80.0" cy="640" r="9.4" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.2-31: ст. 447</title></circle>
+<circle cx="137.9" cy="640" r="7.2" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н3.7-41: ст. 450</title></circle>
+<circle cx="195.8" cy="640" r="8.3" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-53: ст. 453</title></circle>
+<circle cx="215.1" cy="640" r="8.3" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.2-31: ст. 454</title></circle>
+<circle cx="330.9" cy="640" r="7.8" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н3.5-39: ст. 460</title></circle>
+<circle cx="330.9" cy="640" r="11.0" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.9-RK460-1: ст. 460</title></circle>
+<circle cx="369.5" cy="640" r="7.8" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-71: ст. 462</title></circle>
+<circle cx="408.1" cy="640" r="7.8" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.9-104: ст. 464</title></circle>
+<circle cx="485.3" cy="640" r="8.3" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-37: ст. 468</title></circle>
+<circle cx="601.2" cy="640" r="10.2" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.6-40: ст. 474</title></circle>
+<circle cx="678.4" cy="640" r="5.7" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н3.5-39: ст. 478</title></circle>
+<circle cx="717.0" cy="640" r="9.1" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-29: ст. 480</title></circle>
+<circle cx="794.2" cy="640" r="7.8" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н3.4-28: ст. 484</title></circle>
+<circle cx="871.4" cy="640" r="7.8" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.7-13: ст. 488</title></circle>
+<circle cx="910.0" cy="640" r="7.2" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н3.7-4: ст. 490</title></circle>
+<circle cx="929.3" cy="640" r="7.2" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-30: ст. 491</title></circle>
+<circle cx="929.3" cy="640" r="10.4" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-9: ст. 491</title></circle>
+<circle cx="948.6" cy="640" r="8.3" fill="none" stroke="#ff9f43" stroke-width="1.6"><title>Н3.9-209-1: ст. 492</title></circle>
+<circle cx="967.9" cy="640" r="7.2" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-29: ст. 493</title></circle>
+<circle cx="967.9" cy="640" r="10.4" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н3.2-21: ст. 493</title></circle>
+<circle cx="1025.8" cy="640" r="7.8" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н-28: ст. 496</title></circle>
+<circle cx="1083.7" cy="640" r="7.8" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-29: ст. 499</title></circle>
+<circle cx="1160.9" cy="640" r="9.7" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н-11: ст. 503</title></circle>
+<circle cx="1160.9" cy="640" r="12.9" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-2: ст. 503</title></circle>
+<circle cx="1160.9" cy="640" r="16.1" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-37: ст. 503</title></circle>
+<circle cx="1160.9" cy="640" r="19.3" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-71: ст. 503</title></circle>
+<circle cx="1218.8" cy="640" r="7.2" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.5-8: ст. 506</title></circle>
+<circle cx="1276.7" cy="640" r="7.2" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.2-31: ст. 509</title></circle>
+<circle cx="1296.0" cy="640" r="5.7" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н-28: ст. 510</title></circle>
+<circle cx="1296.0" cy="640" r="8.9" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.1-1: ст. 510</title></circle>
+<circle cx="1296.0" cy="640" r="12.1" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.2-30: ст. 510</title></circle>
+<circle cx="1450.5" cy="640" r="8.3" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.2-31: ст. 518</title></circle>
+<circle cx="1450.5" cy="640" r="11.5" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.2-40: ст. 518</title></circle>
+<circle cx="1450.5" cy="640" r="14.7" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.2-42: ст. 518</title></circle>
+<circle cx="1547.0" cy="640" r="7.2" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н2.2-1: ст. 523</title></circle>
+<circle cx="1566.3" cy="640" r="7.2" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н2-20: ст. 524</title></circle>
+<circle cx="1682.1" cy="640" r="9.1" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.2-42: ст. 530</title></circle>
+<circle cx="1701.4" cy="640" r="5.7" fill="none" stroke="#ff9f43" stroke-width="1.6"><title>Н2-2-20: ст. 531</title></circle>
+<circle cx="1701.4" cy="640" r="8.9" fill="none" stroke="#ff6b81" stroke-width="1.6"><title>Н2-4-46: ст. 531</title></circle>
+<line x1="80.0" y1="650" x2="80.0" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="80.0" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">447</text>
+<line x1="137.9" y1="650" x2="137.9" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="137.9" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">450</text>
+<line x1="195.8" y1="650" x2="195.8" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="195.8" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">453</text>
+<line x1="215.1" y1="650" x2="215.1" y2="794" stroke="#30363d" stroke-width="0.6"/>
+<text x="215.1" y="804" font-size="10" fill="#c9d1d9" text-anchor="middle">454</text>
+<line x1="330.9" y1="650" x2="330.9" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="330.9" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">460</text>
+<line x1="369.5" y1="650" x2="369.5" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="369.5" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">462</text>
+<line x1="408.1" y1="650" x2="408.1" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="408.1" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">464</text>
+<line x1="485.3" y1="650" x2="485.3" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="485.3" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">468</text>
+<line x1="601.2" y1="650" x2="601.2" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="601.2" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">474</text>
+<line x1="678.4" y1="650" x2="678.4" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="678.4" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">478</text>
+<line x1="697.7" y1="650" x2="697.7" y2="794" stroke="#30363d" stroke-width="0.6"/>
+<text x="697.7" y="804" font-size="10" fill="#c9d1d9" text-anchor="middle">479</text>
+<line x1="717.0" y1="650" x2="717.0" y2="808" stroke="#30363d" stroke-width="0.6"/>
+<text x="717.0" y="818" font-size="10" fill="#c9d1d9" text-anchor="middle">480</text>
+<line x1="794.2" y1="650" x2="794.2" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="794.2" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">484</text>
+<line x1="871.4" y1="650" x2="871.4" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="871.4" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">488</text>
+<line x1="910.0" y1="650" x2="910.0" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="910.0" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">490</text>
+<line x1="929.3" y1="650" x2="929.3" y2="794" stroke="#30363d" stroke-width="0.6"/>
+<text x="929.3" y="804" font-size="10" fill="#c9d1d9" text-anchor="middle">491</text>
+<line x1="948.6" y1="650" x2="948.6" y2="808" stroke="#30363d" stroke-width="0.6"/>
+<text x="948.6" y="818" font-size="10" fill="#c9d1d9" text-anchor="middle">492</text>
+<line x1="967.9" y1="650" x2="967.9" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="967.9" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">493</text>
+<line x1="1025.8" y1="650" x2="1025.8" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1025.8" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">496</text>
+<line x1="1083.7" y1="650" x2="1083.7" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1083.7" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">499</text>
+<line x1="1160.9" y1="650" x2="1160.9" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1160.9" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">503</text>
+<line x1="1218.8" y1="650" x2="1218.8" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1218.8" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">506</text>
+<line x1="1276.7" y1="650" x2="1276.7" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1276.7" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">509</text>
+<line x1="1296.0" y1="650" x2="1296.0" y2="794" stroke="#30363d" stroke-width="0.6"/>
+<text x="1296.0" y="804" font-size="10" fill="#c9d1d9" text-anchor="middle">510</text>
+<line x1="1450.5" y1="650" x2="1450.5" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1450.5" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">518</text>
+<line x1="1547.0" y1="650" x2="1547.0" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1547.0" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">523</text>
+<line x1="1566.3" y1="650" x2="1566.3" y2="794" stroke="#30363d" stroke-width="0.6"/>
+<text x="1566.3" y="804" font-size="10" fill="#c9d1d9" text-anchor="middle">524</text>
+<line x1="1682.1" y1="650" x2="1682.1" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1682.1" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">530</text>
+<line x1="1701.4" y1="650" x2="1701.4" y2="794" stroke="#30363d" stroke-width="0.6"/>
+<text x="1701.4" y="804" font-size="10" fill="#c9d1d9" text-anchor="middle">531</text>
+<text x="40" y="872" font-size="13" fill="#8b949e">Узел: статья НК (по порядку номеров, главы чередуют фон). Размер: число статей раздела, ссылающихся на неё. Дуга: отсылка статьи к статье внутри раздела (толщина: число норм-источников).</text>
+<text x="40" y="892" font-size="13" fill="#8b949e">Серая чёрточка вниз: отсылки статьи в другие разделы (длина: число). Кольцо: на статью есть находка, цвет: вид дефекта; подписаны статьи с находками и шесть самых цитируемых.</text>
+<circle cx="45" cy="914" r="5" fill="none" stroke="#ff5555" stroke-width="1.5"/>
+<text x="54" y="918" font-size="12" fill="#8b949e">противоречие (6)</text>
+<circle cx="201" cy="914" r="5" fill="none" stroke="#ff9f43" stroke-width="1.5"/>
+<text x="210" y="918" font-size="12" fill="#8b949e">пробел (2)</text>
+<circle cx="309" cy="914" r="5" fill="none" stroke="#e056fd" stroke-width="1.5"/>
+<text x="318" y="918" font-size="12" fill="#8b949e">отсылка по кругу (0)</text>
+<circle cx="497" cy="914" r="5" fill="none" stroke="#f1c40f" stroke-width="1.5"/>
+<text x="506" y="918" font-size="12" fill="#8b949e">неопределённость (15)</text>
+<circle cx="685" cy="914" r="5" fill="none" stroke="#ff6b81" stroke-width="1.5"/>
+<text x="694" y="918" font-size="12" fill="#8b949e">обрыв у порога (3)</text>
+<circle cx="857" cy="914" r="5" fill="none" stroke="#00d2d3" stroke-width="1.5"/>
+<text x="866" y="918" font-size="12" fill="#8b949e">неравенство форм (0)</text>
+<circle cx="1045" cy="914" r="5" fill="none" stroke="#2ed573" stroke-width="1.5"/>
+<text x="1054" y="918" font-size="12" fill="#8b949e">стимул к дроблению (0)</text>
+<circle cx="1249" cy="914" r="5" fill="none" stroke="#dfe6e9" stroke-width="1.5"/>
+<text x="1258" y="918" font-size="12" fill="#8b949e">иное (13)</text>
+<text x="40" y="944" font-size="13" fill="#c9d1d9">Самые цитируемые внутри раздела: ст. 474 (9), ст. 503 (7), ст. 447 (6), ст. 530 (5), ст. 480 (5).</text>
+<text x="40" y="992" font-size="11" fill="#8b949e">Скрипт tools/make_viz_otsylki.py; числа из docs/pokrytie.csv, docs/v2/pokrytie.csv, docs/svyazi.csv, docs/v2/svyazi.csv, docs/*/nahodki.md (граф как в tools/make_karta.py).</text>
+</svg>

@@ -1,0 +1,39 @@
+# ИПН работника: правила на Catala (шкала, ОПВ, ВОСМС, вычеты)
+Числа только из норм. МРП 4325 и МЗП 85000: закон о республиканском бюджете на 2026-2028, ст. 7.
+
+```catala
+declaration scope Opv:
+  input gross content money
+  output amount content money
+  internal base content money
+
+scope Opv:
+  # Социальный кодекс ст. 249 п. 1 пп. 1): 10% дохода, не более 50 МЗП в месяц
+  definition base equals gross
+  exception definition base under condition gross > $85,000 * 50 consequence equals $85,000 * 50
+  definition amount equals base * 10%
+
+declaration scope Vosms:
+  input gross content money
+  output amount content money
+  internal base content money
+
+scope Vosms:
+  # Закон об ОСМС ст. 28 п. 1 и п. 5-2: 2%, доход не более 20 МЗП в месяц
+  definition base equals gross
+  exception definition base under condition gross > $85,000 * 20 consequence equals $85,000 * 20
+  definition amount equals base * 2%
+
+declaration scope Scale:
+  input taxable content money
+  output tax content money
+  internal threshold content money
+
+scope Scale:
+  # НК ст. 363 пп. 1): 10% до 8500 МРП включительно, свыше: налог с 8500 МРП + 15% с превышения
+  definition threshold equals $4,325 * 8500
+  label zero definition tax equals $0
+  label low exception zero definition tax under condition taxable > $0 consequence equals taxable * 10%
+  exception low definition tax under condition taxable > threshold consequence equals
+    threshold * 10% + (taxable - threshold) * 15%
+```

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="520" fill="#0d1117"/>
+<text x="40" y="38" font-size="22" fill="#c9d1d9" font-weight="bold">Возврат НДС экспортёру: срок по закону и накопленный остаток</text>
+<text x="40" y="64" font-size="14" fill="#8b949e">Фактические сроки возврата по зерну не опубликованы (линии факта нет). Источники вторичные.</text>
+<text x="40" y="100" font-size="13" fill="#c9d1d9">A: срок по закону, дней от конца квартала (красное, нулевой оборот не менее 70%)</text>
+<text x="40" y="118" font-size="11" fill="#8b949e">синяя точка: упрощённый порядок; жёлтый пунктир: РФ, заявительный порядок (допущение)</text>
+<rect x="60" y="292.4" width="38" height="97.6" fill="#d29922" opacity="0.0"/>
+<rect x="60" y="292.4" width="38" height="97.6" fill="#f85149"/>
+<text x="64" y="284.4" font-size="11" fill="#c9d1d9">122</text>
+<text x="64" y="408" font-size="11" fill="#8b949e">2018</text>
+<circle cx="79" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="122" y="292.4" width="38" height="97.6" fill="#d29922" opacity="0.0"/>
+<rect x="122" y="292.4" width="38" height="97.6" fill="#f85149"/>
+<text x="126" y="284.4" font-size="11" fill="#c9d1d9">122</text>
+<text x="126" y="408" font-size="11" fill="#8b949e">2019</text>
+<circle cx="141" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="184" y="292.4" width="38" height="97.6" fill="#d29922" opacity="0.0"/>
+<rect x="184" y="292.4" width="38" height="97.6" fill="#f85149"/>
+<text x="188" y="284.4" font-size="11" fill="#c9d1d9">122</text>
+<text x="188" y="408" font-size="11" fill="#8b949e">2020</text>
+<circle cx="203" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="246" y="270.0" width="38" height="120.0" fill="#d29922" opacity="0.0"/>
+<rect x="246" y="270.0" width="38" height="120.0" fill="#f85149"/>
+<text x="250" y="262.0" font-size="11" fill="#c9d1d9">150</text>
+<text x="250" y="408" font-size="11" fill="#8b949e">2021</text>
+<circle cx="265" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="308" y="270.0" width="38" height="120.0" fill="#d29922" opacity="0.0"/>
+<rect x="308" y="270.0" width="38" height="120.0" fill="#f85149"/>
+<text x="312" y="262.0" font-size="11" fill="#c9d1d9">150</text>
+<text x="312" y="408" font-size="11" fill="#8b949e">2022</text>
+<circle cx="327" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="370" y="270.0" width="38" height="120.0" fill="#d29922" opacity="0.0"/>
+<rect x="370" y="270.0" width="38" height="120.0" fill="#f85149"/>
+<text x="374" y="262.0" font-size="11" fill="#c9d1d9">150</text>
+<text x="374" y="408" font-size="11" fill="#8b949e">2023</text>
+<circle cx="389" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="432" y="270.0" width="38" height="120.0" fill="#d29922" opacity="0.0"/>
+<rect x="432" y="270.0" width="38" height="120.0" fill="#f85149"/>
+<text x="436" y="262.0" font-size="11" fill="#c9d1d9">150</text>
+<text x="436" y="408" font-size="11" fill="#8b949e">2024</text>
+<circle cx="451" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="494" y="270.0" width="38" height="120.0" fill="#d29922" opacity="0.0"/>
+<rect x="494" y="270.0" width="38" height="120.0" fill="#f85149"/>
+<text x="498" y="262.0" font-size="11" fill="#c9d1d9">150</text>
+<text x="498" y="408" font-size="11" fill="#8b949e">2025</text>
+<circle cx="513" cy="337.2" r="5" fill="#58a6ff"/>
+<rect x="556" y="290.0" width="38" height="100.0" fill="#d29922" opacity="0.0"/>
+<rect x="556" y="290.0" width="38" height="100.0" fill="#f85149"/>
+<text x="560" y="282.0" font-size="11" fill="#c9d1d9">125</text>
+<text x="560" y="408" font-size="11" fill="#8b949e">2026</text>
+<circle cx="575" cy="359.6" r="5" fill="#58a6ff"/>
+<line x1="50" x2="618" y1="364.4" y2="364.4" stroke="#d29922" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="624" y="368.4" font-size="11" fill="#d29922">РФ около 32</text>
+<text x="700" y="100" font-size="13" fill="#c9d1d9">B: остаток подтверждённого НДС к возврату, млрд тг</text>
+<text x="700" y="118" font-size="11" fill="#8b949e">2023: недополучено экспортёрами, 485 компаний; 2026: остаток на 15.06</text>
+<text x="700" y="160" font-size="13" fill="#c9d1d9">2023</text>
+<rect x="810" y="144" width="150.0" height="28" fill="#f85149"/>
+<text x="970.0" y="164" font-size="12" fill="#c9d1d9">около 600</text>
+<text x="700" y="220" font-size="13" fill="#c9d1d9">2024</text>
+<rect x="810" y="204" width="150.0" height="28" fill="#f85149"/>
+<text x="970.0" y="224" font-size="12" fill="#c9d1d9">около 600</text>
+<text x="700" y="280" font-size="13" fill="#c9d1d9">2025</text>
+<rect x="810" y="264" width="150.0" height="28" fill="#f85149"/>
+<text x="970.0" y="284" font-size="12" fill="#c9d1d9">около 600</text>
+<text x="700" y="340" font-size="13" fill="#c9d1d9">15.06.2026</text>
+<rect x="810" y="324" width="250.0" height="28" fill="#f85149"/>
+<text x="1070.0" y="344" font-size="12" fill="#c9d1d9">около 1 000</text>
+<text x="700" y="400" font-size="11" fill="#8b949e">Возвращено: 2023 429,7; 2024 около 1 200; 2025 1 354; план 2026 1 800 (млрд тг)</text>
+</svg>

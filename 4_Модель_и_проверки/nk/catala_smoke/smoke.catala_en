@@ -1,0 +1,20 @@
+# Test
+```catala
+declaration scope Rate:
+  input income content money
+  output tax content money
+  internal r content decimal
+
+scope Rate:
+  definition r equals 10%
+  exception definition r under condition income > $1,000 consequence equals 15%
+  definition tax equals income * r
+
+declaration scope T:
+  s scope Rate
+  output res content money
+
+scope T:
+  definition s.income equals $2,000
+  definition res equals s.tax
+```

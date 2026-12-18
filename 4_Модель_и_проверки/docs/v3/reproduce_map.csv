@@ -1,0 +1,38 @@
+выход,статус,модуль
+reports/v3/admin.md,генератор найден,nk/analysis/admin_hh.py
+reports/v3/byremya.md,вручную,
+reports/v3/chasy_form.md,вручную,
+reports/v3/chuvstvitelnost.md,вручную,
+reports/v3/cifra.md,вручную,
+reports/v3/dohody_vne_nagruzki.md,вручную,
+reports/v3/gorizont.md,вручную,
+reports/v3/graf.md,генератор найден,nk/analysis/graf.py
+reports/v3/graf_akty.md,генератор найден,nk/analysis/graf_akty.py
+reports/v3/img/v3_graf.png,генератор найден,nk/analysis/graf.py
+reports/v3/img/v3_krivye_effektivnaya.png,генератор найден,nk/analysis/krivye.py
+reports/v3/img/v3_krivye_predelnaya.png,генератор найден,nk/analysis/krivye.py
+reports/v3/img/v3_rate_by_decile.png,генератор найден,nk/analysis/raspredelenie.py
+reports/v3/img/v3_suits_curve.png,генератор найден,nk/analysis/raspredelenie.py
+reports/v3/indexaciya.md,вручную,
+reports/v3/indexaciya_poln.md,генератор найден,nk/analysis/indexaciya_poln.py
+reports/v3/itog.md,вручную,
+reports/v3/karta.png,вручную,
+reports/v3/karta.svg,генератор найден,tools/make_karta.py
+reports/v3/karta_glavy.png,вручную,
+reports/v3/karta_glavy.svg,генератор найден,tools/make_karta.py
+reports/v3/karta_obryvov.md,генератор найден,nk/analysis/karta_obryvov.py
+reports/v3/kfh_porog.md,вручную,
+reports/v3/koap_sostavy.md,вручную,
+reports/v3/kpn_priznaki.md,вручную,
+reports/v3/krivye.md,вручную,
+reports/v3/masshtab.md,генератор найден,nk/analysis/masshtab_vse.py
+reports/v3/mutanty.md,вручную,
+reports/v3/mutanty_polnye.md,вручную,
+reports/v3/povedenie.md,вручную,
+reports/v3/predelnye.md,вручную,
+reports/v3/raspredelenie.md,вручную,
+reports/v3/regiony.md,вручную,
+reports/v3/regiony_poln.md,генератор найден,nk/analysis/regiony_poln.py
+reports/v3/sankcii.md,вручную,
+reports/v3/semya.md,вручную,
+reports/v3/sravnenie.md,генератор найден,scripts/compare_indep_nk.py

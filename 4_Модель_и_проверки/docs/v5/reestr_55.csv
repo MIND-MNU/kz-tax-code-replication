@@ -1,0 +1,222 @@
+id,реестр,файл единицы,итог,сертификат,сертификат изменён,теоремы изменены,кандидат на снятие
+Н-12,docs/nahodki.md,docs/v5/pereprogon/6/Н-12.csv,условие не названо,lean/Certificates/nahodki/N_12.lean,True,True,False
+Н-13,docs/nahodki.md,docs/v5/pereprogon/8/Н-13.csv,вариант не выводится из текста,lean/Certificates/nahodki/N_13.lean,True,True,False
+Н-15,docs/nahodki.md,docs/v5/pereprogon/3/Н-15.csv,опровергается частично,lean/Certificates/nahodki/N_15.lean,True,True,False
+Н-16,docs/nahodki.md,docs/v5/pereprogon/3/Н-16.csv,условие не названо,lean/Certificates/nahodki/N_16.lean,True,True,False
+Н-17,docs/nahodki.md,docs/v5/pereprogon/7/Н-17.csv,условие не названо,lean/Certificates/nahodki/N_17.lean,True,True,False
+Н-20,docs/nahodki.md,docs/v5/pereprogon/3/Н-20.csv,опровергается частично,lean/Certificates/nahodki/N_20.lean,True,False,False
+Н-22,docs/nahodki.md,docs/v5/pereprogon/5/Н-22.csv,условие не названо,lean/Certificates/nahodki/N_22.lean,True,True,False
+Н-23,docs/nahodki.md,docs/v5/pereprogon/8/Н-23.csv,опровергается частично,lean/Certificates/nahodki/N_23.lean,True,False,False
+Н-25,docs/nahodki.md,docs/v5/pereprogon/6/Н-25.csv,условие не названо,lean/Certificates/nahodki/N_25.lean,True,True,False
+Н-26,docs/nahodki.md,docs/v5/pereprogon/2/Н-26.csv,условие не названо,lean/Certificates/nahodki/N_26.lean,True,True,False
+Н-28,docs/nahodki.md,docs/v5/pereprogon/6/Н-28.csv,условие не названо,lean/Certificates/nahodki/N_28.lean,True,True,False
+Н-29,docs/nahodki.md,docs/v5/pereprogon/1/Н-29.csv,опровергается частично,нет,False,False,False
+Н-3,docs/nahodki.md,docs/v5/pereprogon/8/Н-3.csv,вариант не выводится из текста,lean/Certificates/nahodki/N_3.lean,True,True,False
+Н-30,docs/nahodki.md,docs/v5/pereprogon/6/Н-30.csv,условие не названо,нет,False,False,False
+Н-32,docs/nahodki.md,docs/v5/pereprogon/2/Н-32.csv,условие не названо,lean/Certificates/nahodki/N_32.lean,True,True,False
+Н-41,docs/nahodki.md,docs/v5/pereprogon/1/Н-41.csv,опровергается частично,нет,False,False,False
+Н-42,docs/nahodki.md,docs/v5/pereprogon/1/Н-42.csv,условие не названо,нет,False,False,False
+Н-7,docs/nahodki.md,docs/v5/pereprogon/8/Н-7.csv,опровергается частично,lean/Certificates/nahodki/N_7.lean,True,False,False
+Н2-2-1,docs/v2/nahodki.md,docs/v5/pereprogon/5/Н2-2-1.csv,опровергается частично,lean/Certificates/nahodki/N2_2_1.lean,True,True,False
+Н2-2-12,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2-2-12.csv,условие не названо,lean/Certificates/nahodki/N2_2_12.lean,True,False,False
+Н2-2-13,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2-2-13.csv,число не воспроизводится,lean/Certificates/nahodki/N2_2_13.lean,True,True,False
+Н2-2-15,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-2-15.csv,условие не названо,lean/Certificates/nahodki/N2_2_15.lean,True,False,False
+Н2-2-18,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2-2-18.csv,условие не названо,lean/Certificates/nahodki/N2_2_18.lean,True,True,False
+Н2-2-19,docs/v2/nahodki.md,docs/v5/pereprogon/1/Н2-2-19.csv,условие не названо,lean/Certificates/nahodki/N2_2_19.lean,True,False,False
+Н2-2-20,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2-2-20.csv,опровергается частично,нет,False,False,False
+Н2-2-4,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2-2-4.csv,опровергается частично,lean/Certificates/nahodki/N2_2_4.lean,True,True,False
+Н2-2-6,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2-2-6.csv,условие не названо,lean/Certificates/nahodki/N2_2_6.lean,True,True,False
+Н2-2-9,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-2-9.csv,условие не названо,lean/Certificates/nahodki/N2_2_9.lean,True,False,False
+Н2-20,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2-20.csv,условие не названо,lean/Certificates/nahodki/N2_20.lean,True,True,False
+Н2-3,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2-3.csv,условие не названо,lean/Certificates/nahodki/N2_3.lean,True,True,False
+Н2-4-15,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2-4-15.csv,условие не названо,lean/Certificates/nahodki/N2_4_15.lean,True,True,False
+Н2-4-16,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2-4-16.csv,условие не названо,lean/Certificates/nahodki/N2_4_16.lean,True,True,False
+Н2-4-18,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-4-18.csv,условие не названо,lean/Certificates/nahodki/N2_4_18.lean,True,False,False
+Н2-4-19,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-4-19.csv,опровергается частично,lean/Certificates/nahodki/N2_4_19.lean,True,False,False
+Н2-4-20,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2-4-20.csv,условие не названо,lean/Certificates/nahodki/N2_4_20.lean,True,True,False
+Н2-4-22,docs/v2/nahodki.md,docs/v5/pereprogon/5/Н2-4-22.csv,условие не названо,lean/Certificates/nahodki/N2_4_22.lean,True,True,False
+Н2-4-23,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2-4-23.csv,условие не названо,lean/Certificates/nahodki/N2_4_23.lean,True,True,False
+Н2-4-24,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-4-24.csv,условие не названо,lean/Certificates/nahodki/N2_4_24.lean,True,False,False
+Н2-4-30,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2-4-30.csv,условие не названо,lean/Certificates/nahodki/N2_4_30.lean,True,False,False
+Н2-4-31,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2-4-31.csv,опровергается частично,lean/Certificates/nahodki/N2_4_31.lean,True,True,False
+Н2-4-34,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-4-34.csv,условие не названо,lean/Certificates/nahodki/N2_4_34.lean,True,False,False
+Н2-4-36,docs/v2/nahodki.md,docs/v5/pereprogon/1/Н2-4-36.csv,условие не названо,lean/Certificates/nahodki/N2_4_36.lean,True,False,False
+Н2-4-37,docs/v2/nahodki.md,docs/v5/pereprogon/7/Н2-4-37.csv,опровергается частично,lean/Certificates/nahodki/N2_4_37.lean,True,True,False
+Н2-4-38,docs/v2/nahodki.md,docs/v5/pereprogon/5/Н2-4-38.csv,опровергается нормой,lean/Certificates/nahodki/N2_4_38.lean,True,False,True
+Н2-4-43,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2-4-43.csv,условие не названо,lean/Certificates/nahodki/N2_4_43.lean,True,True,False
+Н2-4-47,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2-4-47.csv,опровергается нормой,lean/Certificates/nahodki/N2_4_47.lean,True,False,True
+Н2-4-48,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2-4-48.csv,вариант не выводится из текста,lean/Certificates/nahodki/N2_4_48.lean,True,False,False
+Н2-4-49,docs/v2/nahodki.md,docs/v5/pereprogon/1/Н2-4-49.csv,условие не названо,lean/Certificates/nahodki/N2_4_49.lean,True,False,False
+Н2-4-5,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2-4-5.csv,опровергается частично,lean/Certificates/nahodki/N2_4_5.lean,True,True,False
+Н2-4-51,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2-4-51.csv,условие не названо,lean/Certificates/nahodki/N2_4_51.lean,True,True,False
+Н2-4-54,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2-4-54.csv,опровергается частично,lean/Certificates/nahodki/N2_4_54.lean,True,True,False
+Н2-4-8,docs/v2/nahodki.md,docs/v5/pereprogon/7/Н2-4-8.csv,опровергается частично,lean/Certificates/nahodki/N2_4_8.lean,True,True,False
+Н2-4-9,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2-4-9.csv,условие не названо,lean/Certificates/nahodki/N2_4_9.lean,True,False,False
+Н2-4-Б53,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2-4-Б53.csv,опровергается частично,lean/Certificates/nahodki/N2_4_Б53.lean,False,False,False
+Н2-5,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2-5.csv,условие не названо,lean/Certificates/nahodki/N2_5.lean,True,True,False
+Н2-7,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-7.csv,условие не названо,lean/Certificates/nahodki/N2_7.lean,True,False,False
+Н2-8,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2-8.csv,условие не названо,lean/Certificates/nahodki/N2_8.lean,True,True,False
+Н2-Б2-47,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2-Б2-47.csv,условие не названо,lean/Certificates/nahodki/N2_Б2_47.lean,True,False,False
+Н2-Б2-7,docs/v2/nahodki.md,docs/v5/pereprogon/7/Н2-Б2-7.csv,условие не названо,lean/Certificates/nahodki/N2_Б2_7.lean,True,True,False
+Н2.1-1,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2.1-1.csv,условие не названо,lean/Certificates/nahodki/N2_1_1.lean,True,True,False
+Н2.1-2,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2.1-2.csv,условие не названо,lean/Certificates/nahodki/N2_1_2.lean,True,True,False
+Н2.1-4,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2.1-4.csv,условие не названо,lean/Certificates/nahodki/N2_1_4.lean,True,True,False
+Н2.1-6,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2.1-6.csv,условие не названо,нет,False,False,False
+Н2.3-1,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2.3-1.csv,условие не названо,lean/Certificates/nahodki/N2_3_1.lean,True,True,False
+Н2.3-10,docs/v2/nahodki.md,docs/v5/pereprogon/1/Н2.3-10.csv,опровергается частично,нет,False,False,False
+Н2.3-12,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2.3-12.csv,опровергается частично,lean/Certificates/nahodki/N2_3_12.lean,True,True,False
+Н2.3-13,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2.3-13.csv,условие не названо,lean/Certificates/nahodki/N2_3_13.lean,True,True,False
+Н2.3-15,docs/v2/nahodki.md,docs/v5/pereprogon/7/Н2.3-15.csv,условие не названо,lean/Certificates/nahodki/N2_3_15.lean,True,True,False
+Н2.3-16,docs/v2/nahodki.md,docs/v5/pereprogon/7/Н2.3-16.csv,условие не названо,lean/Certificates/nahodki/N2_3_16.lean,True,True,False
+Н2.3-19,docs/v2/nahodki.md,docs/v5/pereprogon/5/Н2.3-19.csv,условие не названо,lean/Certificates/nahodki/N2_3_19.lean,True,True,False
+Н2.3-2,docs/v2/nahodki.md,docs/v5/pereprogon/6/Н2.3-2.csv,условие не названо,lean/Certificates/nahodki/N2_3_2.lean,True,True,False
+Н2.3-23,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2.3-23.csv,условие не названо,lean/Certificates/nahodki/N2_3_23.lean,True,True,False
+Н2.3-26,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2.3-26.csv,опровергается частично,lean/Certificates/nahodki/N2_3_26.lean,True,False,False
+Н2.3-27,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2.3-27.csv,условие не названо,lean/Certificates/nahodki/N2_3_27.lean,True,False,False
+Н2.3-28,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2.3-28.csv,опровергается частично,lean/Certificates/nahodki/N2_3_28.lean,True,True,False
+Н2.3-29,docs/v2/nahodki.md,docs/v5/pereprogon/1/Н2.3-29.csv,опровергается частично,lean/Certificates/nahodki/N2_3_29.lean,True,False,False
+Н2.3-30,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2.3-30.csv,условие не названо,lean/Certificates/nahodki/N2_3_30.lean,True,True,False
+Н2.3-31,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2.3-31.csv,опровергается частично,lean/Certificates/nahodki/N2_3_31.lean,True,True,False
+Н2.3-33,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2.3-33.csv,опровергается частично,lean/Certificates/nahodki/N2_3_33.lean,True,True,False
+Н2.3-35,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2.3-35.csv,опровергается частично,нет,False,False,False
+Н2.3-37,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2.3-37.csv,опровергается частично,lean/Certificates/nahodki/N2_3_37.lean,True,True,False
+Н2.3-6,docs/v2/nahodki.md,docs/v5/pereprogon/4/Н2.3-6.csv,условие не названо,lean/Certificates/nahodki/N2_3_6.lean,True,True,False
+Н2.3-7,docs/v2/nahodki.md,docs/v5/pereprogon/8/Н2.3-7.csv,условие не названо,lean/Certificates/nahodki/N2_3_7.lean,True,False,False
+Н2.3-8,docs/v2/nahodki.md,docs/v5/pereprogon/3/Н2.3-8.csv,вариант не выводится из текста,lean/Certificates/nahodki/N2_3_8.lean,True,True,False
+Н2.5-2,docs/v2/nahodki.md,docs/v5/pereprogon/2/Н2.5-2.csv,опровергается частично,lean/Certificates/nahodki/N2_5_2.lean,True,True,False
+Н3.1-4,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.1-4.csv,условие не названо,нет,False,False,False
+Н3.2-1,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.2-1.csv,условие не названо,lean/Certificates/nahodki/N3_2_1.lean,True,False,False
+Н3.2-10,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.2-10.csv,опровергается частично,lean/Certificates/nahodki/N3_2_10.lean,True,True,False
+Н3.2-11,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.2-11.csv,число не воспроизводится,lean/Certificates/nahodki/N3_2_11.lean,True,True,False
+Н3.2-13,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.2-13.csv,опровергается частично,lean/Certificates/nahodki/N3_2_13.lean,False,False,False
+Н3.2-15,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.2-15.csv,условие не названо,lean/Certificates/nahodki/N3_2_15.lean,True,False,False
+Н3.2-2,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.2-2.csv,условие не названо,lean/Certificates/nahodki/N3_2_2.lean,True,True,False
+Н3.2-26,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.2-26.csv,число не воспроизводится,lean/Certificates/nahodki/N3_2_26.lean,True,True,False
+Н3.2-30,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.2-30.csv,опровергается частично,lean/Certificates/nahodki/N3_2_30.lean,True,False,False
+Н3.2-38,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.2-38.csv,опровергается частично,lean/Certificates/smysl_N3_2_38_847.lean,True,True,False
+Н3.2-42,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.2-42.csv,условие не названо,lean/Certificates/nahodki/N3_2_42.lean,True,True,False
+Н3.2-9,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.2-9.csv,число не воспроизводится,lean/Certificates/nahodki/N3_2_9.lean,True,True,False
+Н3.3-1,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.3-1.csv,опровергается частично,lean/Certificates/nahodki/N3_3_1.lean,True,True,False
+Н3.4-1,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.4-1.csv,число не воспроизводится,lean/Certificates/nahodki/N3_4_1.lean,True,True,False
+Н3.4-11,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.4-11.csv,число не воспроизводится,lean/Certificates/nahodki/N3_4_11.lean,True,True,False
+Н3.4-12,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.4-12.csv,опровергается частично,lean/Certificates/nahodki/N3_4_12.lean,True,True,False
+Н3.4-13,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.4-13.csv,опровергается частично,lean/Certificates/nahodki/N3_4_13.lean,True,True,False
+Н3.4-14,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.4-14.csv,число не воспроизводится,lean/Certificates/nahodki/N3_4_14.lean,True,True,False
+Н3.4-18,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.4-18.csv,условие не названо,нет,False,False,False
+Н3.4-20,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.4-20.csv,опровергается частично,нет,False,False,False
+Н3.4-21,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.4-21.csv,опровергается частично,lean/Certificates/nahodki/N3_4_21.lean,True,True,False
+Н3.4-25,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.4-25.csv,опровергается частично,нет,False,False,False
+Н3.4-26,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.4-26.csv,опровергается частично,нет,False,False,False
+Н3.4-27,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.4-27.csv,условие не названо,нет,False,False,False
+Н3.4-3,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.4-3.csv,условие не названо,lean/Certificates/nahodki/N3_4_3.lean,True,False,False
+Н3.4-30,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.4-30.csv,опровергается частично,lean/Certificates/nahodki/N3_4_30.lean,True,True,False
+Н3.4-6,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.4-6.csv,условие не названо,lean/Certificates/nahodki/N3_4_6.lean,True,True,False
+Н3.4-7,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.4-7.csv,условие не названо,lean/Certificates/nahodki/N3_4_7.lean,True,True,False
+Н3.5-1,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.5-1.csv,число не воспроизводится,lean/Certificates/nahodki/N3_5_1.lean,True,True,False
+Н3.5-12,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.5-12.csv,условие не названо,lean/Certificates/nahodki/N3_5_12.lean,True,False,False
+Н3.5-13,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.5-13.csv,опровергается частично,lean/Certificates/nahodki/N3_5_13.lean,True,True,False
+Н3.5-14,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.5-14.csv,условие не названо,нет,False,False,False
+Н3.5-15,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.5-15.csv,опровергается частично,нет,False,False,False
+Н3.5-18,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.5-18.csv,условие не названо,lean/Certificates/nahodki/N3_5_18.lean,True,True,False
+Н3.5-19,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.5-19.csv,опровергается частично,lean/Certificates/nahodki/N3_5_19.lean,True,True,False
+Н3.5-2,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.5-2.csv,условие не названо,lean/Certificates/nahodki/N3_5_2.lean,True,True,False
+Н3.5-22,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.5-22.csv,опровергается частично,lean/Certificates/nahodki/N3_5_22.lean,True,True,False
+Н3.5-26,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.5-26.csv,условие не названо,нет,False,False,False
+Н3.5-29,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.5-29.csv,условие не названо,lean/Certificates/nahodki/N3_5_29.lean,True,False,False
+Н3.5-3,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.5-3.csv,опровергается частично,lean/Certificates/nahodki/N3_5_3.lean,True,True,False
+Н3.5-30,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.5-30.csv,условие не названо,lean/Certificates/nahodki/N3_5_30.lean,True,True,False
+Н3.5-31,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.5-31.csv,опровергается частично,lean/Certificates/nahodki/N3_5_31.lean,True,True,False
+Н3.5-34,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.5-34.csv,условие не названо,lean/Certificates/nahodki/N3_5_34.lean,True,False,False
+Н3.5-38,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.5-38.csv,условие не названо,lean/Certificates/nahodki/N3_5_38.lean,True,False,False
+Н3.5-40,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.5-40.csv,условие не названо,lean/Certificates/nahodki/N3_5_40.lean,True,True,False
+Н3.5-42,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.5-42.csv,опровергается частично,lean/Certificates/nahodki/N3_5_42.lean,True,False,False
+Н3.5-43,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.5-43.csv,условие не названо,lean/Certificates/nahodki/N3_5_43.lean,True,True,False
+Н3.5-45,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.5-45.csv,опровергается частично,lean/Certificates/nahodki/N3_5_45.lean,True,False,False
+Н3.5-46,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.5-46.csv,опровергается частично,lean/Certificates/nahodki/N3_5_46.lean,True,True,False
+Н3.5-47,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.5-47.csv,опровергается частично,нет,False,False,False
+Н3.5-5,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.5-5.csv,опровергается частично,lean/Certificates/nahodki/N3_5_5.lean,True,True,False
+Н3.5-53,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.5-53.csv,число не воспроизводится,lean/Certificates/nahodki/N3_5_53.lean,True,True,False
+Н3.5-57,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.5-57.csv,опровергается частично,lean/Certificates/nahodki/N3_5_57.lean,True,True,False
+Н3.5-58,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.5-58.csv,условие не названо,lean/Certificates/nahodki/N3_5_58.lean,True,True,False
+Н3.5-60,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.5-60.csv,число не воспроизводится,lean/Certificates/nahodki/N3_5_60.lean,True,True,False
+Н3.5-65,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.5-65.csv,опровергается частично,lean/Certificates/nahodki/N3_5_65.lean,True,False,False
+Н3.5-66,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.5-66.csv,опровергается частично,lean/Certificates/nahodki/N3_5_66.lean,True,True,False
+Н3.5-7,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.5-7.csv,опровергается частично,lean/Certificates/nahodki/N3_5_7.lean,True,True,False
+Н3.5-71,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.5-71.csv,опровергается частично,lean/Certificates/nahodki/N3_5_71.lean,True,True,False
+Н3.5-8,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.5-8.csv,опровергается частично,lean/Certificates/nahodki/N3_5_8.lean,True,False,False
+Н3.6-1,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.6-1.csv,условие не названо,lean/Certificates/nahodki/N3_6_1.lean,True,True,False
+Н3.6-10,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.6-10.csv,условие не названо,lean/Certificates/nahodki/N3_6_10.lean,True,False,False
+Н3.6-11,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.6-11.csv,число не воспроизводится,lean/Certificates/nahodki/N3_6_11.lean,True,False,False
+Н3.6-14,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.6-14.csv,опровергается частично,lean/Certificates/nahodki/N3_6_14.lean,True,True,False
+Н3.6-17,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.6-17.csv,опровергается частично,lean/Certificates/nahodki/N3_6_17.lean,True,True,False
+Н3.6-19,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.6-19.csv,условие не названо,lean/Certificates/nahodki/N3_6_19.lean,True,True,False
+Н3.6-22,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.6-22.csv,условие не названо,lean/Certificates/nahodki/N3_6_22.lean,True,True,False
+Н3.6-23,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.6-23.csv,условие не названо,lean/Certificates/nahodki/N3_6_23.lean,True,True,False
+Н3.6-24,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.6-24.csv,условие не названо,lean/Certificates/nahodki/N3_6_24.lean,True,False,False
+Н3.6-3,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.6-3.csv,условие не названо,lean/Certificates/nahodki/N3_6_3.lean,True,False,False
+Н3.6-32,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.6-32.csv,опровергается частично,lean/Certificates/nahodki/N3_6_32.lean,True,False,False
+Н3.6-33,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.6-33.csv,опровергается частично,lean/Certificates/nahodki/N3_6_33.lean,True,True,False
+Н3.6-4,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.6-4.csv,условие не названо,lean/Certificates/nahodki/N3_6_4.lean,True,True,False
+Н3.6-42,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.6-42.csv,опровергается частично,lean/Certificates/nahodki/N3_6_42.lean,True,False,False
+Н3.6-43,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.6-43.csv,опровергается частично,lean/Certificates/nahodki/N3_6_43.lean,True,False,False
+Н3.6-6,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.6-6.csv,условие не названо,lean/Certificates/nahodki/N3_6_6.lean,True,False,False
+Н3.6-7,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.6-7.csv,условие не названо,lean/Certificates/nahodki/N3_6_7.lean,True,True,False
+Н3.6-8,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.6-8.csv,опровергается частично,lean/Certificates/nahodki/N3_6_8.lean,True,True,False
+Н3.7-1,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.7-1.csv,условие не названо,lean/Certificates/nahodki/N3_7_1.lean,True,True,False
+Н3.7-11,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.7-11.csv,опровергается частично,lean/Certificates/nahodki/N3_7_11.lean,True,False,False
+Н3.7-13,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.7-13.csv,опровергается частично,lean/Certificates/nahodki/N3_7_13.lean,True,True,False
+Н3.7-16,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.7-16.csv,опровергается частично,lean/Certificates/nahodki/N3_7_16.lean,True,True,False
+Н3.7-19,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.7-19.csv,опровергается частично,lean/Certificates/nahodki/N3_7_19.lean,True,False,False
+Н3.7-20,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.7-20.csv,опровергается частично,lean/Certificates/nahodki/N3_7_20.lean,True,False,False
+Н3.7-21,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.7-21.csv,опровергается частично,lean/Certificates/nahodki/N3_7_21.lean,True,False,False
+Н3.7-22,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.7-22.csv,опровергается частично,lean/Certificates/nahodki/N3_7_22.lean,True,False,False
+Н3.7-25,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.7-25.csv,опровергается частично,lean/Certificates/nahodki/N3_7_25.lean,True,True,False
+Н3.7-26,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.7-26.csv,опровергается частично,lean/Certificates/nahodki/N3_7_26.lean,True,False,False
+Н3.7-27,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.7-27.csv,опровергается частично,lean/Certificates/nahodki/N3_7_27.lean,True,True,False
+Н3.7-3,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.7-3.csv,условие не названо,lean/Certificates/nahodki/N3_7_3.lean,True,False,False
+Н3.7-30,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.7-30.csv,опровергается частично,нет,False,False,False
+Н3.7-31,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.7-31.csv,число не воспроизводится,lean/Certificates/nahodki/N3_7_31.lean,True,False,False
+Н3.7-32,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.7-32.csv,опровергается частично,lean/Certificates/nahodki/N3_7_32.lean,True,False,False
+Н3.7-37,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.7-37.csv,опровергается частично,lean/Certificates/nahodki/N3_7_37.lean,True,True,False
+Н3.7-44,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.7-44.csv,опровергается частично,lean/Certificates/nahodki/N3_7_44.lean,True,True,False
+Н3.7-45,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.7-45.csv,опровергается частично,lean/Certificates/nahodki/N3_7_45.lean,True,False,False
+Н3.7-46,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.7-46.csv,опровергается частично,lean/Certificates/nahodki/N3_7_46.lean,True,False,False
+Н3.7-47,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.7-47.csv,условие не названо,lean/Certificates/nahodki/N3_7_47.lean,True,False,False
+Н3.7-48,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.7-48.csv,опровергается нормой,lean/Certificates/nahodki/N3_7_48.lean,True,False,True
+Н3.7-49,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.7-49.csv,условие не названо,lean/Certificates/nahodki/N3_7_49.lean,True,True,False
+Н3.7-5,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.7-5.csv,опровергается частично,lean/Certificates/nahodki/N3_7_5.lean,True,False,False
+Н3.7-50,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.7-50.csv,число не воспроизводится,lean/Certificates/nahodki/N3_7_50.lean,True,False,False
+Н3.7-6,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.7-6.csv,опровергается частично,lean/Certificates/nahodki/N3_7_6.lean,True,True,False
+Н3.7-7,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.7-7.csv,опровергается частично,lean/Certificates/nahodki/N3_7_7.lean,True,True,False
+Н3.7-8,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.7-8.csv,опровергается частично,lean/Certificates/nahodki/N3_7_8.lean,True,False,False
+Н3.7-9,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.7-9.csv,опровергается частично,lean/Certificates/nahodki/N3_7_9.lean,True,True,False
+Н3.8-10,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.8-10.csv,условие не названо,lean/Certificates/nahodki/N3_8_10.lean,True,False,False
+Н3.8-12,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.8-12.csv,условие не названо,lean/Certificates/nahodki/N3_8_12.lean,True,False,False
+Н3.8-13,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.8-13.csv,опровергается частично,lean/Certificates/nahodki/N3_8_13.lean,True,True,False
+Н3.8-14,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.8-14.csv,условие не названо,lean/Certificates/nahodki/N3_8_14.lean,True,True,False
+Н3.8-3,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.8-3.csv,условие не названо,нет,False,False,False
+Н3.8-6,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.8-6.csv,условие не названо,lean/Certificates/nahodki/N3_8_6.lean,True,False,False
+Н3.8-7,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.8-7.csv,опровергается частично,lean/Certificates/nahodki/N3_8_7.lean,True,True,False
+Н3.8-8,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.8-8.csv,опровергается частично,lean/Certificates/nahodki/N3_8_8.lean,True,False,False
+Н3.9-104-1,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.9-104-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_104_1.lean,True,True,False
+Н3.9-112,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.9-112.csv,опровергается частично,lean/Certificates/nahodki/N3_9_112.lean,True,False,False
+Н3.9-125-1,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.9-125-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_125_1.lean,True,True,False
+Н3.9-144,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.9-144.csv,опровергается частично,lean/Certificates/nahodki/N3_9_144.lean,True,False,False
+Н3.9-177-1,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.9-177-1.csv,условие не названо,lean/Certificates/nahodki/N3_9_177_1.lean,True,True,False
+Н3.9-197,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.9-197.csv,условие не названо,lean/Certificates/nahodki/N3_9_197.lean,True,True,False
+Н3.9-214-2,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.9-214-2.csv,число не воспроизводится,lean/Certificates/nahodki/N3_9_214_2.lean,True,True,False
+Н3.9-34-1,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.9-34-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_34_1.lean,True,True,False
+Н3.9-50-1,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.9-50-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_50_1.lean,True,True,False
+Н3.9-77,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.9-77.csv,опровергается частично,lean/Certificates/nahodki/N3_9_77.lean,True,True,False
+Н3.9-87-1,docs/v3/nahodki.md,docs/v5/pereprogon/2/Н3.9-87-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_87_1.lean,True,True,False
+Н3.9-88,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.9-88.csv,условие не названо,lean/Certificates/nahodki/N3_9_88.lean,True,False,False
+Н3.9-96,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.9-96.csv,опровергается частично,lean/Certificates/nahodki/N3_9_96.lean,True,True,False
+Н3.9-A117,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.9-A117.csv,число не воспроизводится,lean/Certificates/nahodki/N3_9_A117.lean,True,True,False
+Н3.9-A130,docs/v3/nahodki.md,docs/v5/pereprogon/4/Н3.9-A130.csv,условие не названо,lean/Certificates/nahodki/N3_9_A130.lean,True,True,False
+Н3.9-A74,docs/v3/nahodki.md,docs/v5/pereprogon/7/Н3.9-A74.csv,условие не названо,lean/Certificates/nahodki/N3_9_A74.lean,True,False,False
+Н3.9-RK393-1,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.9-RK393-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_RK393_1.lean,True,True,False
+Н3.9-RK460-1,docs/v3/nahodki.md,docs/v5/pereprogon/3/Н3.9-RK460-1.csv,условие не названо,lean/Certificates/nahodki/N3_9_RK460_1.lean,True,True,False
+Н3.9-RK639-1,docs/v3/nahodki.md,docs/v5/pereprogon/1/Н3.9-RK639-1.csv,опровергается частично,нет,False,False,False
+Н3.9-RK693-1,docs/v3/nahodki.md,docs/v5/pereprogon/5/Н3.9-RK693-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_RK693_1.lean,True,True,False
+Н3.9-RK81-1,docs/v3/nahodki.md,docs/v5/pereprogon/8/Н3.9-RK81-1.csv,опровергается частично,lean/Certificates/nahodki/N3_9_RK81_1.lean,True,False,False
+Н3.9-RK92-1,docs/v3/nahodki.md,docs/v5/pereprogon/6/Н3.9-RK92-1.csv,условие не названо,lean/Certificates/nahodki/N3_9_RK92_1.lean,True,True,False

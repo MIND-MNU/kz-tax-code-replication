@@ -1,0 +1,23 @@
+{
+ "calibration": "приблизительная (см. data/calibration/ИСТОЧНИКИ.md)",
+ "hh_size_probs": [
+  0.1997,
+  0.259,
+  0.1632,
+  0.1336,
+  0.1467,
+  0.0978
+ ],
+ "wage_median_month": 330000.0,
+ "wage_sigma": 0.66,
+ "subject_type_probs": {
+  "self_employed": 0.145,
+  "ip_simplified": 0.47,
+  "ip_general": 0.165,
+  "too_simplified": 0.06,
+  "too_general_small": 0.09,
+  "too_general_medium": 0.03,
+  "too_general_large": 0.01,
+  "farm": 0.03
+ }
+}

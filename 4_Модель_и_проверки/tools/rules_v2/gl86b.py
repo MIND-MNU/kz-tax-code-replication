@@ -1,0 +1,23 @@
+A, T = "nk/subsoil/accounting.py", "tests/test_subsoil_accounting.py"
+RULES = {
+ ("757", "1"): ("код", f"{A} separate_accounting_required; {T}", ""),
+ ("757", "2"): ("код", f"{A} separate_accounting_required (EXEMPT_CONTRACT_KINDS), allocate; {T}", "распределение расходов по учётной политике: входы"),
+ ("757", "3"): ("процедура", "порядок раздельного учёта утверждается недропользователем в налоговой учётной политике; при отсутствии определяют налоговые органы по ст. 757 п. 12 пп. 1) (nk/subsoil/accounting.py reissue_method даёт метод по умолчанию)", "суммы не меняет, кроме метода по умолчанию"),
+ ("757", "4"): ("код", f"{A} SEPARATE_ACCOUNT_TAXES; {T}", ""),
+ ("757", "5"): ("код", f"{A} kpn_taxable_total; {T}", "пп. 3), 5) отчётность: процедура внутри пункта, форма не влияет на сумму"),
+ ("757", "6"): ("код", f"{A} kpn_taxable_total, geology_loss_window; {T}", "ст. 339: срок переноса в nk/kpn/losses.py"),
+ ("757", "7"): ("код", f"{A} strategic_partner_income_is_contract; {T}", ""),
+ ("757", "8"): ("код", f"{A} techno_mineral_to_non_contract; {T}", ""),
+ ("757", "9"): ("определение", f"{A} classify_and_allocate, production_cost_excludes; {T}", "общие, косвенные, прямые доходы и расходы, производственная себестоимость"),
+ ("757", "10"): ("код", f"{A} classify_and_allocate; {T}", ""),
+ ("757", "11"): ("код", f"{A} allocate (расходы по активам, вычет по вознаграждению ст. 263, сальдо курсовой разницы входами); {T}", ""),
+ ("757", "12"): ("код", f"{A} METHODS, share_percent, allocate; {T}", "округление до 0,01%: Н2-4-10"),
+ ("757", "13"): ("код", f"{A} contract_income_from_sale, internal_transfer_income, non_contract_addition; {T}", "формулы СР и r попутного газа в sources изображением: NEED_SOURCES.md, в коде себестоимость газа входом"),
+ ("758", "1"): ("код", f"{A} combined_contract_on_reissue; {T}", ""),
+ ("758", "2"): ("код", f"{A} reissue_split; {T}", ""),
+ ("758", "3"): ("код", f"{A} reissue_method, reissue_notification_deadline; {T}", "Н2-4-11"),
+ ("758", "4"): ("код", f"{A} reissue_split (баланс на 1 января); {T}", ""),
+ ("758", "5"): ("код", f"{A} reissue_split (ликвидационный фонд в СГД лицензий); {T}", ""),
+ ("758", "6"): ("код", f"{A} reissue_split (убытки), срок по ст. 339; {T}", ""),
+ ("758", "7"): ("код", f"{A} reissue_method (for_balances); {T}", ""),
+}

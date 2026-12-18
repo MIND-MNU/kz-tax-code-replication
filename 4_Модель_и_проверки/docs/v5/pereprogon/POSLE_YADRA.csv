@@ -1,0 +1,440 @@
+карточка,единица,запись правки ядра,статус,строк,было расхождение,из них совпало с нормой,"было совпало, теперь нет",замечаний проверки
+docs/v5/pereprogon/1/nk.admin.obligation__emergency_suspension_end.csv,nk/admin/obligation.py::emergency_suspension_end,docs/v5/yadro/p02.md,ждёт обновления,16,0,0,0,16
+docs/v5/pereprogon/1/nk.admin.tax_accounting__default_allocation_method.csv,nk/admin/tax_accounting.py::default_allocation_method,docs/v5/yadro/p03.md,ждёт обновления,11,2,2,0,4
+docs/v5/pereprogon/1/nk.admin.tax_accounting__retention_end.csv,nk/admin/tax_accounting.py::retention_end,docs/v5/yadro/p03.md,ждёт обновления,38,0,0,0,5
+docs/v5/pereprogon/1/nk.compare___hire_form.csv,nk/compare.py::_hire_form,docs/v5/yadro/i11a.md; docs/v5/yadro/p05.md,ждёт обновления,30,1,1,0,2
+docs/v5/pereprogon/1/nk.eaeu.vat__import_base.csv,nk/eaeu/vat.py::import_base,docs/v5/yadro/p06.md,ждёт обновления,21,3,3,0,14
+docs/v5/pereprogon/1/nk.excise.tax__is_excise_good.csv,nk/excise/tax.py::is_excise_good,docs/v5/yadro/p08.md,ждёт обновления,25,2,1,0,4
+docs/v5/pereprogon/1/nk.fees.plata_eco__fee.csv,nk/fees/plata_eco.py::fee,docs/v5/yadro/p09.md,ждёт обновления,36,3,3,0,12
+docs/v5/pereprogon/1/nk.fees.plata_eco__row.csv,nk/fees/plata_eco.py::row,,не затронута,22,0,0,0,0
+docs/v5/pereprogon/1/nk.fees.plata_eco__tax_period.csv,nk/fees/plata_eco.py::tax_period,docs/v5/yadro/p09.md,ждёт обновления,7,0,0,0,6
+docs/v5/pereprogon/1/nk.fees.plata_prirodnye___row.csv,nk/fees/plata_prirodnye.py::_row,docs/v5/yadro/p10.md,ждёт обновления,12,0,0,0,5
+docs/v5/pereprogon/1/nk.fees.plata_prirodnye__water_fee.csv,nk/fees/plata_prirodnye.py::water_fee,docs/v5/yadro/p10.md,ждёт обновления,12,0,0,0,9
+docs/v5/pereprogon/1/nk.gambling.tax__quarter_tax.csv,nk/gambling/tax.py::quarter_tax,docs/v5/yadro/p07.md,ждёт обновления,12,2,2,0,3
+docs/v5/pereprogon/1/nk.ipn.agent_source__reduction_unconditional.csv,nk/ipn/agent_source.py::reduction_unconditional,docs/v5/yadro/p12.md,ждёт обновления,98,2,2,0,13
+docs/v5/pereprogon/1/nk.ipn.income_kinds__labor_immigrant_income.csv,nk/ipn/income_kinds.py::labor_immigrant_income,docs/v5/yadro/p13.md,ждёт обновления,11,0,0,0,4
+docs/v5/pereprogon/1/nk.ipn.non_income__per_diem_taxable.csv,nk/ipn/non_income.py::per_diem_taxable,docs/v5/yadro/p13.md,ждёт обновления,27,0,0,0,12
+docs/v5/pereprogon/1/nk.ipn.other__ipn_dividends.csv,nk/ipn/other.py::ipn_dividends,,не затронута,7,0,0,0,0
+docs/v5/pereprogon/1/nk.ipn.personal___base_unapplied.csv,nk/ipn/personal.py::_base_unapplied,docs/v5/yadro/p13.md,ждёт обновления,13,1,1,0,1
+docs/v5/pereprogon/1/nk.ipn.self_declared__cfc_foreign_credit.csv,nk/ipn/self_declared.py::cfc_foreign_credit,docs/v5/yadro/p15.md,ждёт обновления,32,1,1,0,12
+docs/v5/pereprogon/1/nk.ipn.worker__base_deduction_cum.csv,nk/ipn/worker.py::base_deduction_cum,docs/v5/yadro/p16.md,ждёт обновления,10,1,1,0,2
+docs/v5/pereprogon/1/nk.ipn.worker__opv.csv,nk/ipn/worker.py::opv,docs/v5/yadro/p16.md,ждёт обновления,19,0,0,0,14
+docs/v5/pereprogon/1/nk.kpn.deduct_other__science_center_financing_deduction.csv,nk/kpn/deduct_other.py::science_center_financing_deduction,,не затронута,5,0,0,0,0
+docs/v5/pereprogon/1/nk.kpn.fx_gain__fx_gain_tenge.csv,nk/kpn/fx_gain.py::fx_gain_tenge,docs/v5/yadro/p18.md,ждёт обновления,11,0,0,0,2
+docs/v5/pereprogon/1/nk.kpn.gains__reduce_sgd.csv,nk/kpn/gains.py::reduce_sgd,docs/v5/yadro/p18.md,ждёт обновления,25,1,1,0,17
+docs/v5/pereprogon/1/nk.kpn.income_items__writeoff_income.csv,nk/kpn/income_items.py::writeoff_income,docs/v5/yadro/p19.md,ждёт обновления,17,0,0,0,2
+docs/v5/pereprogon/1/nk.kpn.rates__social_org_kpn.csv,nk/kpn/rates.py::social_org_kpn,docs/v5/yadro/p20.md,ждёт обновления,21,2,1,0,4
+docs/v5/pereprogon/1/nk.kpn.rates__tax_period.csv,nk/kpn/rates.py::tax_period,docs/v5/yadro/p20.md,ждёт обновления,13,3,3,0,6
+docs/v5/pereprogon/1/nk.kpn.reduction_337__disabled_org_kpn_reduction.csv,nk/kpn/reduction_337.py::disabled_org_kpn_reduction,docs/v5/yadro/p21.md,ждёт обновления,14,0,0,0,4
+docs/v5/pereprogon/1/nk.kpn2.longterm__actual_method_income.csv,nk/kpn2/longterm.py::actual_method_income,docs/v5/yadro/p22.md,ждёт обновления,16,0,0,0,6
+docs/v5/pereprogon/1/nk.land.tax__local_factor.csv,nk/land/tax.py::local_factor,docs/v5/yadro/p23.md,ждёт обновления,30,3,3,0,12
+docs/v5/pereprogon/1/nk.land.tax__taxable_category.csv,nk/land/tax.py::taxable_category,docs/v5/yadro/p23.md,ждёт обновления,12,1,1,0,1
+docs/v5/pereprogon/1/nk.nds.credit__credit_adjustment_land.csv,nk/nds/credit.py::credit_adjustment_land,docs/v5/yadro/p24.md,ждёт обновления,14,2,2,0,14
+docs/v5/pereprogon/1/nk.nonres.treaty_refund__foreign_assistance_payment.csv,nk/nonres/treaty_refund.py::foreign_assistance_payment,docs/v5/yadro/p30.md,ждёт обновления,10,0,0,0,5
+docs/v5/pereprogon/1/nk.nonres.withholding__is_tax_agent.csv,nk/nonres/withholding.py::is_tax_agent,docs/v5/yadro/i11b.md,ждёт обновления,31,3,3,0,3
+docs/v5/pereprogon/1/nk.property.legal__annual_tax.csv,nk/property/legal.py::annual_tax,docs/v5/yadro/p33.md,ждёт обновления,14,0,0,0,33
+docs/v5/pereprogon/1/nk.property.legal__base_elec_networks.csv,nk/property/legal.py::base_elec_networks,docs/v5/yadro/p33.md,ждёт обновления,10,0,0,0,8
+docs/v5/pereprogon/1/nk.property.legal__current_payments.csv,nk/property/legal.py::current_payments,docs/v5/yadro/p33.md,ждёт обновления,16,1,1,1,11
+docs/v5/pereprogon/1/nk.property.legal__payer_in_case.csv,nk/property/legal.py::payer_in_case,docs/v5/yadro/p33.md,ждёт обновления,17,0,0,0,9
+docs/v5/pereprogon/1/nk.social.contrib__ip_self_contrib.csv,nk/social/contrib.py::ip_self_contrib,docs/v5/yadro/p36.md,ждёт обновления,45,1,1,0,25
+docs/v5/pereprogon/1/nk.subsoil.accounting__separate_accounting_required.csv,nk/subsoil/accounting.py::separate_accounting_required,docs/v5/yadro/p38.md,ждёт обновления,24,3,3,4,14
+docs/v5/pereprogon/1/nk.subsoil.bonus__tax_period.csv,nk/subsoil/bonus.py::tax_period,docs/v5/yadro/p38.md,ждёт обновления,16,1,1,0,8
+docs/v5/pereprogon/1/nk.subsoil.excess_profit__tax.csv,nk/subsoil/excess_profit.py::tax,docs/v5/yadro/p39.md,ждёт обновления,22,0,0,0,11
+docs/v5/pereprogon/1/nk.subsoil.excess_profit__taxable_object.csv,nk/subsoil/excess_profit.py::taxable_object,,не затронута,5,0,0,0,0
+docs/v5/pereprogon/1/nk.subsoil.ndpi_min__coal_coefficient.csv,nk/subsoil/ndpi_min.py::coal_coefficient,docs/v5/yadro/p40.md,ждёт обновления,22,0,0,0,8
+docs/v5/pereprogon/1/nk.subsoil.rent_export__tax.csv,nk/subsoil/rent_export.py::tax,docs/v5/yadro/p40.md,ждёт обновления,9,0,0,0,4
+docs/v5/pereprogon/1/nk.total__osms_disability_exempt.csv,nk/total.py::osms_disability_exempt,docs/v5/yadro/w1c_total.md,обновлена,14,0,0,0,0
+docs/v5/pereprogon/1/nk.transition__real_estate_gain_taxable.csv,nk/transition.py::real_estate_gain_taxable,docs/v5/yadro/p41.md,ждёт обновления,23,3,3,0,12
+docs/v5/pereprogon/1/nk.transition__snr_transition.csv,nk/transition.py::snr_transition,docs/v5/yadro/p41.md,ждёт обновления,13,1,1,0,7
+docs/v5/pereprogon/1/nk.vat_pop__social_tax_year.csv,nk/vat_pop.py::social_tax_year,docs/v5/yadro/w_vat_pop.md,ждёт обновления,28,8,6,0,29
+docs/v5/pereprogon/1/nk.verify.thresholds__split_benefit_z3.csv,nk/verify/thresholds.py::split_benefit_z3,docs/v5/yadro/i11a.md; docs/v5/yadro/p42.md,обновлена,20,0,0,0,0
+docs/v5/pereprogon/2/nk.admin.registration___add_months.csv,nk/admin/registration.py::_add_months,,не затронута,8,0,0,0,0
+docs/v5/pereprogon/2/nk.admin.vat_refund__excess_refund_categories.csv,nk/admin/vat_refund.py::excess_refund_categories,docs/v5/yadro/p04.md,ждёт обновления,12,1,1,0,7
+docs/v5/pereprogon/2/nk.compare__too_social.csv,nk/compare.py::too_social,docs/v5/yadro/p05.md,ждёт обновления,27,0,0,0,11
+docs/v5/pereprogon/2/nk.core.calendar__add_workdays.csv,nk/core/calendar.py::add_workdays,,не затронута,20,0,0,0,0
+docs/v5/pereprogon/2/nk.eaeu.vat__is_payer_eaeu_import.csv,nk/eaeu/vat.py::is_payer_eaeu_import,docs/v5/yadro/p06.md,ждёт обновления,14,1,1,5,9
+docs/v5/pereprogon/2/nk.eaeu.vat_docs__lease_import_value.csv,nk/eaeu/vat_docs.py::lease_import_value,docs/v5/yadro/p06.md,ждёт обновления,27,0,0,0,16
+docs/v5/pereprogon/2/nk.excise.tax__fuel_sale_sphere.csv,nk/excise/tax.py::fuel_sale_sphere,docs/v5/yadro/p08.md,ждёт обновления,21,1,1,0,13
+docs/v5/pereprogon/2/nk.fees.gosposhlina_667__notary_fee.csv,nk/fees/gosposhlina_667.py::notary_fee,docs/v5/yadro/p09.md,ждёт обновления,39,1,1,0,3
+docs/v5/pereprogon/2/nk.fees.gosposhlina_667__notary_real_estate_fee.csv,nk/fees/gosposhlina_667.py::notary_real_estate_fee,docs/v5/yadro/p09.md,ждёт обновления,20,1,1,0,5
+docs/v5/pereprogon/2/nk.ipn.personal__total_income.csv,nk/ipn/personal.py::total_income,docs/v5/yadro/p13.md,ждёт обновления,11,0,0,0,4
+docs/v5/pereprogon/2/nk.ipn.self_declared___last_day_415.csv,nk/ipn/self_declared.py::_last_day_415,,не затронута,9,0,0,0,0
+docs/v5/pereprogon/2/nk.ipn.self_declared__tax_period.csv,nk/ipn/self_declared.py::tax_period,docs/v5/yadro/p15.md,ждёт обновления,13,3,3,0,4
+docs/v5/pereprogon/2/nk.kpn.core__rate.csv,nk/kpn/core.py::rate,docs/v5/yadro/p17.md,ждёт обновления,18,0,0,0,10
+docs/v5/pereprogon/2/nk.kpn.gains__disposal_result.csv,nk/kpn/gains.py::disposal_result,docs/v5/yadro/p18.md,ждёт обновления,54,2,2,0,15
+docs/v5/pereprogon/2/nk.kpn.income_items__compensation_income.csv,nk/kpn/income_items.py::compensation_income,docs/v5/yadro/i11b.md; docs/v5/yadro/p19.md,ждёт обновления,20,1,0,1,11
+docs/v5/pereprogon/2/nk.kpn.payment__new_person_advance_payer.csv,nk/kpn/payment.py::new_person_advance_payer,docs/v5/yadro/p20.md,ждёт обновления,17,1,1,0,14
+docs/v5/pereprogon/2/nk.kpn.reduction_337__disabled_workers_reduction.csv,nk/kpn/reduction_337.py::disabled_workers_reduction,,не затронута,5,0,0,0,0
+docs/v5/pereprogon/2/nk.kpn.source__source_tax.csv,nk/kpn/source.py::source_tax,docs/v5/yadro/i11b.md; docs/v5/yadro/p21.md,ждёт обновления,39,1,1,0,16
+docs/v5/pereprogon/2/nk.kpn2.cfc_reductions__period_adjustment.csv,nk/kpn2/cfc_reductions.py::period_adjustment,docs/v5/yadro/p22.md,ждёт обновления,20,3,3,0,5
+docs/v5/pereprogon/2/nk.land.tax__due.csv,nk/land/tax.py::due,docs/v5/yadro/p23.md,ждёт обновления,10,2,2,0,11
+docs/v5/pereprogon/2/nk.land.tax__not_payer.csv,nk/land/tax.py::not_payer,docs/v5/yadro/p23.md,ждёт обновления,14,1,1,0,1
+docs/v5/pereprogon/2/nk.marginal__run.csv,nk/marginal.py::run,,не затронута,29,0,0,0,0
+docs/v5/pereprogon/2/nk.nds.invoice__invoice_on_time.csv,nk/nds/invoice.py::invoice_on_time,docs/v5/yadro/p25.md,ждёт обновления,39,3,3,1,11
+docs/v5/pereprogon/2/nk.nds.invoice__invoice_required.csv,nk/nds/invoice.py::invoice_required,docs/v5/yadro/p25.md,ждёт обновления,32,1,1,0,16
+docs/v5/pereprogon/2/nk.nds.invoice__paper_entry_deadline.csv,nk/nds/invoice.py::paper_entry_deadline,docs/v5/yadro/p25.md,ждёт обновления,10,2,2,0,26
+docs/v5/pereprogon/2/nk.nonres.pe_tax__pe_credit_for_withheld.csv,nk/nonres/pe_tax.py::pe_credit_for_withheld,docs/v5/yadro/p29.md,ждёт обновления,21,1,1,0,23
+docs/v5/pereprogon/2/nk.nonres.source_income__claim_income_buyer.csv,nk/nonres/source_income.py::claim_income_buyer,docs/v5/yadro/p29.md,ждёт обновления,15,0,0,2,7
+docs/v5/pereprogon/2/nk.nonres.source_income__material_benefit_income.csv,nk/nonres/source_income.py::material_benefit_income,docs/v5/yadro/p29.md,ждёт обновления,13,1,0,0,11
+docs/v5/pereprogon/2/nk.nonres.treaty_refund__filing_window.csv,nk/nonres/treaty_refund.py::filing_window,docs/v5/yadro/p30.md,ждёт обновления,15,2,2,1,14
+docs/v5/pereprogon/2/nk.prefs.invest__solid_term.csv,nk/prefs/invest.py::solid_term,docs/v5/yadro/p31.md,ждёт обновления,12,0,0,0,1
+docs/v5/pereprogon/2/nk.property.individual__exempt_value.csv,nk/property/individual.py::exempt_value,docs/v5/yadro/p32.md,ждёт обновления,19,1,1,0,21
+docs/v5/pereprogon/2/nk.property.individual__statutory_value.csv,nk/property/individual.py::statutory_value,docs/v5/yadro/p32.md,ждёт обновления,19,0,0,0,7
+docs/v5/pereprogon/2/nk.property.legal__leased_share.csv,nk/property/legal.py::leased_share,docs/v5/yadro/p33.md,ждёт обновления,11,0,0,0,6
+docs/v5/pereprogon/2/nk.regimes.core__self_employed_month.csv,nk/regimes/core.py::self_employed_month,docs/v5/yadro/p34.md,ждёт обновления,27,0,0,0,28
+docs/v5/pereprogon/2/nk.run2__is_disabled.csv,nk/run2.py::is_disabled,docs/v5/yadro/w1e_run2.md,обновлена,17,0,0,0,0
+docs/v5/pereprogon/2/nk.run__employer_payments.csv,nk/run.py::employer_payments,,не затронута,33,0,0,0,0
+docs/v5/pereprogon/2/nk.run__person_regime.csv,nk/run.py::person_regime,docs/v5/yadro/w_run.md,ждёт обновления,11,1,1,0,12
+docs/v5/pereprogon/2/nk.run__plots.csv,nk/run.py::plots,,не затронута,11,0,0,0,0
+docs/v5/pereprogon/2/nk.social.contrib__exclusions_429_table.csv,nk/social/contrib.py::exclusions_429_table,docs/v5/yadro/p36.md,ждёт обновления,18,0,0,0,9
+docs/v5/pereprogon/2/nk.social.rules__opvr_rate.csv,nk/social/rules.py::opvr_rate,docs/v5/yadro/p37.md,ждёт обновления,11,0,0,1,6
+docs/v5/pereprogon/2/nk.social.sn__object_employer.csv,nk/social/sn.py::object_employer,docs/v5/yadro/i11a.md; docs/v5/yadro/p38.md,ждёт обновления,21,1,1,0,13
+docs/v5/pereprogon/2/nk.subsoil.in_kind__current_payments.csv,nk/subsoil/in_kind.py::current_payments,docs/v5/yadro/p39.md,ждёт обновления,9,0,0,0,14
+docs/v5/pereprogon/2/nk.subsoil.rent_export__effective_marginal_rate.csv,nk/subsoil/rent_export.py::effective_marginal_rate,,не затронута,22,0,0,0,0
+docs/v5/pereprogon/2/nk.total__too_general.csv,nk/total.py::too_general,docs/v5/yadro/w1c_total.md,обновлена,42,0,0,0,0
+docs/v5/pereprogon/2/nk.transition__land_exempt.csv,nk/transition.py::land_exempt,docs/v5/yadro/p41.md,ждёт обновления,13,1,1,0,4
+docs/v5/pereprogon/3/nk.admin.appeal__appeal_review_deadline.csv,nk/admin/appeal.py::appeal_review_deadline,docs/v5/yadro/p01.md,ждёт обновления,13,1,1,0,1
+docs/v5/pereprogon/3/nk.admin.deferral__deferral_terminated.csv,nk/admin/deferral.py::deferral_terminated,docs/v5/yadro/p01.md,ждёт обновления,9,0,0,0,4
+docs/v5/pereprogon/3/nk.admin.documents__delivery_date.csv,nk/admin/documents.py::delivery_date,docs/v5/yadro/p01.md,ждёт обновления,17,1,1,1,6
+docs/v5/pereprogon/3/nk.admin.obligation__limitation_expiry.csv,nk/admin/obligation.py::limitation_expiry,docs/v5/yadro/i5.md; docs/v5/yadro/p02.md,ждёт обновления,29,3,3,0,23
+docs/v5/pereprogon/3/nk.admin.trust__trust_obligor.csv,nk/admin/trust.py::trust_obligor,docs/v5/yadro/p03.md,ждёт обновления,17,2,2,0,9
+docs/v5/pereprogon/3/nk.admin.vat_refund__diplomatic_vat_refund_allowed.csv,nk/admin/vat_refund.py::diplomatic_vat_refund_allowed,docs/v5/yadro/p04.md,ждёт обновления,14,0,0,0,13
+docs/v5/pereprogon/3/nk.admin.vat_refund__excess_in_kind_volume.csv,nk/admin/vat_refund.py::excess_in_kind_volume,docs/v5/yadro/p04.md,ждёт обновления,14,1,1,0,4
+docs/v5/pereprogon/3/nk.admin.vat_refund__refund_deadline.csv,nk/admin/vat_refund.py::refund_deadline,docs/v5/yadro/p04.md,ждёт обновления,9,2,2,1,20
+docs/v5/pereprogon/3/nk.admin.vat_refund__refund_schedule_kind.csv,nk/admin/vat_refund.py::refund_schedule_kind,docs/v5/yadro/p04.md,ждёт обновления,20,1,1,0,27
+docs/v5/pereprogon/3/nk.compare__worker_form.csv,nk/compare.py::worker_form,docs/v5/yadro/i11a.md; docs/v5/yadro/p05.md,ждёт обновления,33,0,0,0,7
+docs/v5/pereprogon/3/nk.excise.tax__import_alcohol_cigar_adv.csv,nk/excise/tax.py::import_alcohol_cigar_adv,docs/v5/yadro/p08.md,ждёт обновления,17,1,1,0,8
+docs/v5/pereprogon/3/nk.excise.tax__operation_date.csv,nk/excise/tax.py::operation_date,docs/v5/yadro/p08.md,ждёт обновления,51,1,1,10,25
+docs/v5/pereprogon/3/nk.fees.gosposhlina_667__notary_vehicle_sale_fee.csv,nk/fees/gosposhlina_667.py::notary_vehicle_sale_fee,docs/v5/yadro/p09.md,ждёт обновления,9,0,0,0,1
+docs/v5/pereprogon/3/nk.fees.plata_eco__declaration_deadline.csv,nk/fees/plata_eco.py::declaration_deadline,docs/v5/yadro/p09.md,ждёт обновления,10,3,3,1,12
+docs/v5/pereprogon/3/nk.fees.plata_misc__ad_monthly_fee.csv,nk/fees/plata_misc.py::ad_monthly_fee,docs/v5/yadro/p10.md,ждёт обновления,115,2,2,0,2
+docs/v5/pereprogon/3/nk.fees.plata_prirodnye__hunting_fee.csv,nk/fees/plata_prirodnye.py::hunting_fee,docs/v5/yadro/p10.md,ждёт обновления,95,1,1,0,4
+docs/v5/pereprogon/3/nk.ipn.other__ipn_private_practice.csv,nk/ipn/other.py::ipn_private_practice,docs/v5/yadro/p13.md,ждёт обновления,10,0,0,0,8
+docs/v5/pereprogon/3/nk.kpn.core__kpn_year.csv,nk/kpn/core.py::kpn_year,docs/v5/yadro/p17.md,ждёт обновления,65,0,0,0,58
+docs/v5/pereprogon/3/nk.kpn.deduct_interest__related_nonresident_services_deduction.csv,nk/kpn/deduct_interest.py::related_nonresident_services_deduction,docs/v5/yadro/p17.md,ждёт обновления,13,0,0,0,10
+docs/v5/pereprogon/3/nk.kpn.income_items__doubtful_income.csv,nk/kpn/income_items.py::doubtful_income,docs/v5/yadro/p19.md,ждёт обновления,23,4,4,0,9
+docs/v5/pereprogon/3/nk.kpn.reduction_337__securities_gain_reduction.csv,nk/kpn/reduction_337.py::securities_gain_reduction,docs/v5/yadro/p21.md,ждёт обновления,27,1,1,0,7
+docs/v5/pereprogon/3/nk.kpn2.cfc_status__nominal_rate.csv,nk/kpn2/cfc_status.py::nominal_rate,docs/v5/yadro/p22.md,ждёт обновления,6,0,0,0,4
+docs/v5/pereprogon/3/nk.marginal__marginal.csv,nk/marginal.py::marginal,,не затронута,1,0,0,0,0
+docs/v5/pereprogon/3/nk.nds.payment__rate.csv,nk/nds/payment.py::rate,docs/v5/yadro/p26.md,ждёт обновления,17,1,1,0,11
+docs/v5/pereprogon/3/nk.nds.payment__tax_period.csv,nk/nds/payment.py::tax_period,docs/v5/yadro/p26.md,ждёт обновления,5,0,0,0,7
+docs/v5/pereprogon/3/nk.nds.zero_rate__intl_carrier_leg_is_international.csv,nk/nds/zero_rate.py::intl_carrier_leg_is_international,docs/v5/yadro/p28.md,ждёт обновления,17,1,1,0,6
+docs/v5/pereprogon/3/nk.nonres.exemptions___p4.csv,nk/nonres/exemptions.py::_p4,,не затронута,9,0,0,0,0
+docs/v5/pereprogon/3/nk.nonres.rates__category_of_679.csv,nk/nonres/rates.py::category_of_679,docs/v5/yadro/p29.md,ждёт обновления,55,9,9,0,27
+docs/v5/pereprogon/3/nk.nonres.source_income__claim_assignment_income_buyer_bank.csv,nk/nonres/source_income.py::claim_assignment_income_buyer_bank,docs/v5/yadro/p29.md,ждёт обновления,10,0,0,0,1
+docs/v5/pereprogon/3/nk.nonres.treaty_refund__assistance_request_allowed.csv,nk/nonres/treaty_refund.py::assistance_request_allowed,docs/v5/yadro/p30.md,ждёт обновления,11,0,0,0,2
+docs/v5/pereprogon/3/nk.prefs.hub__info_services_reduction.csv,nk/prefs/hub.py::info_services_reduction,docs/v5/yadro/p30.md,ждёт обновления,16,0,0,0,2
+docs/v5/pereprogon/3/nk.property.individual__settlement_row.csv,nk/property/individual.py::settlement_row,docs/v5/yadro/p32.md,ждёт обновления,9,2,2,0,5
+docs/v5/pereprogon/3/nk.property.legal__network_in_base.csv,nk/property/legal.py::network_in_base,docs/v5/yadro/p33.md,ждёт обновления,11,0,0,0,5
+docs/v5/pereprogon/3/nk.regimes.core__farm_income.csv,nk/regimes/core.py::farm_income,docs/v5/yadro/p34.md; docs/v5/yadro/w1d_kfh.md,ждёт обновления,29,2,2,0,9
+docs/v5/pereprogon/3/nk.regimes.core__simplified_eligible.csv,nk/regimes/core.py::simplified_eligible,docs/v5/yadro/p34.md,ждёт обновления,18,0,0,0,15
+docs/v5/pereprogon/3/nk.run2__hh_wave2.csv,nk/run2.py::hh_wave2,docs/v5/yadro/w1e_run2.md,обновлена,83,0,0,0,0
+docs/v5/pereprogon/3/nk.run2__transport_category.csv,nk/run2.py::transport_category,docs/v5/yadro/w1e_run2.md,обновлена,21,0,0,0,0
+docs/v5/pereprogon/3/nk.run__property_gain_taxable.csv,nk/run.py::property_gain_taxable,docs/v5/yadro/w_run.md,ждёт обновления,12,0,0,0,9
+docs/v5/pereprogon/3/nk.run__run.csv,nk/run.py::run,docs/v5/yadro/w1b_platezhi_rabotodatelya.md; docs/v5/yadro/w_run.md,обновлена,25,0,0,0,0
+docs/v5/pereprogon/3/nk.social.contrib__clamp.csv,nk/social/contrib.py::clamp,,не затронута,8,0,0,0,0
+docs/v5/pereprogon/3/nk.social.contrib__employer_cost.csv,nk/social/contrib.py::employer_cost,docs/v5/yadro/i11a.md; docs/v5/yadro/p36.md,ждёт обновления,51,0,0,0,26
+docs/v5/pereprogon/3/nk.social.contrib__opvr.csv,nk/social/contrib.py::opvr,docs/v5/yadro/i11a.md; docs/v5/yadro/p36.md,ждёт обновления,17,0,0,0,17
+docs/v5/pereprogon/3/nk.social.rules__osms_ip.csv,nk/social/rules.py::osms_ip,docs/v5/yadro/p37.md,ждёт обновления,21,0,0,0,13
+docs/v5/pereprogon/3/nk.subsoil.ant__eligible.csv,nk/subsoil/ant.py::eligible,docs/v5/yadro/p38.md,ждёт обновления,23,0,0,0,18
+docs/v5/pereprogon/3/nk.subsoil.ant__rate.csv,nk/subsoil/ant.py::rate,docs/v5/yadro/p38.md,ждёт обновления,30,0,0,0,5
+docs/v5/pereprogon/3/nk.subsoil.bonus__is_payer.csv,nk/subsoil/bonus.py::is_payer,docs/v5/yadro/p38.md,ждёт обновления,8,0,0,0,2
+docs/v5/pereprogon/3/nk.subsoil.excess_profit__gross_income.csv,nk/subsoil/excess_profit.py::gross_income,docs/v5/yadro/p39.md,ждёт обновления,14,0,0,0,1
+docs/v5/pereprogon/3/nk.subsoil.excess_profit__tax_period.csv,nk/subsoil/excess_profit.py::tax_period,docs/v5/yadro/p39.md,ждёт обновления,17,1,1,0,2
+docs/v5/pereprogon/3/nk.subsoil.historic__schedule.csv,nk/subsoil/historic.py::schedule,docs/v5/yadro/p39.md,ждёт обновления,27,2,2,0,19
+docs/v5/pereprogon/3/nk.subsoil.ndpi_hc__split_volume.csv,nk/subsoil/ndpi_hc.py::split_volume,docs/v5/yadro/p39.md,ждёт обновления,27,1,1,0,19
+docs/v5/pereprogon/3/nk.subsoil.ndpi_hc__value_of_parts.csv,nk/subsoil/ndpi_hc.py::value_of_parts,docs/v5/yadro/p39.md,ждёт обновления,17,1,1,0,6
+docs/v5/pereprogon/3/nk.subsoil.ndpi_min__payment_due.csv,nk/subsoil/ndpi_min.py::payment_due,docs/v5/yadro/p40.md,ждёт обновления,7,4,4,0,11
+docs/v5/pereprogon/3/nk.total__self_employed.csv,nk/total.py::self_employed,docs/v5/yadro/i11a.md; docs/v5/yadro/w1c_total.md,обновлена,48,0,0,0,0
+docs/v5/pereprogon/3/nk.transition__housing_ddu_exempt.csv,nk/transition.py::housing_ddu_exempt,docs/v5/yadro/p41.md,ждёт обновления,15,1,0,0,10
+docs/v5/pereprogon/3/nk.transition__investment_contract_terms_survive.csv,nk/transition.py::investment_contract_terms_survive,docs/v5/yadro/p41.md,ждёт обновления,18,4,4,0,7
+docs/v5/pereprogon/3/nk.transport.tax__excluded_from_person_benefit.csv,nk/transport/tax.py::excluded_from_person_benefit,docs/v5/yadro/p42.md,ждёт обновления,7,1,1,0,1
+docs/v5/pereprogon/3/nk.transport.tax__service_years.csv,nk/transport/tax.py::service_years,,не затронута,3,0,0,0,0
+docs/v5/pereprogon/3/nk.transport.tax__surcharge.csv,nk/transport/tax.py::surcharge,docs/v5/yadro/p42.md,ждёт обновления,9,1,1,0,1
+docs/v5/pereprogon/3/nk.vat_pop___first_year_share.csv,nk/vat_pop.py::_first_year_share,,не затронута,6,1,0,0,0
+docs/v5/pereprogon/4/nk.admin.audit_proc__audit_end_date.csv,nk/admin/audit_proc.py::audit_end_date,docs/v5/yadro/p01.md,ждёт обновления,11,1,1,0,1
+docs/v5/pereprogon/4/nk.admin.closure__closure_report_deadline.csv,nk/admin/closure.py::closure_report_deadline,docs/v5/yadro/p01.md,ждёт обновления,27,1,1,0,5
+docs/v5/pereprogon/4/nk.admin.measures__execution_deadline.csv,nk/admin/measures.py::execution_deadline,docs/v5/yadro/p01.md,ждёт обновления,14,1,1,0,3
+docs/v5/pereprogon/4/nk.admin.obligation__penalty_amount.csv,nk/admin/obligation.py::penalty_amount,docs/v5/yadro/p02.md,ждёт обновления,30,2,0,0,12
+docs/v5/pereprogon/4/nk.admin.vat_refund__refundable_excess.csv,nk/admin/vat_refund.py::refundable_excess,docs/v5/yadro/p04.md,ждёт обновления,16,1,0,0,19
+docs/v5/pereprogon/4/nk.compare__worker_form_ip.csv,nk/compare.py::worker_form_ip,docs/v5/yadro/i11a.md; docs/v5/yadro/p05.md,ждёт обновления,20,1,0,0,5
+docs/v5/pereprogon/4/nk.core.calendar__next_workday.csv,nk/core/calendar.py::next_workday,,не затронута,9,0,0,0,0
+docs/v5/pereprogon/4/nk.eaeu.vat_docs__commission_turnover.csv,nk/eaeu/vat_docs.py::commission_turnover,docs/v5/yadro/p06.md,ждёт обновления,9,0,0,0,4
+docs/v5/pereprogon/4/nk.ecom.foreign_vat__kz_buyer.csv,nk/ecom/foreign_vat.py::kz_buyer,docs/v5/yadro/p07.md,ждёт обновления,13,0,0,0,10
+docs/v5/pereprogon/4/nk.excise.tax__payment_deadline.csv,nk/excise/tax.py::payment_deadline,docs/v5/yadro/p08.md,ждёт обновления,20,2,1,0,20
+docs/v5/pereprogon/4/nk.fees.plata_eco__rate_mrp.csv,nk/fees/plata_eco.py::rate_mrp,docs/v5/yadro/p09.md,ждёт обновления,191,0,0,0,2
+docs/v5/pereprogon/4/nk.fees.plata_land__subsoil_pay_dates.csv,nk/fees/plata_land.py::subsoil_pay_dates,docs/v5/yadro/p09.md,ждёт обновления,9,3,3,0,11
+docs/v5/pereprogon/4/nk.fees.sbory__axle_fee.csv,nk/fees/sbory.py::axle_fee,docs/v5/yadro/p10.md,ждёт обновления,15,1,1,0,5
+docs/v5/pereprogon/4/nk.ipn.agent_source__dr_remit_deadline.csv,nk/ipn/agent_source.py::dr_remit_deadline,docs/v5/yadro/p12.md,ждёт обновления,16,1,1,0,1
+docs/v5/pereprogon/4/nk.ipn.income_kinds__worker_noncash_income.csv,nk/ipn/income_kinds.py::worker_noncash_income,docs/v5/yadro/p13.md,ждёт обновления,28,1,1,0,4
+docs/v5/pereprogon/4/nk.ipn.other___two_step.csv,nk/ipn/other.py::_two_step,,не затронута,8,0,0,0,0
+docs/v5/pereprogon/4/nk.ipn.other__ipn_ip_general.csv,nk/ipn/other.py::ipn_ip_general,docs/v5/yadro/p13.md,ждёт обновления,18,2,2,0,5
+docs/v5/pereprogon/4/nk.ipn.personal__ipn_due.csv,nk/ipn/personal.py::ipn_due,docs/v5/yadro/p13.md,ждёт обновления,10,1,1,0,6
+docs/v5/pereprogon/4/nk.kpn.fixed_assets__small_balance_deduction.csv,nk/kpn/fixed_assets.py::small_balance_deduction,docs/v5/yadro/i11b.md; docs/v5/yadro/p18.md,ждёт обновления,12,1,1,0,15
+docs/v5/pereprogon/4/nk.kpn.gains__category_total.csv,nk/kpn/gains.py::category_total,docs/v5/yadro/p18.md,ждёт обновления,29,1,1,0,16
+docs/v5/pereprogon/4/nk.kpn.rates__kpn_by_activity.csv,nk/kpn/rates.py::kpn_by_activity,docs/v5/yadro/p20.md,ждёт обновления,26,1,1,0,25
+docs/v5/pereprogon/4/nk.kpn.status__agri_coop_provisions_apply.csv,nk/kpn/status.py::agri_coop_provisions_apply,docs/v5/yadro/p21.md,ждёт обновления,6,0,0,0,7
+docs/v5/pereprogon/4/nk.kpn2.cfc_reductions__group_dividends_reduction.csv,nk/kpn2/cfc_reductions.py::group_dividends_reduction,docs/v5/yadro/p22.md,ждёт обновления,18,0,0,0,5
+docs/v5/pereprogon/4/nk.kpn2.derivatives__is_long_term.csv,nk/kpn2/derivatives.py::is_long_term,docs/v5/yadro/p22.md,ждёт обновления,9,0,0,0,3
+docs/v5/pereprogon/4/nk.kpn2.subsoil__in_kind_tax_payment.csv,nk/kpn2/subsoil.py::in_kind_tax_payment,docs/v5/yadro/p22.md,ждёт обновления,16,0,0,0,3
+docs/v5/pereprogon/4/nk.kpn2.subsoil_balances__transfer_to_continuing_contracts.csv,nk/kpn2/subsoil_balances.py::transfer_to_continuing_contracts,docs/v5/yadro/i11b.md; docs/v5/yadro/p22.md,ждёт обновления,21,2,2,3,7
+docs/v5/pereprogon/4/nk.land.tax__bonitet_rate.csv,nk/land/tax.py::bonitet_rate,,не затронута,11,0,0,0,0
+docs/v5/pereprogon/4/nk.land.tax__settlement_rate.csv,nk/land/tax.py::settlement_rate,docs/v5/yadro/p23.md,ждёт обновления,17,0,0,1,3
+docs/v5/pereprogon/4/nk.nds.core__vat_rate.csv,nk/nds/core.py::vat_rate,docs/v5/yadro/p24.md,ждёт обновления,19,2,2,0,12
+docs/v5/pereprogon/4/nk.nds.credit__credit_adjustment_agri_zero.csv,nk/nds/credit.py::credit_adjustment_agri_zero,docs/v5/yadro/p24.md,ждёт обновления,7,0,0,0,7
+docs/v5/pereprogon/4/nk.nds.credit_methods__additional_credit.csv,nk/nds/credit_methods.py::additional_credit,docs/v5/yadro/p25.md,ждёт обновления,17,0,0,0,8
+docs/v5/pereprogon/4/nk.nds.payment__payment_due.csv,nk/nds/payment.py::payment_due,docs/v5/yadro/p26.md,ждёт обновления,15,3,3,0,8
+docs/v5/pereprogon/4/nk.nds.turnover__nonresident_purchase_turnover.csv,nk/nds/turnover.py::nonresident_purchase_turnover,docs/v5/yadro/p27.md,ждёт обновления,28,0,0,0,5
+docs/v5/pereprogon/4/nk.nonres.individuals__source_tax_individual.csv,nk/nonres/individuals.py::source_tax_individual,docs/v5/yadro/p29.md,ждёт обновления,36,5,5,0,19
+docs/v5/pereprogon/4/nk.nonres.pe_tax__pe_total_burden.csv,nk/nonres/pe_tax.py::pe_total_burden,docs/v5/yadro/p29.md,ждёт обновления,17,0,0,0,13
+docs/v5/pereprogon/4/nk.plots_itog__main.csv,nk/plots_itog.py::main,,не затронута,5,0,0,0,0
+docs/v5/pereprogon/4/nk.prefs.invest__stable_rate.csv,nk/prefs/invest.py::stable_rate,docs/v5/yadro/p31.md,ждёт обновления,12,0,0,0,7
+docs/v5/pereprogon/4/nk.property.individual__exempt_land.csv,nk/property/individual.py::exempt_land,docs/v5/yadro/p32.md,ждёт обновления,19,0,0,0,19
+docs/v5/pereprogon/4/nk.property.legal__is_object.csv,nk/property/legal.py::is_object,docs/v5/yadro/p33.md,ждёт обновления,28,1,1,0,4
+docs/v5/pereprogon/4/nk.run___nonresident_dividends.csv,nk/run.py::_nonresident_dividends,,не затронута,7,0,0,0,0
+docs/v5/pereprogon/4/nk.social.contrib__social_contrib.csv,nk/social/contrib.py::social_contrib,docs/v5/yadro/p36.md,ждёт обновления,14,0,0,0,14
+docs/v5/pereprogon/4/nk.social.rules__so_subject.csv,nk/social/rules.py::so_subject,docs/v5/yadro/p37.md,ждёт обновления,24,1,1,0,4
+docs/v5/pereprogon/4/nk.social.sn__sn_ip.csv,nk/social/sn.py::sn_ip,docs/v5/yadro/p38.md,ждёт обновления,25,0,0,0,7
+docs/v5/pereprogon/4/nk.subsoil.ant__tax_base.csv,nk/subsoil/ant.py::tax_base,,не затронута,16,0,0,0,0
+docs/v5/pereprogon/4/nk.subsoil.ndpi_hc__ndpi_gas.csv,nk/subsoil/ndpi_hc.py::ndpi_gas,docs/v5/yadro/p39.md,ждёт обновления,13,1,1,0,1
+docs/v5/pereprogon/4/nk.subsoil.ndpi_min__gold_rate.csv,nk/subsoil/ndpi_min.py::gold_rate,docs/v5/yadro/p40.md,ждёт обновления,17,0,0,0,5
+docs/v5/pereprogon/4/nk.subsoil.ndpi_min__low_profit_option.csv,nk/subsoil/ndpi_min.py::low_profit_option,docs/v5/yadro/p40.md,ждёт обновления,8,0,0,0,1
+docs/v5/pereprogon/4/nk.subsoil.ndpi_min__water_tax.csv,nk/subsoil/ndpi_min.py::water_tax,docs/v5/yadro/p40.md,ждёт обновления,19,0,0,0,6
+docs/v5/pereprogon/4/nk.subsoil.rent_export___second_month_day.csv,nk/subsoil/rent_export.py::_second_month_day,docs/v5/yadro/p40.md,ждёт обновления,8,4,4,1,12
+docs/v5/pereprogon/4/nk.subsoil.rent_export__rate_for_price.csv,nk/subsoil/rent_export.py::rate_for_price,,не затронута,20,0,0,0,0
+docs/v5/pereprogon/4/nk.transition__insurer_2026_adjustments.csv,nk/transition.py::insurer_2026_adjustments,docs/v5/yadro/p41.md,ждёт обновления,20,1,1,0,7
+docs/v5/pereprogon/5/nk.admin.audit_proc__barter_documents_ok.csv,nk/admin/audit_proc.py::barter_documents_ok,docs/v5/yadro/p01.md,ждёт обновления,10,2,2,0,2
+docs/v5/pereprogon/5/nk.admin.audit_proc__vat_refund_amount.csv,nk/admin/audit_proc.py::vat_refund_amount,docs/v5/yadro/p01.md,ждёт обновления,23,2,2,0,8
+docs/v5/pereprogon/5/nk.admin.excise_control__marking_required.csv,nk/admin/excise_control.py::marking_required,docs/v5/yadro/p01.md,ждёт обновления,25,2,2,0,3
+docs/v5/pereprogon/5/nk.admin.obligation__limitation_start_end.csv,nk/admin/obligation.py::limitation_start_end,docs/v5/yadro/p02.md,ждёт обновления,20,2,2,0,7
+docs/v5/pereprogon/5/nk.compare__farm_oyr.csv,nk/compare.py::farm_oyr,docs/v5/yadro/p05.md; docs/v5/yadro/w1d_kfh.md,ждёт обновления,18,1,1,0,12
+docs/v5/pereprogon/5/nk.compare__farm_special.csv,nk/compare.py::farm_special,docs/v5/yadro/p05.md,ждёт обновления,71,0,0,0,17
+docs/v5/pereprogon/5/nk.compare__worker_form_hub.csv,nk/compare.py::worker_form_hub,docs/v5/yadro/p05.md,ждёт обновления,23,1,0,0,8
+docs/v5/pereprogon/5/nk.compare__worker_form_simpl.csv,nk/compare.py::worker_form_simpl,docs/v5/yadro/i11a.md; docs/v5/yadro/p05.md,ждёт обновления,27,0,0,0,7
+docs/v5/pereprogon/5/nk.excise.tax__deduction.csv,nk/excise/tax.py::deduction,docs/v5/yadro/p08.md,ждёт обновления,33,2,2,0,11
+docs/v5/pereprogon/5/nk.excise.tax__rate.csv,nk/excise/tax.py::rate,docs/v5/yadro/p08.md,ждёт обновления,23,1,1,0,1
+docs/v5/pereprogon/5/nk.fees.gosposhlina_667__court_exempt.csv,nk/fees/gosposhlina_667.py::court_exempt,docs/v5/yadro/p09.md,ждёт обновления,52,2,2,0,6
+docs/v5/pereprogon/5/nk.fees.gosposhlina__is_fee_object.csv,nk/fees/gosposhlina.py::is_fee_object,docs/v5/yadro/p09.md,ждёт обновления,37,4,4,0,7
+docs/v5/pereprogon/5/nk.ipn.other__private_practice_taxable.csv,nk/ipn/other.py::private_practice_taxable,docs/v5/yadro/p13.md,ждёт обновления,23,0,0,0,16
+docs/v5/pereprogon/5/nk.ipn.reductions__social_deduction_full.csv,nk/ipn/reductions.py::social_deduction_full,docs/v5/yadro/p14.md,ждёт обновления,23,1,1,0,6
+docs/v5/pereprogon/5/nk.ipn.self_declared__labor_immigrant_excess.csv,nk/ipn/self_declared.py::labor_immigrant_excess,docs/v5/yadro/p15.md,ждёт обновления,12,0,0,0,7
+docs/v5/pereprogon/5/nk.ipn.self_declared__labor_immigrant_tax.csv,nk/ipn/self_declared.py::labor_immigrant_tax,docs/v5/yadro/p15.md,ждёт обновления,10,0,0,0,23
+docs/v5/pereprogon/5/nk.ipn.self_declared__must_file_declaration.csv,nk/ipn/self_declared.py::must_file_declaration,docs/v5/yadro/p15.md,ждёт обновления,38,0,0,0,13
+docs/v5/pereprogon/5/nk.kpn.payment__advance_payer.csv,nk/kpn/payment.py::advance_payer,docs/v5/yadro/i11b.md; docs/v5/yadro/p20.md,ждёт обновления,36,0,0,0,18
+docs/v5/pereprogon/5/nk.kpn.status__astana_hub_participant.csv,nk/kpn/status.py::astana_hub_participant,docs/v5/yadro/p21.md,ждёт обновления,17,0,0,0,8
+docs/v5/pereprogon/5/nk.kpn2.provisions__bank_provision_deduction.csv,nk/kpn2/provisions.py::bank_provision_deduction,docs/v5/yadro/p22.md,ждёт обновления,16,0,0,0,1
+docs/v5/pereprogon/5/nk.kpn2.subsoil__research_deduction.csv,nk/kpn2/subsoil.py::research_deduction,docs/v5/yadro/p22.md,ждёт обновления,23,0,0,0,9
+docs/v5/pereprogon/5/nk.kpn2.subsoil_balances__closing_balance.csv,nk/kpn2/subsoil_balances.py::closing_balance,docs/v5/yadro/p22.md,ждёт обновления,33,0,0,0,7
+docs/v5/pereprogon/5/nk.land.tax__annual_tax.csv,nk/land/tax.py::annual_tax,docs/v5/yadro/p23.md,ждёт обновления,44,3,3,0,29
+docs/v5/pereprogon/5/nk.land.tax__base_rate.csv,nk/land/tax.py::base_rate,docs/v5/yadro/p23.md,ждёт обновления,49,4,4,0,7
+docs/v5/pereprogon/5/nk.land.tax__is_object.csv,nk/land/tax.py::is_object,docs/v5/yadro/p23.md,ждёт обновления,10,0,0,0,6
+docs/v5/pereprogon/5/nk.nds.core__must_register.csv,nk/nds/core.py::must_register,docs/v5/yadro/p24.md,ждёт обновления,18,0,0,0,10
+docs/v5/pereprogon/5/nk.nds.credit_methods__proportional_credit.csv,nk/nds/credit_methods.py::proportional_credit,docs/v5/yadro/p25.md,ждёт обновления,19,0,0,0,5
+docs/v5/pereprogon/5/nk.nds.exempt_list__import_exempt.csv,nk/nds/exempt_list.py::import_exempt,docs/v5/yadro/p25.md,ждёт обновления,54,1,1,0,7
+docs/v5/pereprogon/5/nk.nds.turnover_size__commission_size.csv,nk/nds/turnover_size.py::commission_size,docs/v5/yadro/p27.md,ждёт обновления,10,0,0,0,2
+docs/v5/pereprogon/5/nk.nonres.source_income__claim_assignment_income_assignor.csv,nk/nonres/source_income.py::claim_assignment_income_assignor,docs/v5/yadro/p29.md,ждёт обновления,9,0,0,0,2
+docs/v5/pereprogon/5/nk.prefs.hub__hub_kpn.csv,nk/prefs/hub.py::hub_kpn,docs/v5/yadro/p30.md,ждёт обновления,35,2,2,0,21
+docs/v5/pereprogon/5/nk.property.individual__payer_in_case.csv,nk/property/individual.py::payer_in_case,docs/v5/yadro/p32.md,ждёт обновления,19,0,0,1,14
+docs/v5/pereprogon/5/nk.property.individual__progressive_tax.csv,nk/property/individual.py::progressive_tax,docs/v5/yadro/p32.md,ждёт обновления,38,0,0,0,3
+docs/v5/pereprogon/5/nk.property.individual__tax_base_choice.csv,nk/property/individual.py::tax_base_choice,docs/v5/yadro/p32.md,ждёт обновления,7,0,0,0,4
+docs/v5/pereprogon/5/nk.property.individual__yard_plot_tax.csv,nk/property/individual.py::yard_plot_tax,docs/v5/yadro/p32.md,ждёт обновления,17,0,0,0,4
+docs/v5/pereprogon/5/nk.regimes.core__simplified_year.csv,nk/regimes/core.py::simplified_year,docs/v5/yadro/p34.md,ждёт обновления,27,3,3,0,35
+docs/v5/pereprogon/5/nk.run2__housing_objects.csv,nk/run2.py::housing_objects,docs/v5/yadro/w1e_run2.md,обновлена,42,0,0,0,0
+docs/v5/pereprogon/5/nk.run2__lonely_pensioner_hh_ids.csv,nk/run2.py::lonely_pensioner_hh_ids,docs/v5/yadro/w1e_run2.md,обновлена,14,0,0,0,0
+docs/v5/pereprogon/5/nk.run___income_tax_variants.csv,nk/run.py::_income_tax_variants,,не затронута,8,0,0,0,0
+docs/v5/pereprogon/5/nk.run__subject_burden.csv,nk/run.py::subject_burden,docs/v5/yadro/i11a.md; docs/v5/yadro/w1b_platezhi_rabotodatelya.md; docs/v5/yadro/w_run.md,обновлена,70,0,0,0,0
+docs/v5/pereprogon/5/nk.social.rules__osms_exempt.csv,nk/social/rules.py::osms_exempt,docs/v5/yadro/p37.md,ждёт обновления,39,10,10,1,20
+docs/v5/pereprogon/5/nk.subsoil.ant__ant_form_600.csv,nk/subsoil/ant.py::ant_form_600,docs/v5/yadro/p38.md,ждёт обновления,13,3,3,0,6
+docs/v5/pereprogon/5/nk.subsoil.ndpi_min__period_end.csv,nk/subsoil/ndpi_min.py::period_end,docs/v5/yadro/p40.md,ждёт обновления,6,0,0,0,9
+docs/v5/pereprogon/5/nk.subsoil.ndpi_min__zero_rate_60_months.csv,nk/subsoil/ndpi_min.py::zero_rate_60_months,docs/v5/yadro/p40.md,ждёт обновления,27,4,4,0,11
+docs/v5/pereprogon/5/nk.subsoil.royalty__chapter_active.csv,nk/subsoil/royalty.py::chapter_active,,не затронута,6,0,0,0,0
+docs/v5/pereprogon/5/nk.total___add.csv,nk/total.py::_add,,не затронута,5,0,0,0,0
+docs/v5/pereprogon/5/nk.total___close.csv,nk/total.py::_close,docs/v5/yadro/w1c_total.md,обновлена,10,0,0,0,0
+docs/v5/pereprogon/5/nk.total__other_has_benefits.csv,nk/total.py::other_has_benefits,docs/v5/yadro/w1c_total.md,обновлена,10,0,0,0,0
+docs/v5/pereprogon/5/nk.total__worker.csv,nk/total.py::worker,docs/v5/yadro/i11a.md; docs/v5/yadro/w1c_total.md,обновлена,75,2,0,0,0
+docs/v5/pereprogon/5/nk.transition___before_start.csv,nk/transition.py::_before_start,docs/v5/yadro/p41.md,ждёт обновления,13,1,1,0,1
+docs/v5/pereprogon/5/nk.transition__housing_exempt.csv,nk/transition.py::housing_exempt,docs/v5/yadro/p41.md,ждёт обновления,10,2,1,0,18
+docs/v5/pereprogon/5/nk.transport.tax__aircraft_age_coef.csv,nk/transport/tax.py::aircraft_age_coef,docs/v5/yadro/p42.md,обновлена,7,0,0,0,0
+docs/v5/pereprogon/5/nk.transport.tax__annual_tax.csv,nk/transport/tax.py::annual_tax,docs/v5/yadro/p42.md,ждёт обновления,46,0,0,0,2
+docs/v5/pereprogon/5/nk.transport.tax__rate_mrp.csv,nk/transport/tax.py::rate_mrp,docs/v5/yadro/p42.md,ждёт обновления,31,0,0,0,2
+docs/v5/pereprogon/6/nk.admin.audit_proc__notification_served_date.csv,nk/admin/audit_proc.py::notification_served_date,docs/v5/yadro/p01.md,ждёт обновления,13,2,2,0,6
+docs/v5/pereprogon/6/nk.admin.audit_proc__vat_audit_periods.csv,nk/admin/audit_proc.py::vat_audit_periods,docs/v5/yadro/i11b.md; docs/v5/yadro/p01.md,ждёт обновления,20,5,4,5,13
+docs/v5/pereprogon/6/nk.admin.audit_terms__indirect_method_applies_to_individual.csv,nk/admin/audit_terms.py::indirect_method_applies_to_individual,docs/v5/yadro/p01.md,ждёт обновления,10,0,0,0,1
+docs/v5/pereprogon/6/nk.admin.deferral__max_term_months.csv,nk/admin/deferral.py::max_term_months,docs/v5/yadro/p01.md,ждёт обновления,6,0,0,0,3
+docs/v5/pereprogon/6/nk.admin.obligation__penalty_accrues.csv,nk/admin/obligation.py::penalty_accrues,docs/v5/yadro/p02.md,ждёт обновления,33,3,3,0,20
+docs/v5/pereprogon/6/nk.admin.trust__founder_trust_income.csv,nk/admin/trust.py::founder_trust_income,docs/v5/yadro/p03.md,ждёт обновления,12,2,1,0,6
+docs/v5/pereprogon/6/nk.admin.trust__manager_individual_options.csv,nk/admin/trust.py::manager_individual_options,docs/v5/yadro/p03.md,ждёт обновления,20,1,1,0,6
+docs/v5/pereprogon/6/nk.admin.vat_refund__simplified_refund_allowed.csv,nk/admin/vat_refund.py::simplified_refund_allowed,docs/v5/yadro/p04.md,ждёт обновления,14,0,0,0,9
+docs/v5/pereprogon/6/nk.compare__agri_vat_credit.csv,nk/compare.py::agri_vat_credit,docs/v5/yadro/p05.md,ждёт обновления,23,0,0,0,28
+docs/v5/pereprogon/6/nk.compare__table.csv,nk/compare.py::table,docs/v5/yadro/p05.md,ждёт обновления,21,1,1,0,4
+docs/v5/pereprogon/6/nk.compare__too.csv,nk/compare.py::too,docs/v5/yadro/p05.md,ждёт обновления,18,0,0,0,41
+docs/v5/pereprogon/6/nk.compare__too_hub.csv,nk/compare.py::too_hub,docs/v5/yadro/p05.md,ждёт обновления,27,0,0,0,12
+docs/v5/pereprogon/6/nk.compare__too_simpl.csv,nk/compare.py::too_simpl,docs/v5/yadro/p05.md,ждёт обновления,27,0,0,0,17
+docs/v5/pereprogon/6/nk.core.calendar__non_working_days.csv,nk/core/calendar.py::non_working_days,docs/v5/yadro/p06.md,ждёт обновления,14,1,1,0,2
+docs/v5/pereprogon/6/nk.core.sunset__sunset_active.csv,nk/core/sunset.py::sunset_active,docs/v5/yadro/p06.md,ждёт обновления,18,3,3,0,25
+docs/v5/pereprogon/6/nk.eaeu.vat__is_taxable_import.csv,nk/eaeu/vat.py::is_taxable_import,docs/v5/yadro/p06.md,ждёт обновления,18,1,1,0,4
+docs/v5/pereprogon/6/nk.eaeu.vat__tolling_work_rate.csv,nk/eaeu/vat.py::tolling_work_rate,docs/v5/yadro/p06.md,ждёт обновления,43,0,0,0,1
+docs/v5/pereprogon/6/nk.eaeu.vat_docs__import_vat_payment_deadline.csv,nk/eaeu/vat_docs.py::import_vat_payment_deadline,docs/v5/yadro/p06.md,ждёт обновления,8,2,2,0,16
+docs/v5/pereprogon/6/nk.fees.plata_misc__ad_is_payer.csv,nk/fees/plata_misc.py::ad_is_payer,docs/v5/yadro/p10.md,ждёт обновления,12,0,0,0,6
+docs/v5/pereprogon/6/nk.fees.plata_prirodnye__tax_period.csv,nk/fees/plata_prirodnye.py::tax_period,docs/v5/yadro/p10.md,ждёт обновления,7,0,0,0,7
+docs/v5/pereprogon/6/nk.ipn.agent_source__reduction_vocational.csv,nk/ipn/agent_source.py::reduction_vocational,docs/v5/yadro/p12.md,ждёт обновления,9,0,0,0,2
+docs/v5/pereprogon/6/nk.ipn.gains__derivative_gain.csv,nk/ipn/gains.py::derivative_gain,docs/v5/yadro/p13.md,ждёт обновления,14,0,0,0,5
+docs/v5/pereprogon/6/nk.ipn.gains__real_estate_cost.csv,nk/ipn/gains.py::real_estate_cost,docs/v5/yadro/p13.md,ждёт обновления,28,6,6,0,13
+docs/v5/pereprogon/6/nk.ipn.non_income__advert_gift_taxable.csv,nk/ipn/non_income.py::advert_gift_taxable,docs/v5/yadro/p13.md,ждёт обновления,7,0,0,0,6
+docs/v5/pereprogon/6/nk.ipn.non_income__training_no_trip_taxable.csv,nk/ipn/non_income.py::training_no_trip_taxable,docs/v5/yadro/p13.md,ждёт обновления,16,0,0,0,7
+docs/v5/pereprogon/6/nk.ipn.other__distribution_dividend.csv,nk/ipn/other.py::distribution_dividend,docs/v5/yadro/p13.md,ждёт обновления,15,1,0,0,5
+docs/v5/pereprogon/6/nk.ipn.personal__taxable_self.csv,nk/ipn/personal.py::taxable_self,docs/v5/yadro/p13.md,ждёт обновления,28,2,2,1,5
+docs/v5/pereprogon/6/nk.ipn.property___add_years.csv,nk/ipn/property.py::_add_years,,не затронута,8,0,0,0,0
+docs/v5/pereprogon/6/nk.ipn.property__held_at_least.csv,nk/ipn/property.py::held_at_least,docs/v5/yadro/p14.md,ждёт обновления,20,1,1,0,5
+docs/v5/pereprogon/6/nk.ipn.worker__ipn_scale.csv,nk/ipn/worker.py::ipn_scale,docs/v5/yadro/p16.md,ждёт обновления,14,0,0,0,9
+docs/v5/pereprogon/6/nk.ipn.worker__vosms.csv,nk/ipn/worker.py::vosms,docs/v5/yadro/i11a.md; docs/v5/yadro/p16.md,ждёт обновления,28,0,0,0,28
+docs/v5/pereprogon/6/nk.ipn.worker__withhold_year.csv,nk/ipn/worker.py::withhold_year,docs/v5/yadro/i11a.md; docs/v5/yadro/p16.md,ждёт обновления,49,3,2,0,17
+docs/v5/pereprogon/6/nk.kpn.deductions__purchase_deduction.csv,nk/kpn/deductions.py::purchase_deduction,docs/v5/yadro/p17.md,ждёт обновления,28,2,2,0,21
+docs/v5/pereprogon/6/nk.kpn.payment__advance_after_declaration.csv,nk/kpn/payment.py::advance_after_declaration,docs/v5/yadro/p20.md,ждёт обновления,18,1,0,0,20
+docs/v5/pereprogon/6/nk.land.tax__bonitet_when_unknown.csv,nk/land/tax.py::bonitet_when_unknown,docs/v5/yadro/p23.md,ждёт обновления,7,0,0,2,4
+docs/v5/pereprogon/6/nk.marginal__make_grid.csv,nk/marginal.py::make_grid,,не затронута,5,0,0,0,0
+docs/v5/pereprogon/6/nk.nds.payment___month_after.csv,nk/nds/payment.py::_month_after,,не затронута,6,0,0,0,0
+docs/v5/pereprogon/6/nk.nds.turnover__is_not_sale_453.csv,nk/nds/turnover.py::is_not_sale_453,docs/v5/yadro/p27.md,ждёт обновления,47,1,1,0,26
+docs/v5/pereprogon/6/nk.nds.zero_rate__zero_rate_vat.csv,nk/nds/zero_rate.py::zero_rate_vat,docs/v5/yadro/p28.md,ждёт обновления,61,1,1,3,13
+docs/v5/pereprogon/6/nk.nonres.exemptions__not_taxed_681.csv,nk/nonres/exemptions.py::not_taxed_681,docs/v5/yadro/p29.md,ждёт обновления,58,3,3,0,3
+docs/v5/pereprogon/6/nk.nonres.rates___tiered.csv,nk/nonres/rates.py::_tiered,docs/v5/yadro/p29.md,ждёт обновления,12,0,0,0,10
+docs/v5/pereprogon/6/nk.nonres.rates__tax_at_source.csv,nk/nonres/rates.py::tax_at_source,docs/v5/yadro/i11b.md; docs/v5/yadro/p29.md,ждёт обновления,29,2,2,0,12
+docs/v5/pereprogon/6/nk.nonres.treaty_agent__article706_conditions.csv,nk/nonres/treaty_agent.py::article706_conditions,docs/v5/yadro/p30.md,ждёт обновления,35,0,0,0,16
+docs/v5/pereprogon/6/nk.nonres.withholding__info_chain_deadlines.csv,nk/nonres/withholding.py::info_chain_deadlines,docs/v5/yadro/p30.md,ждёт обновления,9,0,0,0,11
+docs/v5/pereprogon/6/nk.prefs.invest__regime_year.csv,nk/prefs/invest.py::regime_year,docs/v5/yadro/p31.md,ждёт обновления,25,2,2,1,23
+docs/v5/pereprogon/6/nk.prefs.invest__solid_payable.csv,nk/prefs/invest.py::solid_payable,docs/v5/yadro/p31.md,ждёт обновления,20,1,1,0,28
+docs/v5/pereprogon/6/nk.prefs.sez__ip_reduction.csv,nk/prefs/sez.py::ip_reduction,docs/v5/yadro/p31.md,ждёт обновления,18,0,0,0,8
+docs/v5/pereprogon/6/nk.property.individual__exempt_threshold_mrp.csv,nk/property/individual.py::exempt_threshold_mrp,docs/v5/yadro/p32.md,ждёт обновления,15,2,2,0,22
+docs/v5/pereprogon/6/nk.property.individual__total_tax.csv,nk/property/individual.py::total_tax,docs/v5/yadro/p32.md,ждёт обновления,29,0,0,0,28
+docs/v5/pereprogon/6/nk.property.legal__average_annual_value.csv,nk/property/legal.py::average_annual_value,docs/v5/yadro/p33.md,ждёт обновления,11,0,0,0,2
+docs/v5/pereprogon/6/nk.regimes.core__unified_payment.csv,nk/regimes/core.py::unified_payment,docs/v5/yadro/i11a.md; docs/v5/yadro/p34.md,ждёт обновления,51,2,2,1,20
+docs/v5/pereprogon/6/nk.regimes.transitions__eligible_to_return_simpl.csv,nk/regimes/transitions.py::eligible_to_return_simpl,docs/v5/yadro/p35.md,ждёт обновления,12,0,0,0,6
+docs/v5/pereprogon/6/nk.run2__run2.csv,nk/run2.py::run2,,не затронута,15,0,0,0,0
+docs/v5/pereprogon/6/nk.run2__subj_wave2.csv,nk/run2.py::subj_wave2,docs/v5/yadro/i11a.md; docs/v5/yadro/w1e_run2.md,обновлена,57,0,0,0,0
+docs/v5/pereprogon/6/nk.run___years_before.csv,nk/run.py::_years_before,docs/v5/yadro/i11a.md,обновлена,6,0,0,0,0
+docs/v5/pereprogon/6/nk.social.rules__self_employed_contrib.csv,nk/social/rules.py::self_employed_contrib,docs/v5/yadro/i11a.md; docs/v5/yadro/p37.md,ждёт обновления,48,3,1,4,47
+docs/v5/pereprogon/6/nk.social.sn__is_payer.csv,nk/social/sn.py::is_payer,docs/v5/yadro/p38.md,ждёт обновления,24,2,2,0,10
+docs/v5/pereprogon/6/nk.social.sn__sn_employer.csv,nk/social/sn.py::sn_employer,docs/v5/yadro/i11a.md; docs/v5/yadro/p38.md,ждёт обновления,12,0,0,0,10
+docs/v5/pereprogon/6/nk.subsoil.in_kind__year_settlement_due.csv,nk/subsoil/in_kind.py::year_settlement_due,,не затронута,7,0,0,0,0
+docs/v5/pereprogon/6/nk.subsoil.ndpi_min__rate.csv,nk/subsoil/ndpi_min.py::rate,docs/v5/yadro/p40.md,ждёт обновления,65,0,0,0,1
+docs/v5/pereprogon/6/nk.subsoil.ndpi_min__uranium_rate.csv,nk/subsoil/ndpi_min.py::uranium_rate,docs/v5/yadro/p40.md,ждёт обновления,34,0,0,0,4
+docs/v5/pereprogon/6/nk.subsoil.rent_export__payment_due.csv,nk/subsoil/rent_export.py::payment_due,docs/v5/yadro/p40.md,ждёт обновления,6,2,2,0,8
+docs/v5/pereprogon/6/nk.total__ip_simplified.csv,nk/total.py::ip_simplified,docs/v5/yadro/w1c_total.md,обновлена,67,0,0,0,0
+docs/v5/pereprogon/6/nk.transition__held_at_least.csv,nk/transition.py::held_at_least,docs/v5/yadro/p41.md,ждёт обновления,16,1,1,0,5
+docs/v5/pereprogon/6/nk.transport.tax__car_age_coef.csv,nk/transport/tax.py::car_age_coef,,не затронута,4,0,0,0,0
+docs/v5/pereprogon/6/nk.transport.tax__is_object.csv,nk/transport/tax.py::is_object,docs/v5/yadro/p42.md,ждёт обновления,10,1,1,0,1
+docs/v5/pereprogon/7/nk.admin.audit_basis__prescription_contents.csv,nk/admin/audit_basis.py::prescription_contents,docs/v5/yadro/p01.md,ждёт обновления,13,1,1,0,7
+docs/v5/pereprogon/7/nk.admin.audit_terms__audit_max_workdays.csv,nk/admin/audit_terms.py::audit_max_workdays,docs/v5/yadro/p01.md,ждёт обновления,27,5,5,0,17
+docs/v5/pereprogon/7/nk.admin.closure__closure_conditions_met.csv,nk/admin/closure.py::closure_conditions_met,docs/v5/yadro/p01.md,ждёт обновления,14,1,1,0,3
+docs/v5/pereprogon/7/nk.admin.measures__property_restriction_amount.csv,nk/admin/measures.py::property_restriction_amount,docs/v5/yadro/p01.md,ждёт обновления,18,2,2,0,7
+docs/v5/pereprogon/7/nk.admin.monitoring__list_status_after_event.csv,nk/admin/monitoring.py::list_status_after_event,docs/v5/yadro/p01.md,ждёт обновления,11,1,1,0,10
+docs/v5/pereprogon/7/nk.admin.trust__heir_debt.csv,nk/admin/trust.py::heir_debt,docs/v5/yadro/p03.md,ждёт обновления,16,0,0,0,10
+docs/v5/pereprogon/7/nk.admin.trust__trust_net_income.csv,nk/admin/trust.py::trust_net_income,docs/v5/yadro/p03.md,ждёт обновления,6,0,0,0,1
+docs/v5/pereprogon/7/nk.admin.vat_refund__offset_or_refund_allowed.csv,nk/admin/vat_refund.py::offset_or_refund_allowed,docs/v5/yadro/i11b.md; docs/v5/yadro/p04.md,ждёт обновления,49,11,10,1,33
+docs/v5/pereprogon/7/nk.eaeu.vat__is_exempt_in_eaeu.csv,nk/eaeu/vat.py::is_exempt_in_eaeu,docs/v5/yadro/p06.md,ждёт обновления,39,3,3,0,18
+docs/v5/pereprogon/7/nk.ecom.foreign_vat__vat_excluded.csv,nk/ecom/foreign_vat.py::vat_excluded,docs/v5/yadro/p07.md,ждёт обновления,14,0,0,0,28
+docs/v5/pereprogon/7/nk.excise.tax__payment_deadline_alcohol_producer.csv,nk/excise/tax.py::payment_deadline_alcohol_producer,docs/v5/yadro/p08.md,ждёт обновления,14,2,2,0,8
+docs/v5/pereprogon/7/nk.fees.plata_eco__coefficient.csv,nk/fees/plata_eco.py::coefficient,docs/v5/yadro/p09.md,ждёт обновления,57,4,4,0,25
+docs/v5/pereprogon/7/nk.fees.plata_misc__ad_monthly_fee_road.csv,nk/fees/plata_misc.py::ad_monthly_fee_road,docs/v5/yadro/p10.md,ждёт обновления,15,0,0,0,1
+docs/v5/pereprogon/7/nk.fees.plata_misc__mining_fee.csv,nk/fees/plata_misc.py::mining_fee,docs/v5/yadro/p10.md,ждёт обновления,15,2,2,0,10
+docs/v5/pereprogon/7/nk.fees.plata_misc__mining_rate.csv,nk/fees/plata_misc.py::mining_rate,docs/v5/yadro/p10.md,ждёт обновления,16,2,2,0,7
+docs/v5/pereprogon/7/nk.fees.plata_prirodnye__hunting_rate.csv,nk/fees/plata_prirodnye.py::hunting_rate,docs/v5/yadro/p10.md,ждёт обновления,187,1,1,0,17
+docs/v5/pereprogon/7/nk.ipn.asset_declaration__deadline.csv,nk/ipn/asset_declaration.py::deadline,docs/v5/yadro/p12.md,ждёт обновления,7,1,1,0,2
+docs/v5/pereprogon/7/nk.ipn.reductions__cfc_ipn.csv,nk/ipn/reductions.py::cfc_ipn,docs/v5/yadro/p14.md,ждёт обновления,10,0,0,0,1
+docs/v5/pereprogon/7/nk.ipn.self_declared__cfc_kz_withholding_credit.csv,nk/ipn/self_declared.py::cfc_kz_withholding_credit,docs/v5/yadro/p15.md,ждёт обновления,14,0,0,0,1
+docs/v5/pereprogon/7/nk.kpn.deduct_interest__doubtful_claim_start.csv,nk/kpn/deduct_interest.py::doubtful_claim_start,docs/v5/yadro/p17.md,ждёт обновления,23,2,2,0,9
+docs/v5/pereprogon/7/nk.kpn.non_income__distribution_to_participant.csv,nk/kpn/non_income.py::distribution_to_participant,docs/v5/yadro/p19.md,ждёт обновления,15,0,0,0,2
+docs/v5/pereprogon/7/nk.kpn.payment__cfc_credit_kpn.csv,nk/kpn/payment.py::cfc_credit_kpn,docs/v5/yadro/p20.md,ждёт обновления,27,0,0,0,9
+docs/v5/pereprogon/7/nk.kpn.reduction_337__exempt_income_reduction.csv,nk/kpn/reduction_337.py::exempt_income_reduction,docs/v5/yadro/p21.md,ждёт обновления,20,1,1,0,12
+docs/v5/pereprogon/7/nk.kpn.reduction_337__sunset_active.csv,nk/kpn/reduction_337.py::sunset_active,docs/v5/yadro/p21.md,ждёт обновления,19,4,4,0,4
+docs/v5/pereprogon/7/nk.kpn2.cfc_profit__single_cfc_profit.csv,nk/kpn2/cfc_profit.py::single_cfc_profit,docs/v5/yadro/p21.md,ждёт обновления,38,1,1,0,19
+docs/v5/pereprogon/7/nk.kpn2.cfc_profit__total_cfc_profit.csv,nk/kpn2/cfc_profit.py::total_cfc_profit,docs/v5/yadro/p21.md,ждёт обновления,29,5,5,0,14
+docs/v5/pereprogon/7/nk.kpn2.provisions__former_bank_forgiveness_not_income.csv,nk/kpn2/provisions.py::former_bank_forgiveness_not_income,docs/v5/yadro/i11b.md; docs/v5/yadro/p22.md,ждёт обновления,31,3,3,0,5
+docs/v5/pereprogon/7/nk.kpn2.provisions__holding_provision_deduction.csv,nk/kpn2/provisions.py::holding_provision_deduction,docs/v5/yadro/p22.md,ждёт обновления,21,0,0,0,7
+docs/v5/pereprogon/7/nk.kpn2.subsoil__balance_adjustment_income.csv,nk/kpn2/subsoil.py::balance_adjustment_income,docs/v5/yadro/p22.md,ждёт обновления,13,0,0,0,14
+docs/v5/pereprogon/7/nk.nds.core__vat_period.csv,nk/nds/core.py::vat_period,docs/v5/yadro/p24.md,ждёт обновления,27,1,1,0,49
+docs/v5/pereprogon/7/nk.nds.credit__credit_period_date.csv,nk/nds/credit.py::credit_period_date,docs/v5/yadro/i11b.md; docs/v5/yadro/p24.md,ждёт обновления,20,0,0,0,15
+docs/v5/pereprogon/7/nk.nds.invoice__buyer_request_in_time.csv,nk/nds/invoice.py::buyer_request_in_time,docs/v5/yadro/p25.md,ждёт обновления,21,1,1,0,29
+docs/v5/pereprogon/7/nk.nds.invoice__joint_activity_invoice_consistent.csv,nk/nds/invoice.py::joint_activity_invoice_consistent,docs/v5/yadro/p25.md,ждёт обновления,13,1,0,0,11
+docs/v5/pereprogon/7/nk.nds.payers__must_register.csv,nk/nds/payers.py::must_register,docs/v5/yadro/p26.md,ждёт обновления,19,0,0,0,10
+docs/v5/pereprogon/7/nk.nonres.pe__preparatory_or_auxiliary.csv,nk/nonres/pe.py::preparatory_or_auxiliary,docs/v5/yadro/p29.md,ждёт обновления,7,0,0,0,1
+docs/v5/pereprogon/7/nk.nonres.treaty_agent__excess_withheld_refund.csv,nk/nonres/treaty_agent.py::excess_withheld_refund,docs/v5/yadro/p30.md,ждёт обновления,28,1,1,1,31
+docs/v5/pereprogon/7/nk.prefs.hub__ip_reduction.csv,nk/prefs/hub.py::ip_reduction,docs/v5/yadro/p30.md,ждёт обновления,13,0,0,0,2
+docs/v5/pereprogon/7/nk.prefs.sez__kpn_reduction.csv,nk/prefs/sez.py::kpn_reduction,docs/v5/yadro/p31.md,ждёт обновления,21,0,0,0,19
+docs/v5/pereprogon/7/nk.property.individual__housing_land_rate.csv,nk/property/individual.py::housing_land_rate,docs/v5/yadro/p32.md,ждёт обновления,45,0,0,0,6
+docs/v5/pereprogon/7/nk.property.individual__shared_object_tax.csv,nk/property/individual.py::shared_object_tax,docs/v5/yadro/p32.md,ждёт обновления,29,0,0,0,24
+docs/v5/pereprogon/7/nk.regimes.rules__notice_deadline.csv,nk/regimes/rules.py::notice_deadline,docs/v5/yadro/p35.md,ждёт обновления,8,0,0,0,3
+docs/v5/pereprogon/7/nk.regimes.rules__simplified_conditions.csv,nk/regimes/rules.py::simplified_conditions,docs/v5/yadro/p35.md,ждёт обновления,34,1,1,0,10
+docs/v5/pereprogon/7/nk.regimes.transitions__step.csv,nk/regimes/transitions.py::step,docs/v5/yadro/p35.md,ждёт обновления,44,4,3,0,21
+docs/v5/pereprogon/7/nk.run__person_burden.csv,nk/run.py::person_burden,docs/v5/yadro/w_run.md,обновлена,100,0,0,0,0
+docs/v5/pereprogon/7/nk.social.contrib__platform_executor_contrib.csv,nk/social/contrib.py::platform_executor_contrib,docs/v5/yadro/p36.md,ждёт обновления,26,0,0,5,25
+docs/v5/pereprogon/7/nk.subsoil.bonus__add_workdays.csv,nk/subsoil/bonus.py::add_workdays,docs/v5/yadro/p38.md,ждёт обновления,20,0,0,0,5
+docs/v5/pereprogon/7/nk.subsoil.excess_profit__distribute.csv,nk/subsoil/excess_profit.py::distribute,docs/v5/yadro/p39.md,ждёт обновления,15,1,1,0,2
+docs/v5/pereprogon/7/nk.subsoil.excess_profit__kpn_on_contract.csv,nk/subsoil/excess_profit.py::kpn_on_contract,docs/v5/yadro/p39.md,ждёт обновления,26,0,0,0,20
+docs/v5/pereprogon/7/nk.subsoil.royalty__payment_due.csv,nk/subsoil/royalty.py::payment_due,docs/v5/yadro/p40.md,ждёт обновления,7,4,4,0,13
+docs/v5/pereprogon/7/nk.subsoil.royalty__royalty.csv,nk/subsoil/royalty.py::royalty,docs/v5/yadro/p40.md,ждёт обновления,17,1,1,1,16
+docs/v5/pereprogon/7/nk.total__ip_general.csv,nk/total.py::ip_general,docs/v5/yadro/i11a.md; docs/v5/yadro/w1c_total.md,обновлена,62,0,0,0,0
+docs/v5/pereprogon/7/nk.transport.tax__due_dates.csv,nk/transport/tax.py::due_dates,docs/v5/yadro/p42.md,ждёт обновления,14,5,5,0,27
+docs/v5/pereprogon/7/nk.transport.tax__payer.csv,nk/transport/tax.py::payer,docs/v5/yadro/p42.md,ждёт обновления,26,1,1,0,10
+docs/v5/pereprogon/7/nk.transport.tax__person_tax.csv,nk/transport/tax.py::person_tax,docs/v5/yadro/p42.md,ждёт обновления,25,2,2,0,14
+docs/v5/pereprogon/7/nk.vat_pop__subject_vat.csv,nk/vat_pop.py::subject_vat,,не затронута,20,0,0,0,0
+docs/v5/pereprogon/8/nk.admin.audit_basis__complex_audit_allowed.csv,nk/admin/audit_basis.py::complex_audit_allowed,docs/v5/yadro/p01.md,ждёт обновления,15,0,0,0,6
+docs/v5/pereprogon/8/nk.admin.audit_terms__suspension_excluded_from_audit_term.csv,nk/admin/audit_terms.py::suspension_excluded_from_audit_term,docs/v5/yadro/p01.md,обновлена,21,0,0,0,0
+docs/v5/pereprogon/8/nk.admin.closure__add_workdays.csv,nk/admin/closure.py::add_workdays,,не затронута,7,0,0,0,0
+docs/v5/pereprogon/8/nk.admin.np_invoice__buyer_request_in_time.csv,nk/admin/np_invoice.py::buyer_request_in_time,docs/v5/yadro/p02.md,ждёт обновления,22,2,2,0,34
+docs/v5/pereprogon/8/nk.admin.np_invoice__paper_entry_deadline.csv,nk/admin/np_invoice.py::paper_entry_deadline,docs/v5/yadro/p02.md,ждёт обновления,16,2,2,0,25
+docs/v5/pereprogon/8/nk.admin.registration__registration_deadline.csv,nk/admin/registration.py::registration_deadline,docs/v5/yadro/p03.md,ждёт обновления,35,3,3,0,13
+docs/v5/pereprogon/8/nk.compare__worker_form_ep.csv,nk/compare.py::worker_form_ep,docs/v5/yadro/i11a.md; docs/v5/yadro/p05.md,ждёт обновления,40,0,0,0,16
+docs/v5/pereprogon/8/nk.core.calendar__is_workday.csv,nk/core/calendar.py::is_workday,,не затронута,16,0,0,0,0
+docs/v5/pereprogon/8/nk.eaeu.vat__import_accept_date.csv,nk/eaeu/vat.py::import_accept_date,docs/v5/yadro/p06.md,ждёт обновления,14,1,1,0,5
+docs/v5/pereprogon/8/nk.eaeu.vat__service_place.csv,nk/eaeu/vat.py::service_place,docs/v5/yadro/p06.md,ждёт обновления,20,2,1,0,4
+docs/v5/pereprogon/8/nk.eaeu.vat__sic_exemption_conditions.csv,nk/eaeu/vat.py::sic_exemption_conditions,docs/v5/yadro/p06.md,ждёт обновления,8,0,0,0,2
+docs/v5/pereprogon/8/nk.eaeu.vat_docs___day20_next_month.csv,nk/eaeu/vat_docs.py::_day20_next_month,docs/v5/yadro/p06.md,ждёт обновления,8,2,2,0,7
+docs/v5/pereprogon/8/nk.eaeu.vat_docs__leasing_invoice_amounts.csv,nk/eaeu/vat_docs.py::leasing_invoice_amounts,docs/v5/yadro/p06.md,ждёт обновления,10,0,0,0,4
+docs/v5/pereprogon/8/nk.excise.tax__is_payer.csv,nk/excise/tax.py::is_payer,docs/v5/yadro/p08.md,ждёт обновления,22,2,2,0,3
+docs/v5/pereprogon/8/nk.excise.tax__misuse_recalc.csv,nk/excise/tax.py::misuse_recalc,docs/v5/yadro/p08.md,ждёт обновления,14,0,0,0,7
+docs/v5/pereprogon/8/nk.ipn.agent_source__dr_dividend_withheld.csv,nk/ipn/agent_source.py::dr_dividend_withheld,docs/v5/yadro/p12.md,ждёт обновления,19,3,3,0,24
+docs/v5/pereprogon/8/nk.ipn.reductions__reduction_400.csv,nk/ipn/reductions.py::reduction_400,docs/v5/yadro/p14.md,ждёт обновления,39,1,1,0,24
+docs/v5/pereprogon/8/nk.ipn.self_declared__cfc_kz_credit_414.csv,nk/ipn/self_declared.py::cfc_kz_credit_414,docs/v5/yadro/p15.md,ждёт обновления,17,1,1,0,11
+docs/v5/pereprogon/8/nk.ipn.worker__social_deduction.csv,nk/ipn/worker.py::social_deduction,docs/v5/yadro/i11a.md; docs/v5/yadro/p16.md,ждёт обновления,18,1,0,0,13
+docs/v5/pereprogon/8/nk.kpn.income_items__revenue.csv,nk/kpn/income_items.py::revenue,docs/v5/yadro/p19.md,ждёт обновления,11,0,0,0,21
+docs/v5/pereprogon/8/nk.kpn2.cfc_reductions__direct_coefficient.csv,nk/kpn2/cfc_reductions.py::direct_coefficient,docs/v5/yadro/p22.md,ждёт обновления,10,1,1,0,10
+docs/v5/pereprogon/8/nk.kpn2.subsoil__misuse_income.csv,nk/kpn2/subsoil.py::misuse_income,docs/v5/yadro/p22.md,ждёт обновления,13,0,0,0,1
+docs/v5/pereprogon/8/nk.land.tax__condo_split.csv,nk/land/tax.py::condo_split,docs/v5/yadro/p23.md,ждёт обновления,13,0,0,0,4
+docs/v5/pereprogon/8/nk.land.tax__industry_rate.csv,nk/land/tax.py::industry_rate,docs/v5/yadro/p23.md,ждёт обновления,110,0,0,0,14
+docs/v5/pereprogon/8/nk.land.tax__payer_in_special_case.csv,nk/land/tax.py::payer_in_special_case,docs/v5/yadro/p23.md,ждёт обновления,23,0,0,1,10
+docs/v5/pereprogon/8/nk.nds.core__credit_allowed.csv,nk/nds/core.py::credit_allowed,docs/v5/yadro/p24.md,ждёт обновления,13,0,0,0,9
+docs/v5/pereprogon/8/nk.nds.core__reg_threshold.csv,nk/nds/core.py::reg_threshold,,не затронута,3,0,0,0,0
+docs/v5/pereprogon/8/nk.nds.credit__credit_allowed_basic.csv,nk/nds/credit.py::credit_allowed_basic,docs/v5/yadro/p24.md,ждёт обновления,33,1,1,0,6
+docs/v5/pereprogon/8/nk.nds.credit__exclusion_applies.csv,nk/nds/credit.py::exclusion_applies,docs/v5/yadro/p24.md,ждёт обновления,14,0,0,0,8
+docs/v5/pereprogon/8/nk.nds.credit_methods__additional_credit_eligible.csv,nk/nds/credit_methods.py::additional_credit_eligible,docs/v5/yadro/p25.md,ждёт обновления,19,0,0,0,10
+docs/v5/pereprogon/8/nk.nds.exempt_list__intl_transport_service_exempt.csv,nk/nds/exempt_list.py::intl_transport_service_exempt,docs/v5/yadro/p25.md,ждёт обновления,27,0,0,0,7
+docs/v5/pereprogon/8/nk.nds.payers__turnover_class.csv,nk/nds/payers.py::turnover_class,docs/v5/yadro/p26.md,ждёт обновления,33,3,3,0,19
+docs/v5/pereprogon/8/nk.nds.payment__declaration_window.csv,nk/nds/payment.py::declaration_window,docs/v5/yadro/p26.md,ждёт обновления,11,4,4,0,19
+docs/v5/pereprogon/8/nk.nds.payment__offset_method_applies.csv,nk/nds/payment.py::offset_method_applies,docs/v5/yadro/p26.md,ждёт обновления,38,1,1,0,16
+docs/v5/pereprogon/8/nk.nds.payment__period_end.csv,nk/nds/payment.py::period_end,docs/v5/yadro/p26.md,ждёт обновления,8,2,2,0,13
+docs/v5/pereprogon/8/nk.nds.payment__vat_accrued.csv,nk/nds/payment.py::vat_accrued,docs/v5/yadro/i11a.md; docs/v5/yadro/p26.md,ждёт обновления,28,1,1,0,14
+docs/v5/pereprogon/8/nk.nonres.source_income__claim_assignment_income_buyer.csv,nk/nonres/source_income.py::claim_assignment_income_buyer,docs/v5/yadro/p29.md,ждёт обновления,9,1,1,0,7
+docs/v5/pereprogon/8/nk.prefs.hub__chapter_active.csv,nk/prefs/hub.py::chapter_active,docs/v5/yadro/p30.md,ждёт обновления,6,1,1,0,1
+docs/v5/pereprogon/8/nk.property.individual__housing_value.csv,nk/property/individual.py::housing_value,docs/v5/yadro/p32.md,ждёт обновления,21,1,1,0,10
+docs/v5/pereprogon/8/nk.property.individual__tax_with_exemption.csv,nk/property/individual.py::tax_with_exemption,docs/v5/yadro/p32.md,ждёт обновления,26,3,3,0,36
+docs/v5/pereprogon/8/nk.property.legal__rate.csv,nk/property/legal.py::rate,docs/v5/yadro/p33.md,ждёт обновления,76,5,4,0,19
+docs/v5/pereprogon/8/nk.regimes.core__farm_regime_tax.csv,nk/regimes/core.py::farm_regime_tax,docs/v5/yadro/p34.md,ждёт обновления,14,0,0,0,22
+docs/v5/pereprogon/8/nk.regimes.rules__farm_land_ok.csv,nk/regimes/rules.py::farm_land_ok,docs/v5/yadro/p35.md; docs/v5/yadro/w1d_kfh.md,ждёт обновления,15,0,0,0,5
+docs/v5/pereprogon/8/nk.regimes.rules__recognition_date_725.csv,nk/regimes/rules.py::recognition_date_725,docs/v5/yadro/p35.md,ждёт обновления,34,0,0,0,3
+docs/v5/pereprogon/8/nk.social.contrib__osms_employer.csv,nk/social/contrib.py::osms_employer,docs/v5/yadro/i11a.md; docs/v5/yadro/p36.md,ждёт обновления,21,0,0,0,12
+docs/v5/pereprogon/8/nk.social.contrib__social_tax.csv,nk/social/contrib.py::social_tax,docs/v5/yadro/p36.md,ждёт обновления,27,1,1,0,18
+docs/v5/pereprogon/8/nk.social.rules__oppv.csv,nk/social/rules.py::oppv,docs/v5/yadro/p37.md,ждёт обновления,25,0,0,0,2
+docs/v5/pereprogon/8/nk.social.rules__osms_self_payer.csv,nk/social/rules.py::osms_self_payer,docs/v5/yadro/p37.md,ждёт обновления,6,0,0,0,8
+docs/v5/pereprogon/8/nk.subsoil.ant__carry_forward.csv,nk/subsoil/ant.py::carry_forward,docs/v5/yadro/p38.md,ждёт обновления,18,2,2,0,6
+docs/v5/pereprogon/8/nk.subsoil.ant__payment_due.csv,nk/subsoil/ant.py::payment_due,docs/v5/yadro/p38.md,ждёт обновления,11,0,0,0,3
+docs/v5/pereprogon/8/nk.subsoil.ant__right_period_ok.csv,nk/subsoil/ant.py::right_period_ok,docs/v5/yadro/p38.md,ждёт обновления,20,1,0,0,13
+docs/v5/pereprogon/8/nk.subsoil.ant__tax_period.csv,nk/subsoil/ant.py::tax_period,docs/v5/yadro/p38.md,ждёт обновления,12,0,0,0,1
+docs/v5/pereprogon/8/nk.subsoil.excess_profit__payment_due.csv,nk/subsoil/excess_profit.py::payment_due,docs/v5/yadro/p39.md,ждёт обновления,4,1,1,0,22
+docs/v5/pereprogon/8/nk.transition___years.csv,nk/transition.py::_years,docs/v5/yadro/p41.md,ждёт обновления,9,1,1,0,7
+docs/v5/pereprogon/8/nk.transition__suspended.csv,nk/transition.py::suspended,docs/v5/yadro/p41.md,ждёт обновления,17,1,1,0,5
+docs/v5/pereprogon/8/nk.transport.tax__benefit_target.csv,nk/transport/tax.py::benefit_target,docs/v5/yadro/p42.md,обновлена,11,0,0,0,0
+docs/v5/pereprogon/8/nk.vat_pop__analyse.csv,nk/vat_pop.py::analyse,docs/v5/yadro/i11a.md; docs/v5/yadro/w1a_nds_eksport.md; docs/v5/yadro/w_vat_pop.md,обновлена,40,0,0,0,0
+docs/v5/pereprogon/obrazec/nk.ipn.asset_declaration__cash_to_report.csv,nk/ipn/asset_declaration.py::cash_to_report,,не затронута,5,1,0,0,0
+docs/v5/pereprogon/obrazec/nk.ipn.property__held_at_least.csv,nk/ipn/property.py::held_at_least,docs/v5/yadro/p14.md,ждёт обновления,6,1,1,0,6
+docs/v5/pereprogon/obrazec/nk.kpn.deduct_general__general_deduction.csv,nk/kpn/deduct_general.py::general_deduction,,не затронута,11,0,0,0,0

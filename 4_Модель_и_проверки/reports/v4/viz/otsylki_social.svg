@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" width="1800" height="1000" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1800" height="1000" fill="#0d1117"/>
+<text x="40" y="46" font-size="26" fill="#c9d1d9" font-weight="bold">Карта отсылок: Социальный налог (раздел 9, главы 56-58)</text>
+<text x="40" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">8</text>
+<text x="40" y="128" font-size="14" fill="#8b949e">статей</text>
+<text x="327" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">42</text>
+<text x="327" y="128" font-size="14" fill="#8b949e">норм</text>
+<text x="613" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">8</text>
+<text x="613" y="128" font-size="14" fill="#8b949e">отсылок внутри</text>
+<text x="900" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">9</text>
+<text x="900" y="128" font-size="14" fill="#8b949e">отсылок наружу</text>
+<text x="1187" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">2</text>
+<text x="1187" y="128" font-size="14" fill="#8b949e">отсылок извне</text>
+<text x="1473" y="104" font-size="32" fill="#c9d1d9" font-weight="bold">12</text>
+<text x="1473" y="128" font-size="14" fill="#8b949e">находок</text>
+<rect x="-38.6" y="160" width="711.4" height="610" fill="#161b22"/>
+<text x="317.1" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 56</text>
+<text x="1028.6" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 57</text>
+<rect x="1384.3" y="160" width="474.3" height="610" fill="#161b22"/>
+<text x="1621.4" y="768" font-size="12" fill="#8b949e" text-anchor="middle">гл. 58</text>
+<line x1="60" y1="640" x2="1760" y2="640" stroke="#30363d"/>
+<g fill="none" stroke="#f778ba">
+<path d="M 791.4 640 A 237.1 237.1 0 0 0 317.1 640" stroke-width="2.10" opacity="0.22"/>
+<path d="M 791.4 640 A 118.6 118.6 0 0 0 554.3 640" stroke-width="2.10" opacity="0.22"/>
+</g>
+<g stroke="#8b949e" stroke-width="1.2" opacity="0.65">
+<line x1="317.1" y1="644" x2="317.1" y2="710.0"/>
+</g>
+<g fill="#f778ba" fill-opacity="0.9">
+<circle cx="80.0" cy="640" r="2.20"><title>ст. 555, входящих: 0</title></circle>
+<circle cx="317.1" cy="640" r="3.70"><title>ст. 556, входящих: 1</title></circle>
+<circle cx="554.3" cy="640" r="3.70"><title>ст. 557, входящих: 1</title></circle>
+<circle cx="791.4" cy="640" r="2.20"><title>ст. 558, входящих: 0</title></circle>
+<circle cx="1028.6" cy="640" r="2.20"><title>ст. 559, входящих: 0</title></circle>
+<circle cx="1265.7" cy="640" r="2.20"><title>ст. 560, входящих: 0</title></circle>
+<circle cx="1502.9" cy="640" r="2.20"><title>ст. 561, входящих: 0</title></circle>
+<circle cx="1740.0" cy="640" r="2.20"><title>ст. 562, входящих: 0</title></circle>
+</g>
+<circle cx="80.0" cy="640" r="5.7" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н-13: ст. 555</title></circle>
+<circle cx="80.0" cy="640" r="8.9" fill="none" stroke="#ff5555" stroke-width="1.6"><title>Н-37: ст. 555</title></circle>
+<circle cx="80.0" cy="640" r="12.1" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-41: ст. 555</title></circle>
+<circle cx="317.1" cy="640" r="7.2" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н-31: ст. 556</title></circle>
+<circle cx="317.1" cy="640" r="10.4" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-41: ст. 556</title></circle>
+<circle cx="317.1" cy="640" r="13.6" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н-8: ст. 556</title></circle>
+<circle cx="317.1" cy="640" r="16.8" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н3.4-1: ст. 556</title></circle>
+<circle cx="554.3" cy="640" r="7.2" fill="none" stroke="#00d2d3" stroke-width="1.6"><title>Н3.4-3: ст. 557</title></circle>
+<circle cx="554.3" cy="640" r="10.4" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-13: ст. 557</title></circle>
+<circle cx="554.3" cy="640" r="13.6" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-6: ст. 557</title></circle>
+<circle cx="1265.7" cy="640" r="5.7" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.5-12: ст. 560</title></circle>
+<circle cx="1265.7" cy="640" r="8.9" fill="none" stroke="#f1c40f" stroke-width="1.6"><title>Н3.5-6: ст. 560</title></circle>
+<circle cx="1265.7" cy="640" r="12.1" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.5-8: ст. 560</title></circle>
+<circle cx="1502.9" cy="640" r="5.7" fill="none" stroke="#dfe6e9" stroke-width="1.6"><title>Н3.5-12: ст. 561</title></circle>
+<line x1="80.0" y1="650" x2="80.0" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="80.0" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">555</text>
+<line x1="317.1" y1="650" x2="317.1" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="317.1" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">556</text>
+<line x1="554.3" y1="650" x2="554.3" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="554.3" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">557</text>
+<line x1="1265.7" y1="650" x2="1265.7" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1265.7" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">560</text>
+<line x1="1502.9" y1="650" x2="1502.9" y2="780" stroke="#30363d" stroke-width="0.6"/>
+<text x="1502.9" y="790" font-size="10" fill="#c9d1d9" text-anchor="middle">561</text>
+<text x="40" y="872" font-size="13" fill="#8b949e">Узел: статья НК (по порядку номеров, главы чередуют фон). Размер: число статей раздела, ссылающихся на неё. Дуга: отсылка статьи к статье внутри раздела (толщина: число норм-источников).</text>
+<text x="40" y="892" font-size="13" fill="#8b949e">Серая чёрточка вниз: отсылки статьи в другие разделы (длина: число). Кольцо: на статью есть находка, цвет: вид дефекта; подписаны статьи с находками и шесть самых цитируемых.</text>
+<circle cx="45" cy="914" r="5" fill="none" stroke="#ff5555" stroke-width="1.5"/>
+<text x="54" y="918" font-size="12" fill="#8b949e">противоречие (1)</text>
+<circle cx="201" cy="914" r="5" fill="none" stroke="#ff9f43" stroke-width="1.5"/>
+<text x="210" y="918" font-size="12" fill="#8b949e">пробел (0)</text>
+<circle cx="309" cy="914" r="5" fill="none" stroke="#e056fd" stroke-width="1.5"/>
+<text x="318" y="918" font-size="12" fill="#8b949e">отсылка по кругу (0)</text>
+<circle cx="497" cy="914" r="5" fill="none" stroke="#f1c40f" stroke-width="1.5"/>
+<text x="506" y="918" font-size="12" fill="#8b949e">неопределённость (3)</text>
+<circle cx="685" cy="914" r="5" fill="none" stroke="#ff6b81" stroke-width="1.5"/>
+<text x="694" y="918" font-size="12" fill="#8b949e">обрыв у порога (0)</text>
+<circle cx="857" cy="914" r="5" fill="none" stroke="#00d2d3" stroke-width="1.5"/>
+<text x="866" y="918" font-size="12" fill="#8b949e">неравенство форм (4)</text>
+<circle cx="1045" cy="914" r="5" fill="none" stroke="#2ed573" stroke-width="1.5"/>
+<text x="1054" y="918" font-size="12" fill="#8b949e">стимул к дроблению (0)</text>
+<circle cx="1249" cy="914" r="5" fill="none" stroke="#dfe6e9" stroke-width="1.5"/>
+<text x="1258" y="918" font-size="12" fill="#8b949e">иное (6)</text>
+<text x="40" y="944" font-size="13" fill="#c9d1d9">Самые цитируемые внутри раздела: ст. 556 (1), ст. 557 (1).</text>
+<text x="40" y="992" font-size="11" fill="#8b949e">Скрипт tools/make_viz_otsylki.py; числа из docs/pokrytie.csv, docs/v2/pokrytie.csv, docs/svyazi.csv, docs/v2/svyazi.csv, docs/*/nahodki.md (граф как в tools/make_karta.py).</text>
+</svg>
